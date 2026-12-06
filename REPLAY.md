@@ -1,0 +1,33 @@
+# 复跑清单
+
+2026-12-06：本清单的脚本均退出码 0。精确断言、积分和采样仅核对脚本实际测试的内容。
+
+Python 3.12.16；NumPy 2.3.5；SciPy 1.17.0；SymPy 1.14.0。
+
+- [reproduce/round-08/audit_correlated_cubic.py](reproduce/round-08/audit_correlated_cubic.py)
+- [reproduce/round-08/verify_round8.py](reproduce/round-08/verify_round8.py)
+- [reproduce/round-09/audit_beta_slice.py](reproduce/round-09/audit_beta_slice.py)
+- [reproduce/round-09/verify_round9.py](reproduce/round-09/verify_round9.py)
+- [reproduce/round-11/check_beta_diagnostic.py](reproduce/round-11/check_beta_diagnostic.py)
+- [reproduce/round-11/verify_round11.py](reproduce/round-11/verify_round11.py)
+- [reproduce/round-12/check_beta_diagnostic.py](reproduce/round-12/check_beta_diagnostic.py)
+- [reproduce/round-12/verify_round12.py](reproduce/round-12/verify_round12.py)
+- [reproduce/round-13/check_noncentral_diagnostic.py](reproduce/round-13/check_noncentral_diagnostic.py)
+- [reproduce/round-13/verify_round13.py](reproduce/round-13/verify_round13.py)
+- [reproduce/round-14/verify_round14.py](reproduce/round-14/verify_round14.py)
+- [reproduce/round-16/verify_round16.py](reproduce/round-16/verify_round16.py)
+- [reproduce/round-18/verify_round18.py](reproduce/round-18/verify_round18.py)
+- [reproduce/round-20/verify_round20.py](reproduce/round-20/verify_round20.py)
+- [reproduce/round-21/verify_round21.py](reproduce/round-21/verify_round21.py)
+- [reproduce/round-22/verify_round22.py](reproduce/round-22/verify_round22.py)
+- [reproduce/round-24/verify_round24.py](reproduce/round-24/verify_round24.py)
+- [reproduce/round-28/independent.py](reproduce/round-28/independent.py)
+- [reproduce/round-28/verify.py](reproduce/round-28/verify.py)
+- [reproduce/round-29/independent.py](reproduce/round-29/independent.py)
+- [reproduce/round-29/verify.py](reproduce/round-29/verify.py)
+- [reproduce/2026-11-28-finite-q-certificate.js](reproduce/2026-11-28-finite-q-certificate.js)
+- [reproduce/2026-12-02-rank-one-beta.py](reproduce/2026-12-02-rank-one-beta.py)
+- [reproduce/2026-12-03-matrix-beta.py](reproduce/2026-12-03-matrix-beta.py)
+- [reproduce/2026-12-04-nested-flags.py](reproduce/2026-12-04-nested-flags.py)
+- [reproduce/2026-12-05-orthogonal-families.py](reproduce/2026-12-05-orthogonal-families.py)
+- [reproduce/2026-12-06-dependent-endpoints.py](reproduce/2026-12-06-dependent-endpoints.py)

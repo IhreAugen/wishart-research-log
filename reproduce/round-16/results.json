@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "exact_checks": 28,
+  "checks": [
+    "general derivative SOS",
+    "covariance determinant along ray",
+    "ray determinant coefficient SOS",
+    "direct fractional derivative p=1/4",
+    "direct fractional derivative p=1/2",
+    "direct fractional derivative p=3/2",
+    "direct fractional derivative p=7/3",
+    "direct fractional derivative p=4",
+    "example SPD minor1",
+    "example SPD minor2",
+    "example SPD minor3",
+    "strict tilt example p=1/2,t=1/2",
+    "strict tilt example p=1/2,t=1",
+    "strict tilt example p=1/2,t=2",
+    "positive weighted mean gap p=1/2",
+    "strict tilt example p=3/2,t=1/2",
+    "strict tilt example p=3/2,t=1",
+    "strict tilt example p=3/2,t=2",
+    "positive weighted mean gap p=3/2",
+    "strict tilt example p=7/3,t=1/2",
+    "strict tilt example p=7/3,t=1",
+    "strict tilt example p=7/3,t=2",
+    "positive weighted mean gap p=7/3",
+    "Bernstein fractional constant",
+    "p0 boundary",
+    "interval density initial margin",
+    "interval density slope margin",
+    "initial quadratic discriminant"
+  ],
+  "examples": {
+    "1/2": {
+      "tilt_ratios": {
+        "1/2": "12047*sqrt(10)/41556",
+        "1": "25927*sqrt(195)/405171",
+        "2": "13915*sqrt(21)/72723"
+      },
+      "weighted_mean_gap": "6437/17315"
+    },
+    "3/2": {
+      "tilt_ratios": {
+        "1/2": "47673*sqrt(10)/165560",
+        "1": "35531*sqrt(195)/558765",
+        "2": "3939*sqrt(21)/20695"
+      },
+      "weighted_mean_gap": "8839/20695"
+    },
+    "7/3": {
+      "tilt_ratios": {
+        "1/2": "515547*30**(2/3)/5642800",
+        "1": "1697839*117**(1/3)*5**(2/3)/28566675",
+        "2": "308847*105**(1/3)/1763375"
+      },
+      "weighted_mean_gap": "116156/211605"
+    }
+  },
+  "scope": "Algebraic identities and bounded examples. The proof separately uses positive Bernstein measures and Tonelli."
+}

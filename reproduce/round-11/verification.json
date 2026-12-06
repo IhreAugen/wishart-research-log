@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "exact_checks": 23,
+  "checks": {
+    "negative_exponent_variance": true,
+    "negative_exponent_SOS": true,
+    "y_upper_bound_slack": true,
+    "negative_log_first": true,
+    "negative_log_second": true,
+    "positive_exponent_SOS": true,
+    "rational_case_0": true,
+    "rational_case_1": true,
+    "rational_case_2": true,
+    "rational_case_3": true,
+    "rho_geometry": true,
+    "slope_upper_geometry": true,
+    "contiguous_coefficient_0": true,
+    "contiguous_coefficient_1": true,
+    "contiguous_coefficient_2": true,
+    "contiguous_coefficient_3": true,
+    "contiguous_coefficient_4": true,
+    "contiguous_coefficient_5": true,
+    "contiguous_coefficient_6": true,
+    "contiguous_coefficient_7": true,
+    "cubic_tilt": true,
+    "unaligned_geometry": true,
+    "example_rho": true
+  },
+  "example_full_leading_minors": [
+    "1",
+    "1",
+    "3/4",
+    "341/576"
+  ],
+  "example_rho": "91/432",
+  "formal_proof": false
+}

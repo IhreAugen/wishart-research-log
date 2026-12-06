@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "exact_checks": 26,
+  "checks": [
+    "base moment",
+    "eta exact moment",
+    "small initial",
+    "small range A",
+    "small range B",
+    "S r derivative",
+    "S a derivative",
+    "S r endpoint",
+    "S base",
+    "bridge 0",
+    "bridge 1",
+    "bridge 2",
+    "bridge 3",
+    "beta ODE",
+    "F ODE",
+    "original XX",
+    "original YY",
+    "original XY",
+    "original XZ squared",
+    "original YZ squared",
+    "normalized determinant",
+    "d4 half power 1",
+    "d4 half power -1",
+    "interior example determinant",
+    "interior example Hstar",
+    "large d determinant"
+  ]
+}

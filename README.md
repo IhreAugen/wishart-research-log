@@ -1,1 +1,14 @@
-# wishart-research-log
+# Wishart determinant-product research log
+
+公开整理版：记录由窄参数例、失败的推广、精确证书逐步走向整数行下的逐块拆分。独立研究记录不构成优先权或同行评议声明。
+
+- [历史日志](HISTORY.md)：按可核实日期排列，区分整体乘积、分组比较和条件单调。
+- [问题起点](2026-12-06-initial-separation.md)与[最新进展](2026-12-06-scalar-threshold.md)：逐步拆分的整数行门槛。
+- [复现代码](reproduce/)：只保留可独立执行且通过复跑的现存脚本。历史轮次编号不是日期，不同轮采用的参数域可能不同。早期脚本主要核对局部推导，不自动证明文档中的完整命题。
+- [复跑清单](REPLAY.md)：验证的脚本名和方法说明。
+
+## 复跑
+
+先执行 `python -m pip install -r requirements.txt`；再执行 `python reproduce/路径.py`。如使用 JavaScript 版本，执行 `node reproduce/路径.js`。部分精确检验在脚本所在目录生成 JSON，不需网络。积分、准蒙特卡洛和抽样结果是数值核对，不当作精确证明。
+
+相关公开文献：[原问题](https://arxiv.org/abs/2311.00202)；[Wang 的预印本与问题 6.2–6.3](https://arxiv.org/html/2611.40994v1#S6)。
