@@ -6,48 +6,48 @@
 
 ## 1. 研究动机与问题
 
-设 $G\in\mathbb R^{a\times K}$ 的各行独立服从 $\mathcal N(0,\Sigma)$，其中 $\Sigma\succ0$，列按宽度 $k_1,\ldots,k_m$ 分为互不相交的块 $G_i$，$K=\sum_i k_i$。记
+设 $G\in\mathbb R^{a\times K}$ 的各行独立服从 $\mathcal N(0,\Sigma)$，其中 $\Sigma\succ0$，列按宽度 $k_1,\ldots,k_m$ 分为互不相交的块 $G_i$，$`K=\sum_i k_i`$。记
 
-$$
+```math
 D_i=\det(G_i^\top G_i),\qquad a\ge\max_i k_i.
-$$
+```
 
 $D_i$ 是该块列向量张成平行多面体体积的平方。当 $a<K$ 时，整体 Gram 矩阵奇异，但各边缘行列式仍几乎处处为正。对于正实指数 $p_i$，Wishart 乘积不等式比较
 
-$$
+```math
 \mathbb E\!\left[\prod_{i=1}^m D_i^{p_i}\right]
 \ge \prod_{i=1}^m \mathbb E[D_i^{p_i}].
-$$
+```
 
 [Wang 的预印本](https://arxiv.org/abs/2611.40994)给出了实 Wishart 整体乘积不等式的证明。当前研究转向其[问题 6.2–6.3](https://arxiv.org/html/2611.40994v1#S6)，理解乘积不等式背后更强的分解结构，并降低统一拆分所需的行数。
 
-- **条件单调性（Q6.2）：**对所选块 $i$，研究条件矩 $H_i(S)=\mathbb E[\prod_{j\ne i}D_j^{p_j}\mid G_i^\top G_i=S]$ 在何种尺寸、行数和指数条件下具有 Loewner 不减的版本，即在正定域上 $S'\succeq S$ 时 $H_i(S')\ge H_i(S)$。
-- **固定顺序拆分（Q6.3）：**能否预先选择一个与协方差 $\Sigma$ 无关的排列 $\pi$，使对所有正定 $\Sigma$、每一步 $1\le r<m$ 都有
+- **条件单调性（Q6.2）**：对所选块 $i$，研究条件矩 $H_i(S)=\mathbb E[\prod_{j\ne i}D_j^{p_j}\mid G_i^\top G_i=S]$ 在何种尺寸、行数和指数条件下具有 Loewner 不减的版本，即在正定域上 $S'\succeq S$ 时 $H_i(S')\ge H_i(S)$。
+- **固定顺序拆分（Q6.3）**：能否预先选择一个与协方差 $\Sigma$ 无关的排列 $\pi$，使对所有正定 $\Sigma$、每一步 $1\le r<m$ 都有
 
-  $$
-  \mathbb E\!\left[\prod_{j=r}^{m}D_{\pi_j}^{p_{\pi_j}}\right]
-  \ge \mathbb E[D_{\pi_r}^{p_{\pi_r}}]\,
-  \mathbb E\!\left[\prod_{j=r+1}^{m}D_{\pi_j}^{p_{\pi_j}}\right]?
-  $$
+```math
+\mathbb E\!\left[\prod_{j=r}^{m}D_{\pi_j}^{p_{\pi_j}}\right]
+\ge \mathbb E[D_{\pi_r}^{p_{\pi_r}}]\,
+\mathbb E\!\left[\prod_{j=r+1}^{m}D_{\pi_j}^{p_{\pi_j}}\right]?
+```
 
 两块的分离可由已有两块不等式处理，因此三块模型的关键在首步。条件单调性、首步分组不等式和整体乘积不等式是三个层次；某种条件函数下降或某个首步失败，不能直接排除其他拆分顺序。
 
 ## 2. 研究方法
 
-**高斯条件分解。** 将标量条件列 $Z$ 白化，令 $X=\|Z\|^2\sim\chi_a^2$。其余两个矩阵块的联合矩阵可写成 $Y=U+Zg^\top$，其中 $U$ 与 $Z$ 独立，残差行协方差为 $R\succ0$。设端块乘积矩的被积函数为 $M=D_A^pD_B^q$，定义秩一尺度路径上的中心矩
+**高斯条件分解。** 将标量条件列 $Z$ 白化，令 $`X=\|Z\|^2\sim\chi_a^2`$。其余两个矩阵块的联合矩阵可写成 $Y=U+Zg^\top$，其中 $U$ 与 $Z$ 独立，残差行协方差为 $R\succ0$。设端块乘积矩的被积函数为 $M=D_A^pD_B^q$，定义秩一尺度路径上的中心矩
 
-$$
+```math
 P(v)=\mathbb E_{R+vgg^\top}[M],\qquad
 \frac{\mathbb E[e^{-tX}M]}{\mathbb E[e^{-tX}]}=P((1+2t)^{-1}).
-$$
+```
 
-若中心矩沿正半定尺度增量不减，则 $P(v)\le P(1)$（$0<v\le1$）。指数倾斜因此给出 $\operatorname{Cov}(e^{-tX},M)\le0$，再由 Bernstein 积分推出 $\operatorname{Cov}(X^h,M)\ge0$（$0<h\le1$）。若进一步证明 $\mathbb E[M\mid X=x]$ 关于 $x$ 不减，一维关联便给出任意 $h>0$ 的分组比较，也覆盖相应矩有限的其他递增测试函数。
+若中心矩沿正半定尺度增量不减，则 $P(v)\le P(1)$（$`0<v\le1`$）。指数倾斜因此给出 $\operatorname{Cov}(e^{-tX},M)\le0$，再由 Bernstein 积分推出 $\operatorname{Cov}(X^h,M)\ge0$（$`0<h\le1`$）。若进一步证明 $\mathbb E[M\mid X=x]$ 关于 $x$ 不减，一维关联便给出任意 $h>0$ 的分组比较，也覆盖相应矩有限的其他递增测试函数。
 
 **条件矩的精确还原。** 当倾斜矩是多项式 $P(v)=\sum_j c_jv^j$ 时，利用 $\mathbb E[X^je^{-tX}]/\mathbb E[e^{-tX}]=2^j(a/2)_jv^j$ 及 Laplace 唯一性，得到
 
-$$
+```math
 \mathbb E[M\mid X=x]=\sum_j\frac{c_j}{2^j(a/2)_j}x^j,
-$$
+```
 
 其中 $(b)_j$ 为上升阶乘。各系数非负是条件单调的直接充分条件。对于非整数幂，则使用非中心卡方矩、Kummer 变换和合并导数的正性分析。
 
@@ -62,15 +62,15 @@ $$
 | 至少三块，宽度 $k_1\ge k_2\ge k_3\ge\cdots$ | $a\ge k_1+k_3$ 是从小块开始逐步拆分的充分条件；因此 $(3,2,1)$ 四行可处理。 | [12-06 起点](2026-12-06-initial-separation.md) |
 | 标量条件块，多个矩阵端块 | $a\ge1+\max_i k_i$ 时条件矩不减。两等宽端块取相同任意正幂时，该整数门槛精确；当 $2(p-q)^2<p+q$ 时，等宽幂对亦有相同门槛。 | [12-06 阈值](2026-12-06-scalar-threshold.md) |
 | 宽 $k_0$ 条件块、两个单位幂标量端块 | Wick 展开给出条件 Loewner 单调的整数门槛 $a\ge\max(k_0,2)$。 | [12-06 起点](2026-12-06-initial-separation.md) |
-| 宽 $(k,l,1)$，端块幂 $(p,1)$ | 对任意正定协方差，标量条件矩单调的精确行数条件是 $a\ge\max(k,l)$ 且 $a>\min(k,l)$。特别地，$(3,2,1)$ 三行中任一矩阵端块取单位幂时，另一端幂和标量幂可任意为正。 | [12-07 结果](wishart/2026-12-07-wishart-log.md) |
+| 宽 $(k,l,1)$，端块幂 $(p,1)$ | 对任意正定协方差，标量条件矩单调的精确行数条件是 $a\ge\max(k,l)$ 且 $a>\min(k,l)$。特别地，$`(3,2,1)`$ 三行中任一矩阵端块取单位幂时，另一端幂和标量幂可任意为正。 | [12-07 结果](wishart/2026-12-07-wishart-log.md) |
 | 宽 $(3,2,1)$，三行、对齐加载 | 两个被加载列及标量列与其他列独立时，任意正矩阵端幂支持 $0<h\le1$ 的标量首步；两个端幂为正整数时，条件矩不减，支持任意 $h>0$。 | [12-06 对齐族](2026-12-06-scalar-threshold.md) |
 | 宽 $(3,2,1)$，三行、双平方 $(2,2,h)$ | 去除对齐限制后，已得到任意正定协方差下 $0<h\le1$ 的标量首步不等式；全部 $h>0$ 仍待解决。 | [12-07 结果](wishart/2026-12-07-wishart-log.md) |
 
-**具体前沿：双平方的四次多项式。** 三行 $(3,2,1)$ 双平方模型的两个矩阵端块白化后，设平方典型相关为 $x,y$，$s=x+y$，$d=xy$。中心联合矩 $F_{\rm wh}=\mathbb E[D_A^2D_B^2]$ 的精确 Wick 多项式为
+**具体前沿：双平方的四次多项式。** 三行 $(3,2,1)$ 双平方模型的两个矩阵端块白化后，设平方典型相关为 $x,y$，$`s=x+y`$，$`d=xy`$。中心联合矩 $F_{\rm wh}=\mathbb E[D_A^2D_B^2]$ 的精确 Wick 多项式为
 
-$$
+```math
 \frac{F_{\rm wh}(x,y)}{2880}=15+40s+8s^2+156d+40sd+15d^2.
-$$
+```
 
 由该式可证明中心矩在正定尺度域上沿非零正半定增量严格增加，因此倾斜四次多项式 $P(v)=\sum_{j=0}^4 c_jv^j$ 的一次项非负，其常数项为正。最新推导也证明了三次项与四次项非负；**二次项 $c_2$ 的统一符号是当前未完成的关键步骤**。系数表与精确样例见[复算脚本](reproduce/2026-12-07-check-double-unit.py)。
 
