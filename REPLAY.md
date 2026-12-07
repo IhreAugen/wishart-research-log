@@ -31,3 +31,5 @@ Python 3.12.16；NumPy 2.3.5；SciPy 1.17.0；SymPy 1.14.0。
 - [reproduce/2026-12-04-nested-flags.py](reproduce/2026-12-04-nested-flags.py)
 - [reproduce/2026-12-05-orthogonal-families.py](reproduce/2026-12-05-orthogonal-families.py)
 - [reproduce/2026-12-06-dependent-endpoints.py](reproduce/2026-12-06-dependent-endpoints.py)
+
+- [2026-12-07 两端平方的整数 Wick 核验](reproduce/2026-12-07-check-double-unit.py)
