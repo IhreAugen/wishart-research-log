@@ -41,7 +41,7 @@ P(v)=\mathbb E_{R+vgg^\top}[M],\qquad
 \frac{\mathbb E[e^{-tX}M]}{\mathbb E[e^{-tX}]}=P((1+2t)^{-1}).
 ```
 
-若中心矩沿正半定尺度增量不减，则 $P(v)\le P(1)$（$`0<v\le1`$）。指数倾斜因此给出 $\operatorname{Cov}(e^{-tX},M)\le0$，再由 Bernstein 积分推出 $\operatorname{Cov}(X^h,M)\ge0$（$`0<h\le1`$）。若进一步证明 $\mathbb E[M\mid X=x]$ 关于 $x$ 不减，一维关联便给出任意 $h>0$ 的分组比较，也覆盖相应矩有限的其他递增测试函数。
+若中心矩沿正半定尺度增量不减，则 $P(v)\le P(1)$（$`0<v\le1`$）。指数倾斜因此给出 $\mathrm{Cov}(e^{-tX},M)\le0$，再由 Bernstein 积分推出 $\mathrm{Cov}(X^h,M)\ge0$（$`0<h\le1`$）。若进一步证明 $\mathbb E[M\mid X=x]$ 关于 $x$ 不减，一维关联便给出任意 $h>0$ 的分组比较，也覆盖相应矩有限的其他递增测试函数。
 
 **条件矩的精确还原。** 当倾斜矩是多项式 $P(v)=\sum_j c_jv^j$ 时，利用 $\mathbb E[X^je^{-tX}]/\mathbb E[e^{-tX}]=2^j(a/2)_jv^j$ 及 Laplace 唯一性，得到
 
