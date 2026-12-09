@@ -33,3 +33,7 @@ Python 3.12.16；NumPy 2.3.5；SciPy 1.17.0；SymPy 1.14.0。
 - [reproduce/2026-12-06-dependent-endpoints.py](reproduce/2026-12-06-dependent-endpoints.py)
 
 - [2026-12-07 两端平方的整数 Wick 核验](reproduce/2026-12-07-check-double-unit.py)
+
+- [2026-12-08 较弱奇异方向的 630 项有理数核验](reproduce/2026-12-08-verify-weak-axis.py)。
+- [2026-12-09 单位幂门槛的精确代数复算](reproduce/2026-12-09-verify-single-unit.py)
+- [2026-12-09 直接拆分的比值、六次式及负对照](reproduce/2026-12-09-verify-direct-split.py)

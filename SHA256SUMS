@@ -1,9 +1,10 @@
 110c3e90d716c61696819e2b4f6fac676068baed1c664351ec719ace370b0964  ./2026-12-06-initial-separation.md
 9f0d68b9c80d0a9af39b1f895a1d911aeef804c1f79b57bd03b4c76015c9a1c5  ./2026-12-06-scalar-threshold.md
-bcb918cd86585e8aaf92ce16a0fe9a2c31573f075ad1b045344618748e2b6377  ./HISTORY.md
-d076ddff495e908f7c737a4f042ed144c3b9af1f49aa0e3311c60ccc0c12ac2c  ./README.md
-a04454cd73c20e3b9d738e55417e0367e4288481d677be3e6df2e73a41f827d2  ./REPLAY.md
-677190bc28b3c50bf9c0655e4327b26e68d7acbcec8bafdf73ff8b169d1c7e11  ./RESEARCH_PLAN.md
+a56fe818544600f678f3fbb8f5aac07e4b9819b4bb7985d33ab25163bd57dec4  ./HISTORY.md
+c1bfebaf0a496acd0758f3bd90b0c8e803444752fec4710293adf699a6fd0ce0  ./README.md
+b730124f6d8cb2b00814e1a262142c23911340be88ba523e2d69952badd83801  ./REPLAY.md
+f8e46c002b5a09ace8635e44e1d75ffd8018a07a1e10ba1fed97af6d52f3ebd7  ./RESEARCH_PLAN.md
+5f7917dcaf40321dcc91947d30cdda7a6da57ddc4e2fbab83e20b5d50318d87f  ./dot-free-exploration/2026-12-05-diffusion-crossing.md
 21c46b5c845a3c44bf3320877247cb2dcff64c5c28773ad352372c75377a46a7  ./reproduce/2026-11-28-finite-q-certificate.js
 8b4c9dac878d4ff1d9b624ef75c6078b7794eb522b2d6f5394bb152627b5552f  ./reproduce/2026-12-02-rank-one-beta.py
 2c62aec60a2ae2129fa993ad23104782ddec1f768343a1f0b2fbd82591f16981  ./reproduce/2026-12-03-matrix-beta.py
@@ -11,6 +12,9 @@ a04454cd73c20e3b9d738e55417e0367e4288481d677be3e6df2e73a41f827d2  ./REPLAY.md
 5332d70a8d5a5968ccedbb70e0eab4ded238789d4ee88840a9fbcc62f2566fec  ./reproduce/2026-12-05-orthogonal-families.py
 6098a2ed3331f35e488056da29c9164bdeaf8d6975d359f57e54908c1a566161  ./reproduce/2026-12-06-dependent-endpoints.py
 a1799138154c37302ba551c7e296e376f10486380a916df9b1bb5507d27d7555  ./reproduce/2026-12-07-check-double-unit.py
+a3c649dbe5998356cb1ed2b712b0d9f4f4ff7c274e8a1e9e648ddd6204018a8f  ./reproduce/2026-12-08-verify-weak-axis.py
+73ef61a5dbec09940e6150dcf717494f2422462b335d7edb3f765f036f0873e2  ./reproduce/2026-12-09-verify-direct-split.py
+dbd679f0bb539c52bc90ee8bd1ea6550e2d48ab05988909b28891d7f93259085  ./reproduce/2026-12-09-verify-single-unit.py
 088f4dae0cb14d815209b50218cb7c97aa4a9c32a070a7f0cf020ec2a236aeb3  ./reproduce/round-08/audit_correlated_cubic.py
 468b072ca74cdf919f7512a239779faffcbc45188001c78ba797440457e0bf2b  ./reproduce/round-08/verify_round8.py
 69c8456797ed5a5189631b2c76593a127d3249c2bcc74daf5c461146beab89f4  ./reproduce/round-09/audit_beta_slice.py
@@ -51,4 +55,8 @@ d767c365f48f3efc8886bdbf6341a55e2abbb03f4bae4b057c0649e2979d8639  ./reproduce/ro
 849d32521b10249d4b382eddc765c0d58e7737853d36ffa88e6f1be121e94cf7  ./reproduce/round-29/results.json
 3bd99c5c8d92bda689d45dc0ab788a7bc625cd8191885395a37e3cdd11eaddcb  ./reproduce/round-29/verify.py
 9d15bca7a70484c014748eeea900107bf9f10e61e4d0dc761ea1caa44734a294  ./requirements.txt
+110c3e90d716c61696819e2b4f6fac676068baed1c664351ec719ace370b0964  ./wishart/2026-12-06-successive-separation.md
 2888f8077d0a26b606f6160c3b94951aa704bb77642a06aeae77e79d44379601  ./wishart/2026-12-07-wishart-log.md
+f693ed01eeffdb48617c5c5260f1d122691fefce3050e3f328f0f3dd9a6027b8  ./wishart/2026-12-08-wishart-log.md
+233e35bd9988eafaa0d69a85845672d0f9278604bf9faeb322ace9faf6cca522  ./wishart/2026-12-09-direct-split.md
+c852483b01af8eed7a36b6a580ef0503d48809eb21fb216d4978c99f8b3d2ca2  ./wishart/2026-12-09-single-unit-threshold.md
