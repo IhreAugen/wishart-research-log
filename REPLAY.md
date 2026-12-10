@@ -37,3 +37,5 @@ Python 3.12.16；NumPy 2.3.5；SciPy 1.17.0；SymPy 1.14.0。
 - [2026-12-08 较弱奇异方向的 630 项有理数核验](reproduce/2026-12-08-verify-weak-axis.py)。
 - [2026-12-09 单位幂门槛的精确代数复算](reproduce/2026-12-09-verify-single-unit.py)
 - [2026-12-09 直接拆分的比值、六次式及负对照](reproduce/2026-12-09-verify-direct-split.py)
+
+- [2026-12-10 降维恒等式、正性下界与 18 组独立 Wick 校验](reproduce/2026-12-10-verify-planar.py)

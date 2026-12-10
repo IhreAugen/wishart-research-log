@@ -1,6 +1,6 @@
 # Wishart determinant-product research log
 
-公开整理版：记录由窄参数例、失败的推广、精确证书逐步走向整数行下的逐块拆分。独立研究记录不构成优先权或同行评议声明。
+公开整理版：记录由窄参数例、失败的推广、精确证书逐步走向整数行下的逐块拆分。其中由 Dot 完成的推导和复算标为独立探索；引用的外部证明及审计分别注明来源。独立研究记录不构成优先权或同行评议声明。
 
 - **[研究计划与当前结果（Research Plan）](RESEARCH_PLAN.md)**：从这里了解研究动机、数学问题、证明路线、已取得的结果与下一步目标。
 - [历史日志](HISTORY.md)：按可核实日期排列，区分整体乘积、分组比较和条件单调。
@@ -8,6 +8,7 @@
 - [2026-12-07：一端单位幂的精确结果与两端平方](wishart/2026-12-07-wishart-log.md)。
 - [2026-12-08：双平方的奇异方向与精确证书](wishart/2026-12-08-wishart-log.md)。
 - 2026-12-09：[一端单位幂的完整门槛证明](wishart/2026-12-09-single-unit-threshold.md)；[双平方的定向六次判定](wishart/2026-12-09-direct-split.md)。
+- [2026-12-10：双平方模型的精确降维](wishart/2026-12-10-planar-reduction.md)。
 - [复现代码](reproduce/)：只保留可独立执行且通过复跑的现存脚本。历史轮次编号不是日期，不同轮采用的参数域可能不同。早期脚本主要核对局部推导，不自动证明文档中的完整命题。
 - [复跑清单](REPLAY.md)：验证的脚本名和方法说明。
 
@@ -16,3 +17,7 @@
 先执行 `python -m pip install -r requirements.txt`；再执行 `python reproduce/路径.py`。如使用 JavaScript 版本，执行 `node reproduce/路径.js`。部分精确检验在脚本所在目录生成 JSON，不需网络。积分、准蒙特卡洛和抽样结果是数值核对，不当作精确证明。
 
 相关公开文献：[原问题](https://arxiv.org/abs/2311.00202)；[Wang 的预印本与问题 6.2–6.3](https://arxiv.org/html/2611.40994v1#S6)。
+
+## 反馈与勘误
+
+欢迎在 [GitHub Issues](https://github.com/IhreAugen/wishart-research-log/issues) 提交勘误、复现问题或相关文献。若报告复现差异，请附文件或提交、参数、运行命令和预期/实际结果；请勿贴出私人材料。
