@@ -39,3 +39,11 @@ Python 3.12.16；NumPy 2.3.5；SciPy 1.17.0；SymPy 1.14.0。
 - [2026-12-09 直接拆分的比值、六次式及负对照](reproduce/2026-12-09-verify-direct-split.py)
 
 - [2026-12-10 降维恒等式、正性下界与 18 组独立 Wick 校验](reproduce/2026-12-10-verify-planar.py)
+
+- [2026-12-11 配方、交叉项扰动及新增 9 个精确 Wick 检查](reproduce/2026-12-11-verify-negative-planar.py)
+
+- [2026-12-12 正交公式、Gamma 比和 5 个新增精确 Wick 对照](reproduce/2026-12-12-verify-polar.py)；[7783 盒的向内区间证书](reproduce/2026-12-12-verify-inward.js)。
+
+- 2026-12-13：[整数 de Casteljau](reproduce/2026-12-13-verify-general-planar.py)；[独立 18 盒有理核验及 Wick 对照](reproduce/2026-12-13-audit-general-planar.py)。
+
+本次发布前复跑了 12 月 11 至 13 日新增的五个脚本。两套一般平面核验一致，独立审计覆盖 18 盒、4,975 个有理 Bernstein 系数及两行的严格反例。
