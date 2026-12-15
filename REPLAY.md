@@ -47,3 +47,9 @@ Python 3.12.16；NumPy 2.3.5；SciPy 1.17.0；SymPy 1.14.0。
 - 2026-12-13：[整数 de Casteljau](reproduce/2026-12-13-verify-general-planar.py)；[独立 18 盒有理核验及 Wick 对照](reproduce/2026-12-13-audit-general-planar.py)。
 
 本次发布前复跑了 12 月 11 至 13 日新增的五个脚本。两套一般平面核验一致，独立审计覆盖 18 盒、4,975 个有理 Bernstein 系数及两行的严格反例。
+
+- [2026-12-14：Wick 精确反例与独立 Gram 消元](reproduce/2026-12-14-verify-width-threshold.py)。
+
+- [2026-12-15：满秩相邻宽度的精确 Wick 回归](reproduce/2026-12-15-verify-gap-one-local.py)。
+
+发布前，两条新增 Python 核验均通过，分别复算了等宽反例的有理符号、Gram 消元，以及满秩例中的严格正二次项。
