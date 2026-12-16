@@ -53,3 +53,13 @@ Python 3.12.16；NumPy 2.3.5；SciPy 1.17.0；SymPy 1.14.0。
 - [2026-12-15：满秩相邻宽度的精确 Wick 回归](reproduce/2026-12-15-verify-gap-one-local.py)。
 
 发布前，两条新增 Python 核验均通过，分别复算了等宽反例的有理符号、Gram 消元，以及满秩例中的严格正二次项。
+
+### 2026-12-16 单位幂条件多项式
+
+从仓库根目录运行[复算脚本](reproduce/2026-12-16-check-unit-endpoint.py)，只用 Python 标准库，需启用断言。
+
+```sh
+python3 reproduce/2026-12-16-check-unit-endpoint.py
+```
+
+程序对三行、块宽 (3,2,1)、两端单位幂的七组输入做整数 Wick 展开。每行依次输出交叉协方差、加载向量、条件多项式的一次和二次系数。零加载的两个系数均为零，另外六组的一次系数严格为正。最后一行应为 `PASS: seven rational fixtures, shift/scale/gradient identities.`。一般参数的结论见[解析证明](wishart/2026-12-16-unit-endpoint.md)。

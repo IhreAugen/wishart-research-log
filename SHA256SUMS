@@ -1,9 +1,9 @@
 110c3e90d716c61696819e2b4f6fac676068baed1c664351ec719ace370b0964  ./2026-12-06-initial-separation.md
 9f0d68b9c80d0a9af39b1f895a1d911aeef804c1f79b57bd03b4c76015c9a1c5  ./2026-12-06-scalar-threshold.md
-7b45e136b03384edb6cc853d5b1de5e821b93581d97f0a0a0137f13c5ccb55b0  ./HISTORY.md
-8f94e32ff3a6019ccd207c7f8ab85f04e25ef8bb4c30b7f42cc889cd27492c36  ./README.md
-c1c3f108f44a08d151422b0713f228abe96e51f59a9d82a11af1546ed07f626e  ./REPLAY.md
-6ad0696a56e92912bcd422eed3cbb724642762e9440292f207cc0b0ed95234fd  ./RESEARCH_PLAN.md
+d22d5243c7592610a1f9cefe468d9eab38918ebdc52caaa78d5d3fc237a6b6c2  ./HISTORY.md
+5e33d717b91a869cc20e5b9e12cdf73c1a74da02cdd57b8a6ef6ee4f4a820128  ./README.md
+704b2e670767371a805c24cb421f90bbe0c3c30a1266e6cc96b8a417c761cd54  ./REPLAY.md
+0fda09190c79e3eb2889e97f515a8783a7160702ac8349785f10e79c468d9bf2  ./RESEARCH_PLAN.md
 5f7917dcaf40321dcc91947d30cdda7a6da57ddc4e2fbab83e20b5d50318d87f  ./dot-free-exploration/2026-12-05-diffusion-crossing.md
 21c46b5c845a3c44bf3320877247cb2dcff64c5c28773ad352372c75377a46a7  ./reproduce/2026-11-28-finite-q-certificate.js
 8b4c9dac878d4ff1d9b624ef75c6078b7794eb522b2d6f5394bb152627b5552f  ./reproduce/2026-12-02-rank-one-beta.py
@@ -23,6 +23,7 @@ e4b522aba268ba857258c3b99d7e6407b74ead444dd4956fb0079c92645a4dd1  ./reproduce/20
 91e661cc65eccfb0968043ac54dcea577d77b721e73ebf1c4d7301ddd48bf8df  ./reproduce/2026-12-13-verify-general-planar.py
 370fd583d3d2a43adac4a7aff83e0171f4b1ca937aded53920eebf75b3a020dd  ./reproduce/2026-12-14-verify-width-threshold.py
 4b582f2db4de06ba819eda5d6b3f08a6117b0c94cd7b9d4293696870dbe61f16  ./reproduce/2026-12-15-verify-gap-one-local.py
+e7a08108769f0eeed7c901475c259c5e69a5b8c169846e3bb99e77d9735ac5f0  ./reproduce/2026-12-16-check-unit-endpoint.py
 088f4dae0cb14d815209b50218cb7c97aa4a9c32a070a7f0cf020ec2a236aeb3  ./reproduce/round-08/audit_correlated_cubic.py
 468b072ca74cdf919f7512a239779faffcbc45188001c78ba797440457e0bf2b  ./reproduce/round-08/verify_round8.py
 69c8456797ed5a5189631b2c76593a127d3249c2bcc74daf5c461146beab89f4  ./reproduce/round-09/audit_beta_slice.py
@@ -72,5 +73,6 @@ c852483b01af8eed7a36b6a580ef0503d48809eb21fb216d4978c99f8b3d2ca2  ./wishart/2026
 d494c92ed683ff9fa5dc1fdbbc19c4dcac3ba2ae652739a234b6aaf2178342c7  ./wishart/2026-12-11-negative-planar.md
 dcb8d78e4e717327381af01ed3bb953dfa3d454aebeeed71f265c262b450f64f  ./wishart/2026-12-12-polar-bands.md
 deb641a53c8bb781c5c4b13fdc791d5c77adeb46d93128bb8dd9a4e82e4a2d85  ./wishart/2026-12-13-general-planar.md
-354721df08668a2f0fa145762bd2fc18afedc55893a2767e3b79ce0fa5f79b50  ./wishart/2026-12-14-width-threshold.md
+e33151311f008844d3a64f0b731ff2d8afafcab891df370e0cdc60d1d2be8210  ./wishart/2026-12-14-width-threshold.md
 4d4cd8c3905d5b755fd6b5cd70ffa1a775b382531797533650e61e9ec5755f27  ./wishart/2026-12-15-gap-one-local.md
+8610fdcfdbde93a4452bca766cd4b0cc9c6557fa0ab94ae8d47f1060a1975cbb  ./wishart/2026-12-16-unit-endpoint.md

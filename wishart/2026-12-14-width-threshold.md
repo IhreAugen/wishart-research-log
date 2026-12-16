@@ -50,3 +50,5 @@ pq(p+q)H(s^2c^2)-c^2[2spq+s^2(p^2+q^2)]H'(s^2c^2).
 [独立整数复算](../reproduce/2026-12-14-verify-width-threshold.py)给出两行 $(2,2,1)$ 、幂 $(1,5,1)$ 、 $s=0.99,\lambda=0.01$ 的精确负值；在相同 $s,\lambda$ 下，等强度反向加载则给正值。用直接 Wick 递推核对这两个符号，并以独立高斯扩列例核对消元的归一化。数值样本不替代上述连续幂证明。
 
 与 Haoming Wang, *A subharmonicity principle with applications to product inequalities*, [arXiv:2611.40994v1 §6 Q6.2–6.3](https://arxiv.org/html/2611.40994v1#S6) 对照：这里研究实高斯整数行、标量首块的逐步分组，而非复述其整体行列式乘积结论。正向投影次调和及等强度反例是本项目 [12-06 札记](../2026-12-06-scalar-threshold.md) 的已有结果；新步骤是无关列消元和用不等强度移除旧幂区限制。超几何端点采用 [DLMF §15.4(ii)](https://dlmf.nist.gov/15.4.E20)。一般相邻块宽仍未解决。
+
+**2026-12-16 文献补记。** Guangqian Zhao，[arXiv:2612.13579v1，Cor. 3.1 及 (3.5) 后的例子](https://arxiv.org/html/2612.13579v1#S3)已给出等宽秩一的分组充分性和最低行数时全单位幂的失败。本页区分条件单调与分组比较，并记录任意固定正幂反例的额外范围；不据此声称优先权。[逐项比较](2026-12-16-unit-endpoint.md)。
