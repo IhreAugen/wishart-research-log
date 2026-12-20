@@ -63,3 +63,34 @@ python3 reproduce/2026-12-16-check-unit-endpoint.py
 ```
 
 程序对三行、块宽 (3,2,1)、两端单位幂的七组输入做整数 Wick 展开。每行依次输出交叉协方差、加载向量、条件多项式的一次和二次系数。零加载的两个系数均为零，另外六组的一次系数严格为正。最后一行应为 `PASS: seven rational fixtures, shift/scale/gradient identities.`。一般参数的结论见[解析证明](wishart/2026-12-16-unit-endpoint.md)。
+
+### 2026-12-17 至 18 日 · 两行条件矩
+
+在仓库根目录执行以下命令。依赖 NumPy 和 SymPy，请保持 Python 断言开启。
+
+```sh
+python3 reproduce/2026-12-17-verify-two-row-squares.py
+python3 reproduce/2026-12-18-verify-two-row-asymmetric.py
+sha256sum -c SHA256SUMS
+```
+
+macOS 可用 `shasum -a 256 -c SHA256SUMS` 执行最后一步。
+
+| 程序 | 精确核验 | 独立数值核对 |
+| --- | --- | --- |
+| [双平方](reproduce/2026-12-17-verify-two-row-squares.py) | 重建[四次多项式](wishart/2026-12-17-two-row-squares.md)，核对两个二次型行列式 | 48 组，每维 5 个节点 |
+| [非对称端幂](reproduce/2026-12-18-verify-two-row-asymmetric.py) | 重建两组五次多项式，验证[Gram 证书](wishart/2026-12-18-two-row-asymmetric.md)中的顺序主子式和系数符号 | 96 组，每维 6 个节点 |
+
+两个程序都应输出 `PASS`。数值部分用 Gauss–Hermite 张量积分直接计算原条件矩，最大误差按绝对差除以预测值绝对值与 1 的较大者计算，阈值为 `1e-11`。末位随平台浮动，连续参数范围由符号证明覆盖。
+
+### 2026-12-19 至 20 日 · 单端加载和一行门槛
+
+从仓库根目录执行，需 NumPy、SciPy 和启用断言的 Python。
+
+```sh
+python3 reproduce/2026-12-19-verify-single-loaded.py
+python3 reproduce/2026-12-20-verify-scalar-cutoff.py
+```
+
+- [12 月 19 日程序](reproduce/2026-12-19-verify-single-loaded.py)应报告 20 个径向壳和 27 个相关高斯非整数幂算例的相邻差值均为正。前者使用圆周离散积分，后者使用固定种子的 Sobol 点，均为数值核对。[一般证明](wishart/2026-12-19-single-loaded.md)
+- [12 月 20 日程序](reproduce/2026-12-20-verify-scalar-cutoff.py)应报告 `PASS`。直接高斯积分与 Beta 积分在 45 组输入上交叉核对导数，另以分数运算精确验证反例中归一化二阶导数为 $`-1/8`$。[必要性与充分性证明](wishart/2026-12-20-scalar-cutoff.md)

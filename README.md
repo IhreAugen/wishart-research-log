@@ -15,6 +15,10 @@
 - [2026-12-14：等宽精确门槛与不等宽消元](wishart/2026-12-14-width-threshold.md)。
 - [2026-12-15：相邻块宽的弱加载拆分](wishart/2026-12-15-gap-one-local.md)。
 - [2026-12-16：不等宽单位幂的尺度梯度证明](wishart/2026-12-16-unit-endpoint.md) · [七组精确复算](reproduce/2026-12-16-check-unit-endpoint.py)。
+- [2026-12-17：两行双平方的条件单调性](wishart/2026-12-17-two-row-squares.md) · [符号复算](reproduce/2026-12-17-verify-two-row-squares.py)。
+- [2026-12-18：两行非对称端幂的标量首拆](wishart/2026-12-18-two-row-asymmetric.md) · [Gram 证书复算](reproduce/2026-12-18-verify-two-row-asymmetric.py)。
+- [2026-12-19：单端秩一加载的条件单调性](wishart/2026-12-19-single-loaded.md) · [数值核对](reproduce/2026-12-19-verify-single-loaded.py)。
+- [2026-12-20：一行单端加载的精确相关门槛](wishart/2026-12-20-scalar-cutoff.md) · [反例与积分核对](reproduce/2026-12-20-verify-scalar-cutoff.py)。
 - [复现代码](reproduce/)：只保留可独立执行且通过复跑的现存脚本。历史轮次编号不是日期，不同轮采用的参数域可能不同。早期脚本主要核对局部推导，不自动证明文档中的完整命题。
 - [复跑清单](REPLAY.md)：验证的脚本名和方法说明。
 
@@ -22,7 +26,7 @@
 
 先执行 `python -m pip install -r requirements.txt`；再执行 `python reproduce/路径.py`。如使用 JavaScript 版本，执行 `node reproduce/路径.js`。部分精确检验在脚本所在目录生成 JSON，不需网络。积分、准蒙特卡洛和抽样结果是数值核对，不当作精确证明。
 
-相关公开文献：[原问题](https://arxiv.org/abs/2311.00202)；[Wang 的预印本与问题 6.2–6.3](https://arxiv.org/html/2611.40994v1#S6)。
+相关公开文献：[原问题](https://arxiv.org/abs/2311.00202)；[Wang 的预印本与问题 6.2–6.3](https://arxiv.org/html/2611.40994v1#Sx1.Thmquestion2)。
 
 ## 反馈与勘误
 
