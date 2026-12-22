@@ -94,3 +94,15 @@ python3 reproduce/2026-12-20-verify-scalar-cutoff.py
 
 - [12 月 19 日程序](reproduce/2026-12-19-verify-single-loaded.py)应报告 20 个径向壳和 27 个相关高斯非整数幂算例的相邻差值均为正。前者使用圆周离散积分，后者使用固定种子的 Sobol 点，均为数值核对。[一般证明](wishart/2026-12-19-single-loaded.md)
 - [12 月 20 日程序](reproduce/2026-12-20-verify-scalar-cutoff.py)应报告 `PASS`。直接高斯积分与 Beta 积分在 45 组输入上交叉核对导数，另以分数运算精确验证反例中归一化二阶导数为 $`-1/8`$。[必要性与充分性证明](wishart/2026-12-20-scalar-cutoff.md)
+
+### 2026-12-21 至 22 日 · 固定顺序、自适应首拆与强加载
+
+```bash
+python3 reproduce/2026-12-21-check-three-scalar-order.py
+python3 reproduce/2026-12-22-check-adaptive-strong.py
+```
+
+- [12 月 21 日程序](reproduce/2026-12-21-check-three-scalar-order.py)需 mpmath。预期通过 8 组高精度导数核对，并用分数运算核验 Wang 反例和 8,207 组自适应网格点。[固定顺序证明](wishart/2026-12-21-three-scalar-order.md)
+- [12 月 22 日程序](reproduce/2026-12-22-check-adaptive-strong.py)只需标准库。预期通过 400 组严格正定反例、51,760 组有理网格检查。两种算法应得到强加载极限矩 $`C=2555136/625`$ 和归一化协方差极限 $`10624255488/25`$。[自适应与强加载证明](wishart/2026-12-22-adaptive-and-strong.md)
+
+网格与极限算例只核对有限输入。一般正幂的结论及其适用范围见各自的解析证明。

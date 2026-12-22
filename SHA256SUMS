@@ -1,9 +1,9 @@
 110c3e90d716c61696819e2b4f6fac676068baed1c664351ec719ace370b0964  ./2026-12-06-initial-separation.md
 9f0d68b9c80d0a9af39b1f895a1d911aeef804c1f79b57bd03b4c76015c9a1c5  ./2026-12-06-scalar-threshold.md
-ce55cbe0ffc6af6579422d8e0f6fb5e3a9163e402e1cecb214c2762a45ae1474  ./HISTORY.md
-6acc1c96dbd46192b1cb47676faf6526450949e0b7eb0ce643738509297e1eb2  ./README.md
-227a07f2085923d68edd442c3fa51672b8912bc44f877c4cc828f6e60d3bbdf3  ./REPLAY.md
-e989bd897387f6b65d32563e5c1ac14573b308c29742195960e0f0ca798e14b3  ./RESEARCH_PLAN.md
+b79f70adb7a8e3fc11726e751d39933b4e22b55ba172191ed74b6321cc6585d9  ./HISTORY.md
+4a6f8fed3d46c06b05cc46744c5182809d659ca9d5e7d436133574ae6fa00507  ./README.md
+b265c5f9cc3fb761ec045efdc3a2ce442223a1681c10f5fe32acc5242c0a56e3  ./REPLAY.md
+8c112670983d3cc6233d7c15d324acd5faa8a25d4e12d259b9113e62dcec5bae  ./RESEARCH_PLAN.md
 5f7917dcaf40321dcc91947d30cdda7a6da57ddc4e2fbab83e20b5d50318d87f  ./dot-free-exploration/2026-12-05-diffusion-crossing.md
 21c46b5c845a3c44bf3320877247cb2dcff64c5c28773ad352372c75377a46a7  ./reproduce/2026-11-28-finite-q-certificate.js
 8b4c9dac878d4ff1d9b624ef75c6078b7794eb522b2d6f5394bb152627b5552f  ./reproduce/2026-12-02-rank-one-beta.py
@@ -28,6 +28,8 @@ e7a08108769f0eeed7c901475c259c5e69a5b8c169846e3bb99e77d9735ac5f0  ./reproduce/20
 0c0fbb24028416a30d0856217a7b73c26454967667ae81849f221b7929d454aa  ./reproduce/2026-12-18-verify-two-row-asymmetric.py
 4eed3245a61a16160b6edb558b41efb23a53f6fedb24b86d375c6e72624bdc0d  ./reproduce/2026-12-19-verify-single-loaded.py
 5354d41d4236ff91727e3f1cc2cd93505ca3803311d59bc7caa7fc9348f0bb28  ./reproduce/2026-12-20-verify-scalar-cutoff.py
+54004a00fb03d23134b9ac2d03d2ce33693ab11b7d2aa5d8cf2b523bc449dae4  ./reproduce/2026-12-21-check-three-scalar-order.py
+4f53faaeb818dc0d9720bad7fbd41379cdc4f82ad3f0009504aae6b987a8ac1e  ./reproduce/2026-12-22-check-adaptive-strong.py
 088f4dae0cb14d815209b50218cb7c97aa4a9c32a070a7f0cf020ec2a236aeb3  ./reproduce/round-08/audit_correlated_cubic.py
 468b072ca74cdf919f7512a239779faffcbc45188001c78ba797440457e0bf2b  ./reproduce/round-08/verify_round8.py
 69c8456797ed5a5189631b2c76593a127d3249c2bcc74daf5c461146beab89f4  ./reproduce/round-09/audit_beta_slice.py
@@ -67,7 +69,7 @@ d767c365f48f3efc8886bdbf6341a55e2abbb03f4bae4b057c0649e2979d8639  ./reproduce/ro
 1065c3b706bd5b1a4eef8683a04c16a8b580468f1f0f76183344ff4ba2b2488a  ./reproduce/round-29/independent.py
 849d32521b10249d4b382eddc765c0d58e7737853d36ffa88e6f1be121e94cf7  ./reproduce/round-29/results.json
 3bd99c5c8d92bda689d45dc0ab788a7bc625cd8191885395a37e3cdd11eaddcb  ./reproduce/round-29/verify.py
-9d15bca7a70484c014748eeea900107bf9f10e61e4d0dc761ea1caa44734a294  ./requirements.txt
+748f2774b8e0d4436a24e7f16bb408a2512107a429c533d3d9e63f9f70019cbb  ./requirements.txt
 110c3e90d716c61696819e2b4f6fac676068baed1c664351ec719ace370b0964  ./wishart/2026-12-06-successive-separation.md
 2888f8077d0a26b606f6160c3b94951aa704bb77642a06aeae77e79d44379601  ./wishart/2026-12-07-wishart-log.md
 f693ed01eeffdb48617c5c5260f1d122691fefce3050e3f328f0f3dd9a6027b8  ./wishart/2026-12-08-wishart-log.md
@@ -84,3 +86,5 @@ fcf2ef8bba7d2b8d274dd3a30495f3fa7a2fdd859d32b44e878eeb4de49e1dcd  ./wishart/2026
 e964e94b4ee37090cf76244fdf9ec293bc49f7a5d4e193bb3c1aa00eef383a27  ./wishart/2026-12-18-two-row-asymmetric.md
 1018c2ce1017516dc180b482af27e1075762c97504376e6c9a158d1db2909612  ./wishart/2026-12-19-single-loaded.md
 dd2466bb65b1fd18f87c04061ed43db1a34941b0f1f2b24aa43bbae11f893b08  ./wishart/2026-12-20-scalar-cutoff.md
+d31b6f993ee0298e3780f47b407810d6234cbfaa651f06732633a7ae11b0a8e0  ./wishart/2026-12-21-three-scalar-order.md
+3ae618fee2c8bfdf0cb281f5410b1d2567dcd4c32015115ed8325b2232329662  ./wishart/2026-12-22-adaptive-and-strong.md
