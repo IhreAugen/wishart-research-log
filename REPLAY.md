@@ -106,3 +106,14 @@ python3 reproduce/2026-12-22-check-adaptive-strong.py
 - [12 月 22 日程序](reproduce/2026-12-22-check-adaptive-strong.py)只需标准库。预期通过 400 组严格正定反例、51,760 组有理网格检查。两种算法应得到强加载极限矩 $`C=2555136/625`$ 和归一化协方差极限 $`10624255488/25`$。[自适应与强加载证明](wishart/2026-12-22-adaptive-and-strong.md)
 
 网格与极限算例只核对有限输入。一般正幂的结论及其适用范围见各自的解析证明。
+
+### 2026-12-23 · 尺度微分恒等式
+
+```bash
+python3 reproduce/2026-12-23-check-dilation-score.py
+python3 reproduce/2026-12-23-check-dilation-score-qmc.py
+```
+
+- 精确脚本只需标准库；两组有理多项式分别有 200、5919 个单项式，归一化导数极限为 8、8704/625；所有系数恒等式通过。
+- Sobol 脚本需要 NumPy/SciPy，固定种子 3100–3107，8 组各 $`2^{16}`$ 点及反向样本。仅用于非整数幂数值交叉检查，不能认证全协方差或邻域半径。
+- [解析证明](wishart/2026-12-23-dilation-score.md)。

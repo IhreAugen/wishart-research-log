@@ -1,9 +1,9 @@
 110c3e90d716c61696819e2b4f6fac676068baed1c664351ec719ace370b0964  ./2026-12-06-initial-separation.md
 9f0d68b9c80d0a9af39b1f895a1d911aeef804c1f79b57bd03b4c76015c9a1c5  ./2026-12-06-scalar-threshold.md
-b79f70adb7a8e3fc11726e751d39933b4e22b55ba172191ed74b6321cc6585d9  ./HISTORY.md
-4a6f8fed3d46c06b05cc46744c5182809d659ca9d5e7d436133574ae6fa00507  ./README.md
-b265c5f9cc3fb761ec045efdc3a2ce442223a1681c10f5fe32acc5242c0a56e3  ./REPLAY.md
-8c112670983d3cc6233d7c15d324acd5faa8a25d4e12d259b9113e62dcec5bae  ./RESEARCH_PLAN.md
+3385fd2c026e0e4f29222c60a256a1ae1c0f34b3d1cea79d0b971ef4d6374438  ./HISTORY.md
+612cddac4c92df63ffe33abc989de02c3cfa0a3dd95042e0db8cec60e3f342dd  ./README.md
+c8783cd343ee266edf7bd2c81ea50104310d0e34645cdbcb9fabc881032297f2  ./REPLAY.md
+429a22c2f7c8f6580a041b36bb3810593f12b0d9467df753d95041944e71de66  ./RESEARCH_PLAN.md
 5f7917dcaf40321dcc91947d30cdda7a6da57ddc4e2fbab83e20b5d50318d87f  ./dot-free-exploration/2026-12-05-diffusion-crossing.md
 21c46b5c845a3c44bf3320877247cb2dcff64c5c28773ad352372c75377a46a7  ./reproduce/2026-11-28-finite-q-certificate.js
 8b4c9dac878d4ff1d9b624ef75c6078b7794eb522b2d6f5394bb152627b5552f  ./reproduce/2026-12-02-rank-one-beta.py
@@ -30,6 +30,8 @@ e7a08108769f0eeed7c901475c259c5e69a5b8c169846e3bb99e77d9735ac5f0  ./reproduce/20
 5354d41d4236ff91727e3f1cc2cd93505ca3803311d59bc7caa7fc9348f0bb28  ./reproduce/2026-12-20-verify-scalar-cutoff.py
 54004a00fb03d23134b9ac2d03d2ce33693ab11b7d2aa5d8cf2b523bc449dae4  ./reproduce/2026-12-21-check-three-scalar-order.py
 4f53faaeb818dc0d9720bad7fbd41379cdc4f82ad3f0009504aae6b987a8ac1e  ./reproduce/2026-12-22-check-adaptive-strong.py
+340526f5939221559c6ed70c3680a8af5aa288c06b8e1db1fa8d1656cb72bc47  ./reproduce/2026-12-23-check-dilation-score-qmc.py
+76e2718184b6fb5b3425b605f44bd38027d5103dd0817e96556c306c50c90040  ./reproduce/2026-12-23-check-dilation-score.py
 088f4dae0cb14d815209b50218cb7c97aa4a9c32a070a7f0cf020ec2a236aeb3  ./reproduce/round-08/audit_correlated_cubic.py
 468b072ca74cdf919f7512a239779faffcbc45188001c78ba797440457e0bf2b  ./reproduce/round-08/verify_round8.py
 69c8456797ed5a5189631b2c76593a127d3249c2bcc74daf5c461146beab89f4  ./reproduce/round-09/audit_beta_slice.py
@@ -88,3 +90,4 @@ e964e94b4ee37090cf76244fdf9ec293bc49f7a5d4e193bb3c1aa00eef383a27  ./wishart/2026
 dd2466bb65b1fd18f87c04061ed43db1a34941b0f1f2b24aa43bbae11f893b08  ./wishart/2026-12-20-scalar-cutoff.md
 d31b6f993ee0298e3780f47b407810d6234cbfaa651f06732633a7ae11b0a8e0  ./wishart/2026-12-21-three-scalar-order.md
 3ae618fee2c8bfdf0cb281f5410b1d2567dcd4c32015115ed8325b2232329662  ./wishart/2026-12-22-adaptive-and-strong.md
+7fb27f90f757d423cd793f6b7a84e9b720cdf827ea0338711cefd6ad3b32364a  ./wishart/2026-12-23-dilation-score.md

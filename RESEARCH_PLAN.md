@@ -1,6 +1,6 @@
 # Wishart 逐步拆分：研究计划与当前结果
 
-**最近更新：2026-12-22** · [自适应首拆与强加载](wishart/2026-12-22-adaptive-and-strong.md) · [三标量固定拆分](wishart/2026-12-21-three-scalar-order.md) · [一行模型的精确门槛](wishart/2026-12-20-scalar-cutoff.md) · [单端秩一加载](wishart/2026-12-19-single-loaded.md) · [两行非对称端幂](wishart/2026-12-18-two-row-asymmetric.md) · [两行双平方](wishart/2026-12-17-two-row-squares.md) · [历史日志](HISTORY.md) · [复现清单](REPLAY.md)
+**最近更新：2026-12-23** · [尺度微分恒等式与条件单调邻域](wishart/2026-12-23-dilation-score.md) · [自适应首拆与强加载](wishart/2026-12-22-adaptive-and-strong.md) · [三标量固定拆分](wishart/2026-12-21-three-scalar-order.md) · [一行模型的精确门槛](wishart/2026-12-20-scalar-cutoff.md) · [单端秩一加载](wishart/2026-12-19-single-loaded.md) · [两行非对称端幂](wishart/2026-12-18-two-row-asymmetric.md) · [两行双平方](wishart/2026-12-17-two-row-squares.md) · [历史日志](HISTORY.md) · [复现清单](REPLAY.md)
 
 当前目标是在实高斯矩阵的低整数行数情形下，刻画分块 Gram 行列式的条件单调性，并确定何时能按预先选定的顺序逐块拆分乘积矩。任一矩阵端取单位幂时，[12 月 9 日的证明](wishart/2026-12-09-single-unit-threshold.md)给出了精确行数门槛。不等宽时，最少非退化行数已足够，标量幂可任意为正。两端均取平方时，三行、块宽 $`(3,2,1)`$ 或 $`(2,2,1)`$ 的任意正定行协方差均有标量条件矩单调性，任意标量正幂都可先拆。[完整证明与复算](wishart/2026-12-13-general-planar.md)
 
@@ -8,7 +8,7 @@
 
 如果已知协方差，就可以比较三种分组右侧，选最小者。对幂 $`(q,1,1)`$，条件 Wick 展开把比较化为分段二次函数的符号问题。$`0<q\le1`$ 时，一行总能选出成功的顺序。$`q>1`$ 时，存在同一张正定协方差使三个首步全部失败，因此仍需两行。即使三个首步都失败，整体乘积不等式仍可能成立。[自适应证明与有理反例](wishart/2026-12-22-adaptive-and-strong.md)
 
-**相邻块宽还差哪一步？** 固定残差协方差、正幂和非零加载方向，逐块提取外积的最高阶项后，强加载下归一化的首拆差趋于严格正常数。结合[弱加载证明](wishart/2026-12-15-gap-one-local.md)，三行、宽 $`(3,2,1)`$ 的标量首拆只需继续考察中间强度。这个区间依赖参数，尚未证明条件矩全程单调。[强加载证明](wishart/2026-12-22-adaptive-and-strong.md)
+**相邻块宽还差哪一步？** 12 月 23 日对固定残差正定协方差 $`R`$、任意正实端幂及非零加载方向，利用高斯尺度微分恒等式证明条件矩归一化导数在强加载下趋向严格正常数。若一个基点在原点的二阶导数及全部正加载处的导数严格为正，紧化可得到满维 SPD 邻域中的全强度严格单调性；独立创新构造在最低非退化行数提供这类基点，允许多个块同时加载。任意 SPD 的全程单调及固定顺序问题仍未解决。下一步先分析原点导数和中间加载区间的反例。[解析证明与复算](wishart/2026-12-23-dilation-score.md)
 
 **单端秩一加载。** 给定一个块后，如果只有另一个块的条件均值发生秩一平移，决定单调性的关键是投影后还剩几个方向。设矩阵有 $`a`$ 行，受加载块有 $`\ell`$ 列，消去其中不受加载的 $`\ell-1`$ 列后，余维为 $`d=a-\ell+1`$。当 $`d\ge2`$ 时，所有目标端幂都可以是任意正数。当 $`d=1`$ 时，受加载端幂 $`q\ge1/2`$ 仍然足够。[12 月 19 日证明](wishart/2026-12-19-single-loaded.md)
 
@@ -144,6 +144,7 @@ P(v)=\mathbb E_{R+vgg^\top}[M],\qquad
 - [2026-12-20：一行单端加载的精确相关门槛](wishart/2026-12-20-scalar-cutoff.md) · [反例与积分核对](reproduce/2026-12-20-verify-scalar-cutoff.py)。
 - [2026-12-21：三个标量固定顺序的精确行数](wishart/2026-12-21-three-scalar-order.md)。
 - [2026-12-22：自适应门槛与强加载](wishart/2026-12-22-adaptive-and-strong.md) · [复算](reproduce/2026-12-22-check-adaptive-strong.py)。
+- [2026-12-23：尺度微分恒等式与全强度条件单调邻域](wishart/2026-12-23-dilation-score.md) · [精确复算](reproduce/2026-12-23-check-dilation-score.py) · [Sobol 核对](reproduce/2026-12-23-check-dilation-score-qmc.py)。
 - [全部历史日志](HISTORY.md) · [复现代码](reproduce/) · [复跑清单](REPLAY.md)
 
 每次推送研究更新时，同步更新本页的日期、本次结论及适用范围、证明状态、证据链接和下一步。在日期日志与 `HISTORY.md` 中保留推导和失败路线。

@@ -21,6 +21,7 @@
 - [2026-12-20：一行单端加载的精确相关门槛](wishart/2026-12-20-scalar-cutoff.md) · [反例与积分核对](reproduce/2026-12-20-verify-scalar-cutoff.py)。
 - [2026-12-21：三个标量块的固定顺序恰需两行](wishart/2026-12-21-three-scalar-order.md) · [复算](reproduce/2026-12-21-check-three-scalar-order.py)。
 - [2026-12-22：三标量自适应首拆的精确门槛与强加载首拆](wishart/2026-12-22-adaptive-and-strong.md) · [复算](reproduce/2026-12-22-check-adaptive-strong.py)。
+- [2026-12-23：尺度微分恒等式与全强度条件单调邻域](wishart/2026-12-23-dilation-score.md) · [精确复算](reproduce/2026-12-23-check-dilation-score.py) · [Sobol 核对](reproduce/2026-12-23-check-dilation-score-qmc.py)。
 - [复现代码](reproduce/)：只保留可独立执行且通过复跑的现存脚本。历史轮次编号不是日期，不同轮采用的参数域可能不同。早期脚本主要核对局部推导，不自动证明文档中的完整命题。
 - [复跑清单](REPLAY.md)：验证的脚本名和方法说明。
 
