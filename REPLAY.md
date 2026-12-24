@@ -117,3 +117,11 @@ python3 reproduce/2026-12-23-check-dilation-score-qmc.py
 - 精确脚本只需标准库；两组有理多项式分别有 200、5919 个单项式，归一化导数极限为 8、8704/625；所有系数恒等式通过。
 - Sobol 脚本需要 NumPy/SciPy，固定种子 3100–3107，8 组各 $`2^{16}`$ 点及反向样本。仅用于非整数幂数值交叉检查，不能认证全协方差或邻域半径。
 - [解析证明](wishart/2026-12-23-dilation-score.md)。
+
+## 2026-12-24：尺度梯度
+
+```bash
+python3 reproduce/2026-12-24-check-scale-gradient.py
+```
+
+预期末行：`PASS all exact fixtures and numerical recurrence diagnostics`。核对两组整数 Wick 证书、等宽负对照、符号 Riccati 恒等式及四组高精度级数比较；连续实幂的普遍结论依赖解析证明，而非抽样。
