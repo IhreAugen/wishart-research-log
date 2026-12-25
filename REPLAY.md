@@ -125,3 +125,12 @@ python3 reproduce/2026-12-24-check-scale-gradient.py
 ```
 
 预期末行：`PASS all exact fixtures and numerical recurrence diagnostics`。核对两组整数 Wick 证书、等宽负对照、符号 Riccati 恒等式及四组高精度级数比较；连续实幂的普遍结论依赖解析证明，而非抽样。
+
+## 2026-12-25：Gram 倾斜升维
+
+```bash
+python3 reproduce/2026-12-25-check-gram-tilt.py
+python3 reproduce/2026-12-25-check-gram-tilt-fractional.py
+```
+
+第一个脚本用 SymPy 和标准库核对四组完整条件矩多项式及每个 j 的精确升维等式，末行为 `PASS direct Wick and independent Gram-tilt lifts`。第二个脚本用 NumPy/SciPy 的 Hermite/Laguerre 求积核对 18 组分数窄端幂，末行以 `PASS 18 fractional fixtures` 开头；相对误差阈值 2e-11。数值对照不代替 [解析证明](wishart/2026-12-25-gram-tilt-lift.md)。
