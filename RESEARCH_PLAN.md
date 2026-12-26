@@ -1,6 +1,6 @@
 # Wishart 逐步拆分：研究计划与当前结果
 
-**最近更新：2026-12-25** · [宽端整数幂的 Gram 倾斜升维](wishart/2026-12-25-gram-tilt-lift.md) · [尺度梯度与 Bernstein 首拆](wishart/2026-12-24-scale-gradient.md) · [尺度微分恒等式与条件单调邻域](wishart/2026-12-23-dilation-score.md) · [自适应首拆与强加载](wishart/2026-12-22-adaptive-and-strong.md) · [三标量固定拆分](wishart/2026-12-21-three-scalar-order.md) · [一行模型的精确门槛](wishart/2026-12-20-scalar-cutoff.md) · [单端秩一加载](wishart/2026-12-19-single-loaded.md) · [两行非对称端幂](wishart/2026-12-18-two-row-asymmetric.md) · [两行双平方](wishart/2026-12-17-two-row-squares.md) · [历史日志](HISTORY.md) · [复现清单](REPLAY.md)
+**最近更新：2026-12-26** · [Markov 与角向加权](wishart/2026-12-26-markov-angular-loading.md) · [宽端整数幂的 Gram 倾斜升维](wishart/2026-12-25-gram-tilt-lift.md) · [尺度梯度与 Bernstein 首拆](wishart/2026-12-24-scale-gradient.md) · [尺度微分恒等式与条件单调邻域](wishart/2026-12-23-dilation-score.md) · [自适应首拆与强加载](wishart/2026-12-22-adaptive-and-strong.md) · [三标量固定拆分](wishart/2026-12-21-three-scalar-order.md) · [一行模型的精确门槛](wishart/2026-12-20-scalar-cutoff.md) · [单端秩一加载](wishart/2026-12-19-single-loaded.md) · [两行非对称端幂](wishart/2026-12-18-two-row-asymmetric.md) · [两行双平方](wishart/2026-12-17-two-row-squares.md) · [历史日志](HISTORY.md) · [复现清单](REPLAY.md)
 
 当前目标是在实高斯矩阵的低整数行数情形下，刻画分块 Gram 行列式的条件单调性，并确定何时能按预先选定的顺序逐块拆分乘积矩。任一矩阵端取单位幂时，[12 月 9 日的证明](wishart/2026-12-09-single-unit-threshold.md)给出了精确行数门槛。不等宽时，最少非退化行数已足够，标量幂可任意为正。两端均取平方时，三行、块宽 $`(3,2,1)`$ 或 $`(2,2,1)`$ 的任意正定行协方差均有标量条件矩单调性，任意标量正幂都可先拆。[完整证明与复算](wishart/2026-12-13-general-planar.md)
 
@@ -9,6 +9,8 @@
 如果已知协方差，就可以比较三种分组右侧，选最小者。对幂 $`(q,1,1)`$，条件 Wick 展开把比较化为分段二次函数的符号问题。$`0<q\le1`$ 时，一行总能选出成功的顺序。$`q>1`$ 时，存在同一张正定协方差使三个首步全部失败，因此仍需两行。即使三个首步都失败，整体乘积不等式仍可能成立。[自适应证明与有理反例](wishart/2026-12-22-adaptive-and-strong.md)
 
 **相邻块宽还差哪一步？** 12 月 25 日先对宽端的一列独立残差做偶矩展开，允许这列带有非零加载。再用 Gram 倾斜升维，证明在最少非退化行数下，宽端正整数幂、窄端任意正实幂时的全强度条件矩单调（Q6.2）与任意标量正幂的固定首拆（Q6.3）。宽端非整数幂时，12 月 24 日的尺度梯度仍保证标量指数不超过 1 的全强度首拆，并有零点曲率与强加载正导数，但一般中间加载及其余标量幂仍开放。[整数宽幂证明](wishart/2026-12-25-gram-tilt-lift.md) · [尺度梯度](wishart/2026-12-24-scale-gradient.md)
+
+**非整数幂的两个新子类（12 月 26 日）。** 任意非退化块宽下，若一个目标块的标量回归全部由另一目标块传递，可对任意正实目标幂证明条件单调；两行 (2,1,1) 宽端加载与残差跨块相关向量正交时亦成立。两类均允许两个目标块受加载；固定非零加载的正定残差开邻域由 12-23 结果得到。它们不是任意协方差结论。[证明及复算](wishart/2026-12-26-markov-angular-loading.md)。
 
 **单端秩一加载。** 给定一个块后，如果只有另一个块的条件均值发生秩一平移，决定单调性的关键是投影后还剩几个方向。设矩阵有 $`a`$ 行，受加载块有 $`\ell`$ 列，消去其中不受加载的 $`\ell-1`$ 列后，余维为 $`d=a-\ell+1`$。当 $`d\ge2`$ 时，所有目标端幂都可以是任意正数。当 $`d=1`$ 时，受加载端幂 $`q\ge1/2`$ 仍然足够。[12 月 19 日证明](wishart/2026-12-19-single-loaded.md)
 
@@ -78,6 +80,7 @@ P(v)=\mathbb E_{R+vgg^\top}[M],\qquad
 
 | 研究情形 | 已有结果 | 记录 |
 | --- | --- | --- |
+| 最低非退化行数，任意正实目标幂 | 高斯 Markov 子类（包括等宽）及两行正交加载子类，条件矩全强度不减。任意标量正幂可先拆。 | [12-26 Markov 与角向加权](wishart/2026-12-26-markov-angular-loading.md) |
 | 不等宽最低行数，宽端正整数幂 | 任意 SPD、窄端任意正实幂；标量条件矩全强度不减，任意标量正幂均可固定先拆。 | [12-25 Gram 倾斜升维](wishart/2026-12-25-gram-tilt-lift.md) |
 | 不等宽最低行数，标量首拆 | 任意 SPD、任意正目标幂，标量幂在 (0,1]；原点曲率严格正 | [12-24 证明与复算](wishart/2026-12-24-scale-gradient.md) |
 | 三个标量块，任意正幂 | 预先固定顺序恰需两行。一行反例可依赖首块。 | [12-21 方向导数](wishart/2026-12-21-three-scalar-order.md) |
@@ -122,7 +125,7 @@ P(v)=\mathbb E_{R+vgg^\top}[M],\qquad
 
 ## 4. 下一步研究计划
 
-1. **判定相邻块宽、最低行数、宽端非整数幂时的中间加载。** 12-25 升维已覆盖所有宽端整数幂、窄端任意正实幂，停止逐阶整数证书搜索。尝试非中心一维绝对矩的不引入负保留 Gram 幂的正积分表示，或在非整数宽端幂下寻找中间加载反例；标量指数超过 1 的一般首拆仍需独立判定。
+1. **判定相邻块宽、最低行数、宽端非整数幂时的中间加载。** 12-25 升维已覆盖所有宽端整数幂、窄端任意正实幂，停止逐阶整数证书搜索。12-26 证明 Markov 与两行正交加载子类，避开这些已证区域。尝试一般加载的不引入负保留 Gram 幂的正积分表示，或寻找中间加载反例；标量指数超过 1 的一般首拆仍需独立判定。
 2. **两行模型的非整数宽端幂。** 所有整数宽幂已有 12-25 统一证明。将非整数宽端作为最小测试床，保留正定残差与任意斜向加载；若出现负导数，必须核实完整条件矩而非截断 Taylor 项。
 3. **精简一般双平方正性证明。** 已有可复算的有限 Bernstein 证书。下一步找更短的解析机制，并检验哪些部分可复用到不同整数幂。[12-13 证明](wishart/2026-12-13-general-planar.md)
 4. **刻画一般三标量幂的自适应门槛。** 比较三种首拆差的共同负值区域是否为空。已知 $`(q,1,1)`$ 的判据，三个任意正实幂下仍待证明。
@@ -148,6 +151,7 @@ P(v)=\mathbb E_{R+vgg^\top}[M],\qquad
 - [2026-12-22：自适应门槛与强加载](wishart/2026-12-22-adaptive-and-strong.md) · [复算](reproduce/2026-12-22-check-adaptive-strong.py)。
 - [2026-12-23：尺度微分恒等式与全强度条件单调邻域](wishart/2026-12-23-dilation-score.md) · [精确复算](reproduce/2026-12-23-check-dilation-score.py) · [Sobol 核对](reproduce/2026-12-23-check-dilation-score-qmc.py)。
 - [2026-12-25：宽端整数幂 Gram 倾斜升维](wishart/2026-12-25-gram-tilt-lift.md) · [整数复算](reproduce/2026-12-25-check-gram-tilt.py) · [分数幂核对](reproduce/2026-12-25-check-gram-tilt-fractional.py)。
+- [2026-12-26：非整数幂的 Markov 和角向加权](wishart/2026-12-26-markov-angular-loading.md) · [Markov 复算](reproduce/2026-12-26-check-markov-loading.py) · [角向复算](reproduce/2026-12-26-check-angular-loading.py)。
 - [全部历史日志](HISTORY.md) · [复现代码](reproduce/) · [复跑清单](REPLAY.md)
 
 每次推送研究更新时，同步更新本页的日期、本次结论及适用范围、证明状态、证据链接和下一步。在日期日志与 `HISTORY.md` 中保留推导和失败路线。

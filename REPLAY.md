@@ -134,3 +134,12 @@ python3 reproduce/2026-12-25-check-gram-tilt-fractional.py
 ```
 
 第一个脚本用 SymPy 和标准库核对四组完整条件矩多项式及每个 j 的精确升维等式，末行为 `PASS direct Wick and independent Gram-tilt lifts`。第二个脚本用 NumPy/SciPy 的 Hermite/Laguerre 求积核对 18 组分数窄端幂，末行以 `PASS 18 fractional fixtures` 开头；相对误差阈值 2e-11。数值对照不代替 [解析证明](wishart/2026-12-25-gram-tilt-lift.md)。
+
+## 2026-12-26：Markov 与角向加权
+
+```bash
+python3 reproduce/2026-12-26-check-markov-loading.py
+python3 reproduce/2026-12-26-check-angular-loading.py
+```
+
+两脚本需要 NumPy/SciPy，角向脚本另需 mpmath。第一脚本直接矩阵/独立 Bartlett 倾斜 9 组比较，第二脚本含特殊函数校验、4 组旧整数 Wick 回归、360 个固定半径角向测试、9 组完整矩比较、非中心绝对矩方差负对照及 360 个全斜向有界数值搜索。末行分别为 `PASS paired method benchmarks` 与 `PASS angular fixtures and bounded screen; screen not a proof`。仅为数值回归，普遍结论以[解析证明](wishart/2026-12-26-markov-angular-loading.md)为准。运行会在当前目录生成 JSON 数值结果。

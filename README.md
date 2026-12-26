@@ -24,6 +24,7 @@
 - [2026-12-23：尺度微分恒等式与全强度条件单调邻域](wishart/2026-12-23-dilation-score.md) · [精确复算](reproduce/2026-12-23-check-dilation-score.py) · [Sobol 核对](reproduce/2026-12-23-check-dilation-score-qmc.py)。
 - [2026-12-24：不等宽临界行数的尺度梯度与 Bernstein 首拆](wishart/2026-12-24-scale-gradient.md) · [复算](reproduce/2026-12-24-check-scale-gradient.py)。
 - [2026-12-25：宽端整数幂的精确门槛与 Gram 倾斜升维](wishart/2026-12-25-gram-tilt-lift.md) · [整数复算](reproduce/2026-12-25-check-gram-tilt.py) · [分数幂核对](reproduce/2026-12-25-check-gram-tilt-fractional.py)。
+- [2026-12-26：非整数幂的 Markov 与正交加载子类](wishart/2026-12-26-markov-angular-loading.md) · [Markov 复算](reproduce/2026-12-26-check-markov-loading.py) · [角向复算](reproduce/2026-12-26-check-angular-loading.py)。
 - [复现代码](reproduce/)：只保留可独立执行且通过复跑的现存脚本。历史轮次编号不是日期，不同轮采用的参数域可能不同。早期脚本主要核对局部推导，不自动证明文档中的完整命题。
 - [复跑清单](REPLAY.md)：验证的脚本名和方法说明。
 
