@@ -157,7 +157,7 @@ $`e^{-ysL}H_{p-1,\alpha+1}(H)`$ a mixture of killed positive compound-Poisson la
 ```math
 ysL+\lambda H=\lambda x/2+(1-\lambda)ysL+\lambda D_0s/(1+2vs).
 ```
-This includes $`p=1`$ by taking $`\lambda=0`$. Thus the measure $`\kappa`$ with transform $`K`$ has mass $`K(0)=M'(x)>0`$; after normalization its law is the sum of a Gamma$`(\alpha+p-1,2)`$ variable and an independent nonnegative variable.
+This includes $`p=1`$ by taking $`\lambda=0`$. Thus the measure $`\kappa`$ with transform $`K`$ has mass $`K(0)=M'(x)>0`$; after normalization its law is the sum of a $`\mathrm{Gamma}(\alpha+p-1,2)`$ variable and an independent nonnegative variable.
 
 Assume first $`0<q<1`$ and use the Bernstein integral for $`g(Y)=Y^q`$, with measure $`\sigma(ds)=q\,s^{-q-1}ds/\Gamma(1-q)`$. Differentiating $`F=\int[M(x)-T(s)]\,\sigma(ds)`$ on the interior of the Gram cone yields the derivative matrix entries
 ```math
