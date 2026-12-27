@@ -143,3 +143,29 @@ python3 reproduce/2026-12-26-check-angular-loading.py
 ```
 
 两脚本需要 NumPy/SciPy，角向脚本另需 mpmath。第一脚本直接矩阵/独立 Bartlett 倾斜 9 组比较，第二脚本含特殊函数校验、4 组旧整数 Wick 回归、360 个固定半径角向测试、9 组完整矩比较、非中心绝对矩方差负对照及 360 个全斜向有界数值搜索。末行分别为 `PASS paired method benchmarks` 与 `PASS angular fixtures and bounded screen; screen not a proof`。仅为数值回归，普遍结论以[解析证明](wishart/2026-12-26-markov-angular-loading.md)为准。运行会在当前目录生成 JSON 数值结果。
+
+## 2026-12-27：Poisson 分裂与标量首拆
+
+阅读 [严格证明](wishart/2026-12-27/elementary_theorem.md) · [中文导读](wishart/2026-12-27/READING_GUIDE_ZH.md) · [内部审计](wishart/2026-12-27/independent_audit.md) · [补充定理](wishart/2026-12-27/wide_first_extension.md)。脚本和冻结输出放在 [reproduce/2026-12-27-poisson-split](reproduce/2026-12-27-poisson-split/)。依赖 requirements.txt 中四个 Python 包。请先进入该目录运行核心核验，避免误覆盖旧结果。
+
+```bash
+cd reproduce/2026-12-27-poisson-split
+python verify_laplace.py > replay_laplace.json
+python verify_poisson_split.py > replay_poisson.json
+python audit_independent.py > replay_independent.json
+python audit_increment_high.py > replay_increment.json
+# Optional larger 8 × 2^19-point replay:
+python replay_poisson_refined.py > replay_refined.json
+```
+
+核心脚本含 400 组有理数高斯归约、200 个精确计数恒等式、整数 Wick 回归、55 位高精度恒等式以及直接高斯积分与独立 Poisson/Beta/复合 Poisson 采样对照。后两脚本独立检验一般 SPD 非对角协方差（n=2–4）、整数 Wick 值 158784/25 和两种指数分支的正测度增量。输出 JSON 保存具体参数、种子和误差；准蒙特卡洛只核对公式，不证明一般定理。
+
+补充的宽端首条件化证明可用以下脚本复跑（与标量首拆主定理逻辑独立）：
+
+```bash
+python audit_wide_first_unit.py > replay_wide_unit.json
+python audit_wide_first_fractional.py > replay_wide_fractional.json
+python audit_wide_first_weakcorr.py > replay_wide_weakcorr.json
+```
+
+另保留先前受限变换、径向搜索、wide_first_screen.py / wide_first_gh.py / wide_first_integer.py 的数据与脚本。后两种搜索没有证明两行宽端首条件化的一般情形；误判的负数经过确定性求积纠正。详见内部审计。复跑数值输出允许平台浮点差异，脚本有断言。原始审计数据不需重写。
