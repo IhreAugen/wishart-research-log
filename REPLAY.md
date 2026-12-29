@@ -169,3 +169,76 @@ python audit_wide_first_weakcorr.py > replay_wide_weakcorr.json
 ```
 
 另保留先前受限变换、径向搜索、wide_first_screen.py / wide_first_gh.py / wide_first_integer.py 的数据与脚本。后两种搜索没有证明两行宽端首条件化的一般情形；误判的负数经过确定性求积纠正。详见内部审计。复跑数值输出允许平台浮点差异，脚本有断言。原始审计数据不需重写。
+
+
+## 2026-12-28：两行宽首与三目标的精确门槛
+
+阅读[总览](wishart/2026-12-28/README.md)及[发布核验](wishart/2026-12-28/publication_audit.md)。从仓库根目录执行：
+
+```bash
+cd reproduce/2026-12-28-wide-first
+python block1/verify_binary_split.py
+python block1/verify_three_target_counterexample.py
+python block2/verify_general_binary_split.py
+python block2/verify_three_unit_power_threshold.py
+python block2/verify_separation_tilt.py
+python block3/symbolic_audit.py
+```
+
+上述精确脚本分别检查 96 个二元整数矩、三标量严格反例和 35 个多项式比较、30 个非轴向实分裂形式、80 个原矩与 80 个导数、192 个形状移位多项式与 36 个独立原始行列式加权 Wick 公式，以及符号多项式恒等式。全部断言应通过。解析证明不依赖抽样。
+
+可选浮点数值核对（NumPy/SciPy；与冻结输出允许微小平台差异）：
+
+```bash
+python block1/verify_weak_region.py
+python block2/audit_fractional_derivative.py
+python block2/search_three_gradient.py
+python block2/search_unit_power_many.py
+python block2/search_separation_tilt.py
+```
+
+前三项数值边界与后两项较大字典搜索只做诊断，不是全参数域证书。每个脚本只生成同名 JSON；复现发布冻结数据时建议先复制本目录，以免覆盖冻结数值。
+
+
+## 2026-12-29：宽首最少行数、混合行列式及条件反例
+
+从仓库根目录执行（脚本输出 JSON 到当前目录；建议复制同层两目录后复跑，以保护原始输出）：
+
+```bash
+cd reproduce/2026-12-29-minimal-rows/block1
+python verify_one_wide.py
+python verify_maximum_width.py
+python verify_two_wide_units.py
+python verify_two_wide_general.py
+python order_example_exact.py
+python explore_scalar_power.py
+cd ../block2
+python verify_scalar_powers.py
+python verify_full_unit_target.py
+python verify_auxiliary_spd.py
+python verify_auxiliary_general_spd.py
+python translated_auxiliary_exact.py
+python reader_power_example.py
+python probe_tail_test.py
+python explore_both_nonunit.py
+```
+
+以上 14 个精确复算及诊断；重点为 960 个有理数全矩阵检查、162 个独立 MGF 系列恒等式、三维和四维严格正定有理反例。720 个双非单位幂有限结构化多项式及 Sturm 筛查不是一般定理。另有数值回归时从相应 block 目录运行 verify_fractional_qmc.py、verify_full_fractional_qmc.py、verify_boundary_q62.py、verify_shared_boundary.py、probe_general_power.py；较高精度重复的固定参数存于相应 refine.json，只作数值核对。search_auxiliary_counterexample.py 保留搜索过程，不构成普遍证明。见[内部审计](wishart/2026-12-29/publication_audit.md)与[解析证明](wishart/2026-12-29/README.md)。
+
+### 同日第三轮：任意递增首测试与符号条件值证书
+
+从仓库根目录（建议复制全部三层 block 目录复跑）：
+
+```bash
+cd reproduce/2026-12-29-minimal-rows/block3
+python verify_increasing_first.py
+python gap_derivative_certificate.py
+# Optional numerical replay, including same-case refinement:
+python verify_general_functional_qmc.py
+python verify_general_functional_qmc.py --refine
+# Earlier symbolic exploratory expressions, not necessary for the new proof:
+python critical_gap_tail.py
+python gap_tail_h.py
+```
+
+前两项分别核对 225 个形状/原始复相位 Wick 恒等式、225 个精确上阈值差，及饱和两行第一行列式值条件矩在标量整数幂 0–6 的 Bernstein 符号证书。更强的单对角 C Bernstein 检查不通过，不是 PSD 证书失败；保留于 JSON 后续审查。准蒙特卡洛以不连续阈值首测试对照原始和 Gaussian 后验矩，六个固定协方差与最大误差原参数的重复均保存。数学证明不依赖浮点数值。

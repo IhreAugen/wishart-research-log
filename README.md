@@ -3,6 +3,8 @@
 公开整理版：记录由窄参数例、失败的推广、精确证书逐步走向整数行下的逐块拆分。其中由 Dot 完成的推导和复算标为独立探索；引用的外部证明及审计分别注明来源。独立研究记录不构成优先权或同行评议声明。
 
 - **[研究计划与当前结果（Research Plan）](RESEARCH_PLAN.md)**：从这里了解研究动机、数学问题、证明路线、已取得的结果与下一步目标。
+- **[2026-12-29：最少非退化行数的顺序定理与条件单调反例](wishart/2026-12-29/README.md)** · [单宽与任意标量](wishart/2026-12-29/one_wide_separation.md) · [两宽一标量](wishart/2026-12-29/full_unit_wide_target.md) · [函数型加强](wishart/2026-12-29/increasing_first_test.md) · [中文阅读与审查路线](wishart/2026-12-29/ARTICLE_READING_ORDER_ZH.md)。
+- **[2026-12-28：条件单调与逐步分离的分界](wishart/2026-12-28/README.md)** · [两行宽首的精确反例](wishart/2026-12-28/three_scalar_targets_counterexample.md) · [直接分离证明](wishart/2026-12-28/three_target_separation_tilt.md)。
 - **[2026-12-27：最少非退化行数的标量首拆定理](wishart/2026-12-27/elementary_theorem.md)** · [从高斯向量读懂证明](wishart/2026-12-27/READING_GUIDE_ZH.md) · [内部审计](wishart/2026-12-27/independent_audit.md)。
 - [历史日志](HISTORY.md)：按可核实日期排列，区分整体乘积、分组比较和条件单调。
 - [问题起点](2026-12-06-initial-separation.md)与[12 月 6 日标量门槛](2026-12-06-scalar-threshold.md)：逐步拆分的整数行门槛。

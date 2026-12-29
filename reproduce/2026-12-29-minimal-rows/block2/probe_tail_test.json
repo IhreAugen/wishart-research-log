@@ -1,0 +1,5 @@
+{
+  "fixtures": 300,
+  "bad": "None",
+  "worst": "(Fraction(170143094058325451484889919, 276122091272108259528000000), Fraction(10294610104991, 294098000000), [Fraction(479733523787009, 45905409004500), Fraction(-10588708104991, 45905409004500), Fraction(588196000, 91810818009)], [[Fraction(1009, 9000), Fraction(0, 1), Fraction(10, 3)], [Fraction(0, 1), Fraction(1, 1000), Fraction(0, 1)], [Fraction(10, 3), Fraction(0, 1), Fraction(100001, 1000)]], [[Fraction(1, 1), Fraction(0, 1), Fraction(-1, 1)], [Fraction(0, 1), Fraction(1, 1), Fraction(0, 1)], [Fraction(-1, 1), Fraction(0, 1), Fraction(1, 1)]])"
+}

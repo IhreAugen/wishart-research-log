@@ -1,0 +1,533 @@
+[
+  {
+    "n": 2,
+    "r": 2,
+    "m": 4,
+    "alpha": 0.35,
+    "seed": 203,
+    "powers": [
+      0.25,
+      0.6,
+      1.2,
+      0.9
+    ],
+    "offset_scale": 0.5,
+    "shift_constant": 0.4,
+    "records": [
+      {
+        "base": 1.2233914048687569,
+        "raw_tilt": 2.4087023719705574,
+        "qr_tilt": 2.4100986401840467,
+        "raw_weight_norm": 1.0001210382448056,
+        "pointwise_smaller": 0.05023956298828125,
+        "threshold_fraction": 0.33464813232421875,
+        "threshold_cond_mean": 2.6829036303166385
+      },
+      {
+        "base": 1.2232828642275277,
+        "raw_tilt": 2.4096959839568948,
+        "qr_tilt": 2.4116402164938098,
+        "raw_weight_norm": 0.9999809290877086,
+        "pointwise_smaller": 0.05028533935546875,
+        "threshold_fraction": 0.33506011962890625,
+        "threshold_cond_mean": 2.677694973713416
+      },
+      {
+        "base": 1.2240686214627825,
+        "raw_tilt": 2.4185845099491416,
+        "qr_tilt": 2.411489076091339,
+        "raw_weight_norm": 1.0000972735894886,
+        "pointwise_smaller": 0.04965972900390625,
+        "threshold_fraction": 0.3344573974609375,
+        "threshold_cond_mean": 2.6797667744818403
+      },
+      {
+        "base": 1.2230584251856353,
+        "raw_tilt": 2.4093037672590927,
+        "qr_tilt": 2.4106470449677526,
+        "raw_weight_norm": 0.9999578360600762,
+        "pointwise_smaller": 0.0501556396484375,
+        "threshold_fraction": 0.33392333984375,
+        "threshold_cond_mean": 2.6795658046053923
+      }
+    ],
+    "summary": {
+      "base": 1.2234503289361756,
+      "raw_tilt": 2.4115716582839215,
+      "qr_tilt": 2.410968744434237,
+      "raw_weight_norm": 1.0000392692455198,
+      "pointwise_smaller": 0.05008506774902344,
+      "threshold_fraction": 0.3345222473144531,
+      "threshold_cond_mean": 2.6799827957793214,
+      "theta_max_rel_gap": 0.002942345428038711,
+      "mean_rel_gap": 0.00025007120107899377,
+      "minrep_gain": 1.1867072353152899,
+      "minrep_threshold_gain": 1.4544121094858882
+    }
+  },
+  {
+    "n": 2,
+    "r": 2,
+    "m": 5,
+    "alpha": 0.75,
+    "seed": 204,
+    "powers": [
+      0.4,
+      0.25,
+      0.9,
+      0.5,
+      1.1
+    ],
+    "offset_scale": 1.3,
+    "shift_constant": 0.0,
+    "records": [
+      {
+        "base": 0.25562378623246873,
+        "raw_tilt": 0.5464035569656334,
+        "qr_tilt": 0.5464007176033132,
+        "raw_weight_norm": 0.9999907770750529,
+        "pointwise_smaller": 0.09433746337890625,
+        "threshold_fraction": 0.33400726318359375,
+        "threshold_cond_mean": 0.43031969796005287
+      },
+      {
+        "base": 0.25562444151092184,
+        "raw_tilt": 0.5465743747139901,
+        "qr_tilt": 0.5461398700136022,
+        "raw_weight_norm": 0.9999832633695702,
+        "pointwise_smaller": 0.0950927734375,
+        "threshold_fraction": 0.33437347412109375,
+        "threshold_cond_mean": 0.4307367234856588
+      },
+      {
+        "base": 0.25559718090900563,
+        "raw_tilt": 0.5455419107120807,
+        "qr_tilt": 0.546369538061944,
+        "raw_weight_norm": 0.9999537429659915,
+        "pointwise_smaller": 0.095123291015625,
+        "threshold_fraction": 0.3347320556640625,
+        "threshold_cond_mean": 0.4304517877137017
+      },
+      {
+        "base": 0.2556486844681929,
+        "raw_tilt": 0.5456959993190728,
+        "qr_tilt": 0.5462712641337177,
+        "raw_weight_norm": 0.9999617925148055,
+        "pointwise_smaller": 0.09516143798828125,
+        "threshold_fraction": 0.33414459228515625,
+        "threshold_cond_mean": 0.4302413893171257
+      }
+    ],
+    "summary": {
+      "base": 0.25562352328014726,
+      "raw_tilt": 0.5460539604276943,
+      "qr_tilt": 0.5462953474531442,
+      "raw_weight_norm": 0.9999723939813551,
+      "pointwise_smaller": 0.09492874145507812,
+      "threshold_fraction": 0.33431434631347656,
+      "threshold_cond_mean": 0.4304373996191348,
+      "theta_max_rel_gap": 0.001514775792221182,
+      "mean_rel_gap": 0.00044186176319332656,
+      "minrep_gain": 0.29051542850268036,
+      "minrep_threshold_gain": 0.1745927048489328
+    }
+  },
+  {
+    "n": 3,
+    "r": 3,
+    "m": 5,
+    "alpha": 0.45,
+    "seed": 207,
+    "powers": [
+      0.15,
+      0.6,
+      0.7,
+      1.2,
+      0.45
+    ],
+    "offset_scale": 0.8,
+    "shift_constant": 0.2,
+    "records": [
+      {
+        "base": 1.3464131463881956,
+        "raw_tilt": 2.0664813949271794,
+        "qr_tilt": 2.0640867531859164,
+        "raw_weight_norm": 1.000491205827505,
+        "pointwise_smaller": 0.101959228515625,
+        "threshold_fraction": 0.28350830078125,
+        "threshold_cond_mean": 2.1475377788238323
+      },
+      {
+        "base": 1.345823171756915,
+        "raw_tilt": 2.0655371558606785,
+        "qr_tilt": 2.0598462931451547,
+        "raw_weight_norm": 0.9998627295674618,
+        "pointwise_smaller": 0.10204315185546875,
+        "threshold_fraction": 0.28424835205078125,
+        "threshold_cond_mean": 2.153270817446606
+      },
+      {
+        "base": 1.345738142610157,
+        "raw_tilt": 2.0657509767949818,
+        "qr_tilt": 2.0615377778562647,
+        "raw_weight_norm": 1.0008833965611517,
+        "pointwise_smaller": 0.1024932861328125,
+        "threshold_fraction": 0.284210205078125,
+        "threshold_cond_mean": 2.1466364256942634
+      },
+      {
+        "base": 1.3462580420751071,
+        "raw_tilt": 2.0784895745355447,
+        "qr_tilt": 2.0619161532990806,
+        "raw_weight_norm": 1.0011895992896997,
+        "pointwise_smaller": 0.1025238037109375,
+        "threshold_fraction": 0.2852020263671875,
+        "threshold_cond_mean": 2.1597790202248146
+      }
+    ],
+    "summary": {
+      "base": 1.3460581257075934,
+      "raw_tilt": 2.069064775529596,
+      "qr_tilt": 2.061846744371604,
+      "raw_weight_norm": 1.0006067328114545,
+      "pointwise_smaller": 0.10225486755371094,
+      "threshold_fraction": 0.28429222106933594,
+      "threshold_cond_mean": 2.151806010547379,
+      "theta_max_rel_gap": 0.008037873513889742,
+      "mean_rel_gap": 0.0035007602663465645,
+      "minrep_gain": 0.7140231213882398,
+      "minrep_threshold_gain": 0.8008982830841065
+    }
+  },
+  {
+    "n": 4,
+    "r": 4,
+    "m": 4,
+    "alpha": 0.25,
+    "seed": 211,
+    "powers": [
+      0.4,
+      1.25,
+      0.75,
+      0.2
+    ],
+    "offset_scale": 1.5,
+    "shift_constant": 0.1,
+    "records": [
+      {
+        "base": 0.5500940731351192,
+        "raw_tilt": 0.6096187501740209,
+        "qr_tilt": 0.6092595446835223,
+        "raw_weight_norm": 1.0009543272531443,
+        "pointwise_smaller": 0.206634521484375,
+        "threshold_fraction": 0.2545013427734375,
+        "threshold_cond_mean": 0.681869015011132
+      },
+      {
+        "base": 0.5501871774488789,
+        "raw_tilt": 0.6090607160377068,
+        "qr_tilt": 0.6092757157838958,
+        "raw_weight_norm": 1.0002721973232038,
+        "pointwise_smaller": 0.2049407958984375,
+        "threshold_fraction": 0.254486083984375,
+        "threshold_cond_mean": 0.6814559761044111
+      },
+      {
+        "base": 0.5500605228216539,
+        "raw_tilt": 0.6099038997375509,
+        "qr_tilt": 0.6091303546283369,
+        "raw_weight_norm": 1.0011388114638737,
+        "pointwise_smaller": 0.206146240234375,
+        "threshold_fraction": 0.2541046142578125,
+        "threshold_cond_mean": 0.6815526661559694
+      },
+      {
+        "base": 0.5501003746648236,
+        "raw_tilt": 0.6090693628768349,
+        "qr_tilt": 0.6092260216243348,
+        "raw_weight_norm": 1.0000281530689015,
+        "pointwise_smaller": 0.20540618896484375,
+        "threshold_fraction": 0.25423431396484375,
+        "threshold_cond_mean": 0.6804590077603205
+      }
+    ],
+    "summary": {
+      "base": 0.5501105370176189,
+      "raw_tilt": 0.6094131822065283,
+      "qr_tilt": 0.6092229091800224,
+      "raw_weight_norm": 1.0005983722772807,
+      "pointwise_smaller": 0.2057819366455078,
+      "threshold_fraction": 0.2543315887451172,
+      "threshold_cond_mean": 0.6813341662579582,
+      "theta_max_rel_gap": 0.0012699171915114865,
+      "mean_rel_gap": 0.0003123208658748039,
+      "minrep_gain": 0.059069831806683015,
+      "minrep_threshold_gain": 0.1303586330954969
+    }
+  },
+  {
+    "n": 5,
+    "r": 3,
+    "m": 6,
+    "alpha": 0.5,
+    "seed": 212,
+    "powers": [
+      0.2,
+      0.5,
+      0.7,
+      0.45,
+      0.9,
+      0.3
+    ],
+    "offset_scale": 0.3,
+    "shift_constant": 0.6,
+    "records": [
+      {
+        "base": 1.2605269495321898,
+        "raw_tilt": 2.0007783754264254,
+        "qr_tilt": 1.9904090494382474,
+        "raw_weight_norm": 1.0004448491466733,
+        "pointwise_smaller": 0.00177764892578125,
+        "threshold_fraction": 0.43373870849609375,
+        "threshold_cond_mean": 2.0807380152811072
+      },
+      {
+        "base": 1.25874962646947,
+        "raw_tilt": 1.989645734833644,
+        "qr_tilt": 1.98746359602636,
+        "raw_weight_norm": 1.000051215893549,
+        "pointwise_smaller": 0.0015869140625,
+        "threshold_fraction": 0.43494415283203125,
+        "threshold_cond_mean": 2.0698361314724574
+      },
+      {
+        "base": 1.258947855752929,
+        "raw_tilt": 1.9836611005870473,
+        "qr_tilt": 1.9882237871287372,
+        "raw_weight_norm": 0.9998404816868465,
+        "pointwise_smaller": 0.00148773193359375,
+        "threshold_fraction": 0.4327850341796875,
+        "threshold_cond_mean": 2.0805260682816145
+      },
+      {
+        "base": 1.2589880438381487,
+        "raw_tilt": 1.9884004428872717,
+        "qr_tilt": 1.9882556023313935,
+        "raw_weight_norm": 1.0004202376474511,
+        "pointwise_smaller": 0.00164031982421875,
+        "threshold_fraction": 0.43468475341796875,
+        "threshold_cond_mean": 2.070722135924654
+      }
+    ],
+    "summary": {
+      "base": 1.2593031188981842,
+      "raw_tilt": 1.990621413433597,
+      "qr_tilt": 1.9885880087311845,
+      "raw_weight_norm": 1.00018919609363,
+      "pointwise_smaller": 0.0016231536865234375,
+      "threshold_fraction": 0.4340381622314453,
+      "threshold_cond_mean": 2.0754555877399583,
+      "theta_max_rel_gap": 0.005209645721367983,
+      "mean_rel_gap": 0.0010225369425364559,
+      "minrep_gain": 0.72871396955689,
+      "minrep_threshold_gain": 0.8110865050029874
+    }
+  },
+  {
+    "n": 6,
+    "r": 5,
+    "m": 3,
+    "alpha": 0.4,
+    "seed": 213,
+    "powers": [
+      0.8,
+      0.3,
+      1.2
+    ],
+    "offset_scale": 1.2,
+    "shift_constant": 0.0,
+    "records": [
+      {
+        "base": 0.7506680380165338,
+        "raw_tilt": 0.856333748067529,
+        "qr_tilt": 0.8548292262837172,
+        "raw_weight_norm": 1.001502800351275,
+        "pointwise_smaller": 0.09484100341796875,
+        "threshold_fraction": 0.31005859375,
+        "threshold_cond_mean": 0.9112950401784479
+      },
+      {
+        "base": 0.7507302465887881,
+        "raw_tilt": 0.8559063433120719,
+        "qr_tilt": 0.8549692635061278,
+        "raw_weight_norm": 1.0000215662613021,
+        "pointwise_smaller": 0.0936126708984375,
+        "threshold_fraction": 0.3121185302734375,
+        "threshold_cond_mean": 0.9100702663054141
+      },
+      {
+        "base": 0.7503771592816658,
+        "raw_tilt": 0.855073190708533,
+        "qr_tilt": 0.854662483248338,
+        "raw_weight_norm": 1.000669759326766,
+        "pointwise_smaller": 0.09453582763671875,
+        "threshold_fraction": 0.310546875,
+        "threshold_cond_mean": 0.9091577910382014
+      },
+      {
+        "base": 0.7508828307383462,
+        "raw_tilt": 0.853949585879817,
+        "qr_tilt": 0.8551671009896946,
+        "raw_weight_norm": 0.9996787558303868,
+        "pointwise_smaller": 0.095367431640625,
+        "threshold_fraction": 0.31081390380859375,
+        "threshold_cond_mean": 0.905811088345635
+      }
+    ],
+    "summary": {
+      "base": 0.7506645686563336,
+      "raw_tilt": 0.8553157169919878,
+      "qr_tilt": 0.8549070185069694,
+      "raw_weight_norm": 1.0004682204424324,
+      "pointwise_smaller": 0.0945892333984375,
+      "threshold_fraction": 0.3108844757080078,
+      "threshold_cond_mean": 0.9090835464669245,
+      "theta_max_rel_gap": 0.001760026140370329,
+      "mean_rel_gap": 0.000478061913367159,
+      "minrep_gain": 0.10416118826718335,
+      "minrep_threshold_gain": 0.1549282576072888
+    }
+  },
+  {
+    "n": 3,
+    "r": 2,
+    "m": 5,
+    "alpha": 0.1,
+    "seed": 214,
+    "powers": [
+      0.2,
+      0.4,
+      0.3,
+      0.5,
+      0.6
+    ],
+    "offset_scale": 1.7,
+    "shift_constant": 0.4,
+    "records": [
+      {
+        "base": 0.28131437523758535,
+        "raw_tilt": 0.2907731890673139,
+        "qr_tilt": 0.2907948711482776,
+        "raw_weight_norm": 1.0000276530433092,
+        "pointwise_smaller": 0.161865234375,
+        "threshold_fraction": 0.43431854248046875,
+        "threshold_cond_mean": 0.3394517785413694
+      },
+      {
+        "base": 0.28130979168926834,
+        "raw_tilt": 0.2907453740178033,
+        "qr_tilt": 0.2907615767328654,
+        "raw_weight_norm": 0.9999240950333371,
+        "pointwise_smaller": 0.16070556640625,
+        "threshold_fraction": 0.434539794921875,
+        "threshold_cond_mean": 0.3391280380399045
+      },
+      {
+        "base": 0.28131929950196916,
+        "raw_tilt": 0.29080155328182133,
+        "qr_tilt": 0.29079188129675226,
+        "raw_weight_norm": 0.9999959039787095,
+        "pointwise_smaller": 0.16254425048828125,
+        "threshold_fraction": 0.43424224853515625,
+        "threshold_cond_mean": 0.33949155766189776
+      },
+      {
+        "base": 0.2813157445801962,
+        "raw_tilt": 0.2908560948195259,
+        "qr_tilt": 0.2907679161796794,
+        "raw_weight_norm": 1.0002265479092496,
+        "pointwise_smaller": 0.162078857421875,
+        "threshold_fraction": 0.43508148193359375,
+        "threshold_cond_mean": 0.339572219719124
+      }
+    ],
+    "summary": {
+      "base": 0.28131480275225473,
+      "raw_tilt": 0.2907940527966161,
+      "qr_tilt": 0.2907790613393937,
+      "raw_weight_norm": 1.0000435499911513,
+      "pointwise_smaller": 0.16179847717285156,
+      "threshold_fraction": 0.43454551696777344,
+      "threshold_cond_mean": 0.3394108984905739,
+      "theta_max_rel_gap": 0.00030326124355485503,
+      "mean_rel_gap": 5.155617860975544e-05,
+      "minrep_gain": 0.00945178504359706,
+      "minrep_threshold_gain": 0.05781824635063615
+    }
+  },
+  {
+    "n": 2,
+    "r": 1,
+    "m": 3,
+    "alpha": 0.5,
+    "seed": 215,
+    "powers": [
+      0.25,
+      0.5,
+      1.3
+    ],
+    "offset_scale": 1.1,
+    "shift_constant": 0.0,
+    "records": [
+      {
+        "base": 1.677338697007487,
+        "raw_tilt": 1.8793196484392714,
+        "qr_tilt": 1.8793581916194257,
+        "raw_weight_norm": 0.9999975076041879,
+        "pointwise_smaller": 0.2783355712890625,
+        "threshold_fraction": 0.5488433837890625,
+        "threshold_cond_mean": 1.926454318035653
+      },
+      {
+        "base": 1.6773333258048004,
+        "raw_tilt": 1.8792926103388883,
+        "qr_tilt": 1.8793454913772274,
+        "raw_weight_norm": 1.000001729050818,
+        "pointwise_smaller": 0.27793121337890625,
+        "threshold_fraction": 0.5489425659179688,
+        "threshold_cond_mean": 1.9265292941082997
+      },
+      {
+        "base": 1.677341944586474,
+        "raw_tilt": 1.8793500912071583,
+        "qr_tilt": 1.8793626204300657,
+        "raw_weight_norm": 1.0000005549871887,
+        "pointwise_smaller": 0.2779693603515625,
+        "threshold_fraction": 0.5487747192382812,
+        "threshold_cond_mean": 1.926599182519511
+      },
+      {
+        "base": 1.6773370177550957,
+        "raw_tilt": 1.879320058309726,
+        "qr_tilt": 1.8793535414023521,
+        "raw_weight_norm": 0.9999941694987149,
+        "pointwise_smaller": 0.27806854248046875,
+        "threshold_fraction": 0.5489501953125,
+        "threshold_cond_mean": 1.9265106710335733
+      }
+    ],
+    "summary": {
+      "base": 1.6773377462884642,
+      "raw_tilt": 1.879320602073761,
+      "qr_tilt": 1.8793549612072677,
+      "raw_weight_norm": 0.9999984902852275,
+      "pointwise_smaller": 0.278076171875,
+      "threshold_fraction": 0.5488777160644531,
+      "threshold_cond_mean": 1.9265233664242591,
+      "theta_max_rel_gap": 2.8138007929751037e-05,
+      "mean_rel_gap": 1.828240764306109e-05,
+      "minrep_gain": 0.20201216557242696,
+      "minrep_threshold_gain": 0.24911562102816598
+    }
+  }
+]

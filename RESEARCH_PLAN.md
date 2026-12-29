@@ -1,6 +1,16 @@
 # Wishart 逐步拆分：研究计划与当前结果
 
-**最近更新：2026-12-27** · [Poisson 分裂定理](wishart/2026-12-27/elementary_theorem.md) · [Markov 与角向加权](wishart/2026-12-26-markov-angular-loading.md) · [宽端整数幂的 Gram 倾斜升维](wishart/2026-12-25-gram-tilt-lift.md) · [尺度梯度与 Bernstein 首拆](wishart/2026-12-24-scale-gradient.md) · [尺度微分恒等式与条件单调邻域](wishart/2026-12-23-dilation-score.md) · [自适应首拆与强加载](wishart/2026-12-22-adaptive-and-strong.md) · [三标量固定拆分](wishart/2026-12-21-three-scalar-order.md) · [一行模型的精确门槛](wishart/2026-12-20-scalar-cutoff.md) · [单端秩一加载](wishart/2026-12-19-single-loaded.md) · [两行非对称端幂](wishart/2026-12-18-two-row-asymmetric.md) · [两行双平方](wishart/2026-12-17-two-row-squares.md) · [历史日志](HISTORY.md) · [复现清单](REPLAY.md)
+**最近更新：2026-12-29** · [最少非退化行数的顺序定理与条件单调反例](wishart/2026-12-29/README.md) · [条件单调与逐步分离的分界](wishart/2026-12-28/README.md) · [Poisson 分裂定理](wishart/2026-12-27/elementary_theorem.md) · [Markov 与角向加权](wishart/2026-12-26-markov-angular-loading.md) · [宽端整数幂的 Gram 倾斜升维](wishart/2026-12-25-gram-tilt-lift.md) · [尺度梯度与 Bernstein 首拆](wishart/2026-12-24-scale-gradient.md) · [尺度微分恒等式与条件单调邻域](wishart/2026-12-23-dilation-score.md) · [自适应首拆与强加载](wishart/2026-12-22-adaptive-and-strong.md) · [三标量固定拆分](wishart/2026-12-21-three-scalar-order.md) · [一行模型的精确门槛](wishart/2026-12-20-scalar-cutoff.md) · [单端秩一加载](wishart/2026-12-19-single-loaded.md) · [两行非对称端幂](wishart/2026-12-18-two-row-asymmetric.md) · [两行双平方](wishart/2026-12-17-two-row-squares.md) · [历史日志](HISTORY.md) · [复现清单](REPLAY.md)
+
+**12 月 29 日：最少非退化行数的三类结构。** (一) 一个任意宽块加任意多个标量，所有指数任意正实，固定宽首顺序在 r 行即可逐步拆完；证明从二维复高斯幅度差到 Gram–Schmidt 归纳。(二) 两个任意宽块加一个标量，宽块中有一个指数为 1，另一个宽指数及标量幂任意正实，最少非退化行数即充分，且等宽时改变顺序可避开已知标量首拆反例。(三) 对每个 r≥2，存在足够多标量目标使 r 行条件 Loewner 单调失败；最坏情形 r+1 行恰充分，允许非单位辅助幂时仅需 r+1 个标量目标。与 (一) 的普适固定顺序相容。一般宽度另有 r+d 的条件充分行数（d 为最大目标宽）及最大宽加第三大宽的固定顺序充分行数。并非完整 Q6.2/Q6.3 解答。候选证明已内部核审，尚待独立人类复核。
+
+**第三轮函数型加强：** 两宽一标量、一个宽单位幂的定理不限首块取正幂。任意非负递增首行列式测试（含阈值事件）和几何凸递增标量测试都成立，单位幂宽目标可有半正定平移。共享列饱和情形的余子式 Gaussian 径向分解与混合行列式系数转移提供更简洁的证明。另在饱和两行两宽、标量幂 0 到 6 的整数范围，符号 Bernstein 证书证明给定首行列式值的条件积矩不减（不是给定整个 Gram）。[完整函数型证明](wishart/2026-12-29/increasing_first_test.md) · [有限幂条件值证书](wishart/2026-12-29/gap_derivative_finite.md)。
+
+[总览](wishart/2026-12-29/README.md) · [一宽定理](wishart/2026-12-29/one_wide_separation.md) · [两宽定理](wishart/2026-12-29/full_unit_wide_target.md) · [条件反例](wishart/2026-12-29/auxiliary_tilt_q62_counterexamples.md)。
+
+**12 月 28 日：宽首条件矩的正性、反例与直接分离。** 两行有序块宽 (2,1,1) 的任意正整数目标幂，二元实根多项式的方向导数仍实分裂，因此条件矩具有正半定线性测试的乘积和表示。两幂均不低于 1 且残差相关平方满足 $`pq\rho^2\le1`$ 时，也得实数幂充分条件。[二元证书](wishart/2026-12-28/binary_split_integer.md) · [弱相关条件](wishart/2026-12-28/weak_correlation_real_powers.md)。
+
+对有序宽度 (r,1,1,1)、三个单位目标幂，Q6.2 的最少行数精确为：r=1 时 2，r=2 时 3，r≥3 时 r；两行 r=2 的正定反例明确下降。Q6.3 却可用行列式幂倾斜、形状移位以及三次多项式的非负系数，证明任意首块正幂下，固定宽首顺序恰需 max(r,2) 行（非零回归加载的首拆严格）。特别是两行条件单调失败而分离成立。全标量至少三个块、任意正实幂，也可用两行径向比较与 12-21 反例确定两行的精确普适门槛。区分问题 6.2、6.3 及已有整体 WPI；不是四个任意幂块的完整解答。[今日总览](wishart/2026-12-28/README.md) · [导数矩阵](wishart/2026-12-28/three_unit_power_threshold.md) · [直接分离](wishart/2026-12-28/three_target_separation_tilt.md) · [发布核验](wishart/2026-12-28/publication_audit.md)。
 
 **12 月 27 日：最少非退化行数的标量首拆定理。** 对有序块宽 $`(1,k,1)`$、$`n\ge k\ge2`$ 个独立中心实高斯行，任意严格正定协方差与任意正实目标幂，标量条件矩连续不减；非零回归加载时严格递增。因而任意正幂的标量可按预先固定的顺序先拆，达到边缘块非退化的最少行数。特别地，两行 (1,2,1) 的任意斜向加载和非整数端幂已经统一处理。方法是高斯倾斜、垂直加载的 Poisson 分裂和真正正测度的相邻计数增量。完成另一条内部重推，仍待独立人类核查；并非 Wang Q6.2–6.3 任意块宽的完整解答。[严格证明](wishart/2026-12-27/elementary_theorem.md) · [中文导读](wishart/2026-12-27/READING_GUIDE_ZH.md) · [内部审计](wishart/2026-12-27/independent_audit.md) · [补充定理](wishart/2026-12-27/wide_first_extension.md)
 
@@ -132,10 +142,10 @@ P(v)=\mathbb E_{R+vgg^\top}[M],\qquad
 ## 4. 下一步研究计划
 
 1. **独立核审标量首拆定理并完成文献对照。** 已达到两行 (1,2,1) 的核心命题目标，且同时处理全部 (1,k,1) 非退化整数行数。先逐条核对式 (1)–(8)、分数幂的正测度构造和条件单调到固定首拆的逻辑；由人类作者独立理解并寻找外部数学同行核审，跟踪新文献。没有完成优先性证明或投稿：[中文导读](wishart/2026-12-27/READING_GUIDE_ZH.md)。
-2. **继续宽端首条件化与双宽目标的临界行数。** 先处理两行 (2,1,1) 宽端给定的任意正实标量目标幂，检查未覆盖的混合幂与两个幂都大于 1 的区域。再研究两端宽度都大于 1 的相邻块宽和非整数宽端幂。直接的零形状矩阵复合 Poisson 方法不成立，不能原样推广标量计数分裂。保留真实反例与失败路线：[补充证明](wishart/2026-12-27/wide_first_extension.md)。
+2. **继续宽端首条件化与双宽目标的临界行数。** 两行 (2,1,1) 宽端给定时已处理所有正整数目标幂、部分弱相关实幂及 12-27 子类。强残差相关、两个一般正实幂的 Q6.2 仍开放；Q6.3 已由宽首定理解决。优先检查精确导数矩阵与高相关边界，不从整数矩推出分数矩。再研究两端宽度都大于 1 的相邻块宽和非整数宽端幂。直接的零形状矩阵复合 Poisson 方法不成立，不能原样推广标量计数分裂。保留真实反例与失败路线：[补充证明](wishart/2026-12-27/wide_first_extension.md)。
 3. **精简一般双平方正性证明。** 已有可复算的有限 Bernstein 证书。下一步找更短的解析机制，并检验哪些部分可复用到不同整数幂。[12-13 证明](wishart/2026-12-13-general-planar.md)
 4. **刻画一般三标量幂的自适应门槛。** 比较三种首拆差的共同负值区域是否为空。已知 $`(q,1,1)`$ 的判据，三个任意正实幂下仍待证明。
-5. **刻画一般块宽的整数行数门槛与统一顺序。** 在边缘非退化下界 $a\ge\max_i k_i$ 和已有充分条件之间寻找精确阈值。否定任何统一顺序时，对每种候选次序构造至少一组真正违反其某一步分组不等式的正定协方差。
+5. **刻画一般块宽的整数行数门槛与统一顺序。** 全标量、单宽加任意多个标量以及两个宽块中有一个单位指数、另加标量的固定顺序门槛已确定。下一步重点是两个宽块均非单位指数、三个以上宽块和饱和 r 行恰 r 个标量目标的条件单调；不再反复搜索已经解析证明的单宽固定顺序。在边缘非退化下界 $a\ge\max_i k_i$ 和已有充分条件之间寻找精确阈值。否定任何统一顺序时，对每种候选次序构造至少一组真正违反其某一步分组不等式的正定协方差。
 
 每个问题以完整的参数假设、证明或可复算的正定反例作为完成标准。单调性与拆分判据分别记录，避免把较弱的分组结论外推为条件单调定理。
 
@@ -159,6 +169,7 @@ P(v)=\mathbb E_{R+vgg^\top}[M],\qquad
 - [2026-12-25：宽端整数幂 Gram 倾斜升维](wishart/2026-12-25-gram-tilt-lift.md) · [整数复算](reproduce/2026-12-25-check-gram-tilt.py) · [分数幂核对](reproduce/2026-12-25-check-gram-tilt-fractional.py)。
 - [2026-12-26：非整数幂的 Markov 和角向加权](wishart/2026-12-26-markov-angular-loading.md) · [Markov 复算](reproduce/2026-12-26-check-markov-loading.py) · [角向复算](reproduce/2026-12-26-check-angular-loading.py)。
 - [2026-12-27：Poisson 分裂定理](wishart/2026-12-27/elementary_theorem.md) · [导读](wishart/2026-12-27/READING_GUIDE_ZH.md) · [内部审计](wishart/2026-12-27/independent_audit.md) · [补充结论及失败路线](wishart/2026-12-27/wide_first_extension.md)。
+- [2026-12-28：条件单调与逐步分离的分界](wishart/2026-12-28/README.md) · [内部审计](wishart/2026-12-28/audit_summary.md) · [发布前核验](wishart/2026-12-28/publication_audit.md)。
 - [全部历史日志](HISTORY.md) · [复现代码](reproduce/) · [复跑清单](REPLAY.md)
 
 每次推送研究更新时，同步更新本页的日期、本次结论及适用范围、证明状态、证据链接和下一步。在日期日志与 `HISTORY.md` 中保留推导和失败路线。

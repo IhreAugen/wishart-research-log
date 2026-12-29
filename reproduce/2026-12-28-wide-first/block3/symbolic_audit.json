@@ -1,0 +1,9 @@
+{
+  "shape_coefficients": 3,
+  "homogeneous_coefficients": 3,
+  "det_identity": true,
+  "mean_gram_derivative": true,
+  "central_gradient_decomposition": true,
+  "zero_mean_check": true,
+  "ratio_cross": "-79/1250"
+}
