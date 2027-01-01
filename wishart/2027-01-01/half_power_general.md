@@ -2,9 +2,11 @@
 
 **January 1, 2027, second research block.** Dot autonomous exploration. Proof draft and independent checks; human review before publication. This supersedes most of the morning's finite polynomial certificates rather than increasing the exponent grid.
 
+**January 2 revision.** [Independent derivation and checks (Chinese)](../2027-01-02/half_power_review.md). The original moment calculation is retained for comparison. The heat equation argument below includes the endpoint directly.
+
 ## Statement
 
-Let X be a scalar column and B,C have widths N and ell, respectively, with 1<=ell<N and N>=2 independent centered real Gaussian observations. Their full row covariance is arbitrary strictly positive definite. Then for every real p>=1/2 and every q>0, the conditional moment
+Let X be a scalar column and B,C have widths N and ell, respectively, with 1<=ell<N and N>=2 independent, identically distributed centered real Gaussian observations. Their full row covariance is arbitrary strictly positive definite. Then for every real p>=1/2 and every q>0, the conditional moment
 
 ```math
 \Psi(x)=E[\det(B^TB)^p\det(C^TC)^q\mid\|X\|^2=x]
@@ -60,7 +62,7 @@ The decisive new inequality is for independent U,V and W=V+mu:
  \qquad r>1,\quad b^2+t^2>0.
 ```
 
-To prove the transverse monotonicity, condition on W. The magnitude of bU+tW is stochastically nondecreasing in |t| by the same one-dimensional centered Gaussian interval comparison; average the positive moment. This holds even for 0<r<=1, though the first differential inequality generally does not.
+To prove the transverse monotonicity, condition on W. The magnitude of bU+tW is stochastically nondecreasing in |t| by the same one-dimensional centered Gaussian interval comparison; average the positive moment. The transverse monotonicity holds for every r>0. The first inequality holds also for r=1 and can fail for each 0<r<1.
 
 For the first inequality put S=b^2+t^2, L=bU+tW, and M_{r-2}=E|L|^{r-2}. These moments are finite when r>1. Gaussian integration by parts in U gives
 
@@ -90,6 +92,35 @@ Indeed E[L|L|^{r-2}] has the sign of its mean by translation or oddness and mono
 
 Drop the nonnegative mu^2 term. The remaining concave quadratic in K has minimum at an endpoint of [0,1], where its values r-1 and r(1-lambda) are both nonnegative. This proves the differential inequality without polynomial exponents. The exact lower estimate is strictly positive except possible degeneracies (r>1, t=0, K=1 and mu=0). This is not a claim that log J is subharmonic: its Laplacian can be negative. The key asymmetry is that only the b derivative is subtracted.
 
+### 3.1. Heat equation proof including r = 1
+
+Let f(s) be the absolute r-th moment of a standard normal shifted by s. Its Gaussian convolution at variance v and mean m equals v to the power r/2 times f evaluated at m divided by the square root of v. Differentiating the normal density gives the heat equation and hence
+
+```math
+2\partial_v h=\partial_{mm}h,\qquad
+f''+sf'=rf,\qquad 0\le A:=f''/f\le r .
+```
+
+The bounds follow from convexity and evenness for r at least one. In particular at r = 1 the second derivative is twice the standard normal density. With the notation of Section 3, A equals rK for r > 1. In polar coordinates, put
+
+```math
+b=\sqrt S\cos\theta,\quad t=\sqrt S\sin\theta,\quad
+s=\mu\sin\theta,\quad \lambda=b^2/S,\quad J=S^{r/2}f(s).
+```
+
+Differentiating and using the heat equation yields
+
+```math
+\begin{aligned}
+J_b&=bS^{r/2-1}f'',\\
+\Delta J&=S^{r/2-1}(r^2 f-s f'+\mu^2\lambda f''),\\
+S\left(\frac{\Delta J}{J}-\frac{J_b^2}{J^2}\right)
+&=(r-A)(r+A-1)+(1-\lambda)A^2+\mu^2\lambda A\ge0.
+\end{aligned}
+```
+
+This proof never integrates a negative first absolute power. For 0 < r < 1, at b = 0 and t = 1, the left side equals r(r−1) + f''(μ)/f(μ). If nonnegative for every μ, it would force f'' ≥ r(1−r)f, hence at least quadratic growth since f is positive, continuous and tends to infinity at both ends. This contradicts sublinear growth. The conclusion concerns this local test alone.
+
 ## 4. Product subharmonicity with an asymmetric completion of the square
 
 Since grad_H log W is parallel to m, W satisfies Delta W/W>=||grad_H log W||^2 by the inequality in section 3. Since W and G_eps are even/nondecreasing in |t|, their logarithmic transverse derivatives have the same sign. The product then satisfies
@@ -109,7 +140,17 @@ By spherical mean monotonicity of the subharmonic product for each fixed E, then
 
 ## 5. Strictness, remaining boundary, and Q6.3
 
-The theorem only needs nondecreasing. For arbitrary SPD and at least one nonzero regression into B or C, the unconditional function of y is analytic (Gaussian convolution of a continuous polynomial-growth function against a nondegenerate covariance), row-rotation invariant, and unbounded along any fixed nonzero radial ray: on a positive-probability residual open set the rank-one leading Gram volume grows for a block with nonzero load, while the other block either grows or remains bounded away from zero. Consequently the nondecreasing scalar function is strictly increasing in values on x>0 unless both loads vanish. This does not claim its pointwise derivative is strictly positive everywhere. In Q6.3 take the first-scalar power positive; use Hoeffding's independent-copy covariance identity for the first separation, then Wang's two-block comparison for the remaining marginals.
+The theorem only needs nondecreasing. For arbitrary SPD and at least one nonzero regression into B or C, the unconditional function of y is analytic (Gaussian convolution of a continuous polynomial-growth function against a nondegenerate covariance), row-rotation invariant, and unbounded along any fixed nonzero radial ray: on a positive-probability residual open set the rank-one leading Gram volume grows for a block with nonzero load, while the other block either grows or remains bounded away from zero. Consequently the nondecreasing scalar function is strictly increasing in values on x>0 unless both loads vanish. In fact the full conditional mean H retains subharmonicity in y. Pass to the limit and average against a nonnegative compactly supported test function using local polynomial bounds on the original integrand, without averaging derivatives of inverse Gram factors. Row invariance gives the radial identity below.
+
+```math
+H(y)=\Psi(\|y\|^2),\qquad
+\frac{d}{dx}\left(x^{N/2}\Psi'(x)\right)
+=\frac{x^{N/2-1}}4\Delta H(\sqrt{x}\,e)\ge0
+```
+
+Here e is any fixed unit vector. The weighted derivative starts at zero by smooth radial symmetry. A zero derivative at any positive x would force constancy on the preceding interval, hence everywhere by analyticity, contradicting unbounded growth. Thus the derivative is strictly positive for every x > 0 under nonzero loading and strictly positive definite covariance.
+
+In Q6.3 take the first-scalar power positive; use Hoeffding's independent-copy covariance identity for the first separation, then Wang's two-block comparison for the remaining marginals.
 
 The cutoff p>=1/2 is a *sufficient* condition, not yet the exact power threshold: our differential inequality fails in general for r<1 because |t|^r is concave away from zero in the limit of large mu. Such a failure does not imply an actual conditional counterexample: the pointwise product criterion is stronger than the original spherical average. The p<1/2 case remains open under this proof. Block1 had separate special cases including (p,2) with p arbitrary and one load-norm order, and unit-power smaller targets, which may cover some of the residual part. Do not conflate these with complete arbitrary-exponent classification.
 
@@ -119,6 +160,8 @@ Haoming Wang, [*A subharmonicity principle with applications to product inequali
 
 T. W. Anderson (1955), *The integral of a symmetric unimodal function over a symmetric convex set and some probability inequalities*, Proc. Amer. Math. Soc. 6, 170–176, is the source of the centered Gaussian translation comparison, cited in Wang bibliography and Lemma 5.2. Genest, Ouimet and Richards [arXiv:2409.14512v1](https://arxiv.org/html/2409.14512v1), Thm. 3.1 gives central combined full-admissible-shape two-minor moments, not this singular conditional theorem. Guangqian Zhao [arXiv:2612.13579v1](https://arxiv.org/html/2612.13579v1), Cor 3.1 grouped comparison/full-admissible shape is distinct. Targeted January 1 searches for conditional Wishart determinant inequality, saturated/adjacent widths and Wang revisions found no matching proof; not a literature exhaustiveness or priority guarantee.
 
+
+**Version note (January 2).** The reference to Corollary 3.1 is to Zhao v1. [Version 2](https://arxiv.org/abs/2612.13579v2), Corollary 4.1, compares unconditional shifted determinant products under a rank condition. See the [revised literature comparison](../2027-01-02/half_power_review.md) for the distinction and the earlier work by Folkerts cited there.
 
 ## Public project baseline (verified by reading actual main)
 

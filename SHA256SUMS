@@ -1,10 +1,10 @@
 110c3e90d716c61696819e2b4f6fac676068baed1c664351ec719ace370b0964  ./2026-12-06-initial-separation.md
 9f0d68b9c80d0a9af39b1f895a1d911aeef804c1f79b57bd03b4c76015c9a1c5  ./2026-12-06-scalar-threshold.md
-3a3d29bc89b50462f541a34d34d64f84f78e0d1293d5df9c5d7c789b161cbc07  ./HISTORY.md
+b149537f193e3157c51f6a45c3028bdbec9e45dd77b7e68d6addf95f24fffd94  ./HISTORY.md
 9a2f8b2b0fa42afefd32821df246fa9582bef6c7ec0a637c16c9d8d99d6273a9  ./LICENSE
-67e1017f208ffbf06c6a897741c68972c0d8639e81f2649cdce4e7e9e1b2bdfc  ./README.md
-3cf01a467ead16f3b6a4e5dc7043ae625912909d8d5d2bb911db307ebd5762bf  ./REPLAY.md
-61c9e663b06dddaef5c21675e56db3163b418cafd11c3f9b49db1ee0fbc1c54f  ./RESEARCH_PLAN.md
+24e567642c8371251f4d968e37ab57a799c1f906cfe02b64faeb9ae8df3fd7d6  ./README.md
+893f783bfb38ff265bc2e818e87ce0d29e12fef12a6f000618855d2ec6c5d749  ./REPLAY.md
+a691bb88a95a548b0c3e8e8525fdfead6463dd974d8f34fad68b800fc830c933  ./RESEARCH_PLAN.md
 5f7917dcaf40321dcc91947d30cdda7a6da57ddc4e2fbab83e20b5d50318d87f  ./dot-free-exploration/2026-12-05-diffusion-crossing.md
 21c46b5c845a3c44bf3320877247cb2dcff64c5c28773ad352372c75377a46a7  ./reproduce/2026-11-28-finite-q-certificate.js
 8b4c9dac878d4ff1d9b624ef75c6078b7794eb522b2d6f5394bb152627b5552f  ./reproduce/2026-12-02-rank-one-beta.py
@@ -450,6 +450,7 @@ f65bf7c3a62fbf5a423ac27c8a99fb3b054b584cdfece55710fd9ebaee693952  ./reproduce/20
 34cb96be633c58add393648fdbe92d3ca1fcc93e9eb16c4a8c3d7b8223f5c4fa  ./reproduce/2027-01-01-critical-rows/block3/verify_zero_smaller_response.log
 64745e593379833c977b371cf00c06b3d5f4983f6e1e3a085a30aeb021777237  ./reproduce/2027-01-01-critical-rows/block3/verify_zero_smaller_response.py
 81b1c2e3618ee4eeed70de57f68f23dceb8fe6dda1701a8c493c40b80ee942c5  ./reproduce/2027-01-01-critical-rows/independent_replay.json
+5762b9935bc6c0e80b0831fdda34d4aa1ac07d5eb6c998ccb5b5abd599d58d84  ./reproduce/2027-01-02/wishart_half_power_checks.py
 088f4dae0cb14d815209b50218cb7c97aa4a9c32a070a7f0cf020ec2a236aeb3  ./reproduce/round-08/audit_correlated_cubic.py
 468b072ca74cdf919f7512a239779faffcbc45188001c78ba797440457e0bf2b  ./reproduce/round-08/verify_round8.py
 69c8456797ed5a5189631b2c76593a127d3249c2bcc74daf5c461146beab89f4  ./reproduce/round-09/audit_beta_slice.py
@@ -611,7 +612,7 @@ efaf070f47407fd540acc42e234ad3036618da61e50ea7e099e414853f540d29  ./wishart/2027
 5ba9b28c60ce00f098fc27c11ea8ba719a6f1d9da51771e5f26dbe835640aadc  ./wishart/2027-01-01/half_boundary_global_neighborhood.md
 10e35f91c208fd0701d82d24ffa73fa1ea4152874e5b4ad9b958acda1b21de29  ./wishart/2027-01-01/half_boundary_singular_localization.md
 80d0f3bc902e166f8206b6fcfc62c31db210a05c02826d82132d73fe43a560bb  ./wishart/2027-01-01/half_boundary_uniform_stability.md
-b8165ff9c7760e1f6a496caebb56a811a9aa41837682424ee881459725142a32  ./wishart/2027-01-01/half_power_general.md
+9183bfd9427b3861ee24fcb74d2fae35a05f29f8ee159f674f6f648cdf236096  ./wishart/2027-01-01/half_power_general.md
 04ba80ae3f3abb161519070ca1b922b48347c489ed0deed1111d4f06eacb4177  ./wishart/2027-01-01/joint_zero_corner.md
 5ee12116468097ec5a4d276e53971a6c769d7598042192db30825b02ea1fa87c  ./wishart/2027-01-01/noncentral_heat_method.md
 8f87505818ef086677e09220891fd299a0ff2fe722ed9f5b444bc17e198babee  ./wishart/2027-01-01/poisson_beta_radius_order.md
@@ -623,3 +624,4 @@ a1dbece44f9a5b2eb45066e2c0a0bd839ece2f0b689d9df0a91223e288abce85  ./wishart/2027
 3c53fdd8f88d99e2e126c06ab0aa40f019a6efd976b0ba8820fb782d70971247  ./wishart/2027-01-01/wide_first_projection_extension.md
 98d73f73cabed09b5e15a12c4cd1714d230522cc196b98824c31251977526782  ./wishart/2027-01-01/zero_smaller_power_neighborhood.md
 4a4b183cdcc6b79c1ec174098909aaaba1cff9ba7a1e54e895f51f7b24ec8825  ./wishart/2027-01-01/zero_wider_power_neighborhood.md
+d570d0ce6422e4ee38e50a62b636ea2d015cf81cb7074b07569a60c741120a95  ./wishart/2027-01-02/half_power_review.md
