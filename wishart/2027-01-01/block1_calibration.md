@@ -1,0 +1,38 @@
+# January 1, 2027 — first Wishart block calibration and checkpoint
+
+> **后续公开基线核对（2027-01-01 第二研究块）：** 仓库 [2026-12-25 整数宽幂证明](../2026-12-25-gram-tilt-lift.md) 已覆盖任意不等宽、整数宽端幂及任意正实窄端幂的最少行数；[12-14](../2026-12-14-width-threshold.md) 已覆盖宽差至少二的任意正幂。以下保留早间探索原貌和独立精确证书/失败记录，**不将平方幂这一指数域作为新的行数门槛**。尤其某些方便的系数正性条件失败并非原条件单调失败。新的更一般邻宽解析证明见 [half_power_general.md](half_power_general.md)。
+
+
+## Research goal and what actually moved
+Previous release stopped at adjacent saturated widths k and k-1, both nonunit powers and both loadings across the first scalar. At k=3 the residual cross can have rank two and the wider loading can also occupy its independent third column, so the former rank-compression and zero-complementary-loading proof do not cover the generic case.
+
+The decisive representation here is a finite homogeneous elementary-minor polynomial for the central two-target moment, followed by an inverse Gamma-radius transform. After comparing the unmatched loading to zero, the actual sign condition is a full noncentral-Poisson derivative coefficient, not sign of every scale-polynomial coefficient. This led to a quadratic Schur certificate at wider exponent 2 for (1,3,2) with every positive real smaller exponent, and a simplex homogeneous cubic representation where each monomial involves no more than three distinct active coordinates at higher widths. Spectator singular values still enter the coefficient matrix; no dimension-free sign theorem has been demonstrated.
+
+The exact SPD rational fixture in exact_proxy_failure.json shows a true negative incremental d_2 at q=5 even though the regrouped count polynomial is strictly positive. Thus attempting to prove d_j>=0 for arbitrary q is not a viable universal proof. At higher widths the separate simplex monomial PSD proof also fails in some high-exponent configurations (discovery-only examples in simplex_coeff_probe.log), even in cases where the full weighted Schur response has not shown a negative sign. Degree elevation through degree 20 did not remove all high-q negatives. This does not refute the mathematical target. It says to certify the full weighted form rather than use the more restrictive convenience proxy.
+
+The moment computation itself is now improved substantially: the finite Gaussian heat/Laplacian recurrence in noncentral_heat_method.md gives all integer determinant powers using positive transitions on sorted elementary-factor indices; raw entrywise Wick enumeration is no longer required. For width two, central pair moments for wider integer exponent and arbitrary real smaller exponent can then be generated without any full joint nonsingular Wishart density, using one more marginal determinant tilt. This has been validated through p=6 as exact formula generation. Positivity for p>=3 is still open.
+
+## Next proof discriminator — (1,3,2), ALTERNATIVE exponent placement and wider p=3
+For wider exponent p with smaller exponent 2, the same central M_p polynomial appears, but the prefactor is (1+s A)^(p-2), where A=||u||² itself changes with the inactive loading. Treating it as fixed would be a false proof. The derivative in a_0 is
+```math
+\partial_{a_0} H(s)=s(1+s A)^{p-3}
+[(p-2)U_s^T M_p U_s+2(1+s A)U_s^T M_p(V_0+sL)].
+```
+At a fixed total A>0 homogeneously rescale to A=1 before checking sign; this is not differentiating A as if constant. The bounded swap_power_probe.py directly tested this derivative's fully assembled Poisson count coefficients (not original Ψ finite differences), 14 p values .6 to100, 2,000 frozen directions each, 17 count values per direction. No reliable negative was found, but near large p cancellation is severe and the scan is not a proof. A noninteger p<=.5 needs a separate negative-shape treatment rather than naive f_{ν+j,p-3} moment inversion.
+
+For p=3 (smaller power 2), write a(s)=1+s A_active and U(s)=V_0+sV_1+s²V_2 at a_0=0, T(s)=V_0+sL, Q=U^TM_3 U, P=U^TM_3 T, R=T^TM_3 T. The transformed difference is exactly
+```math
+H(s)-H_0(s)=a_0 s[Q+2a(s)P]+a_0^2s^2[2P+a(s)R]+a_0^3s^3R.
+```
+The quadratic forms proving coefficientwise nonnegativity of P at q=3 have already passed the width-three Schur method for q in [1,4]; R also has positive coefficients. Thus the genuine remaining discriminator is coefficient positivity or actual inverse derivative positivity of Q+2aP. Its two middle coefficients are quartic forms in u_active. Specifically Q alone can have negative scale coefficients near saturation, so using polynomial interpolation or positive coefficient claims without the 2aP terms is invalid. Sampled full R(s) for this placement was positive, but no proof. Use simplex coordinates to separate remaining quartic forms in two active components, or a direct SOS/Gram derivation of the combined quartic. If an exact strict negative appears, test actual derivative not just its auxiliary coefficients.
+
+For the higher-width q>4 region, pursue full weighted Schur positivity with dimension-independent pattern reductions. At l=3 (widths (1,4,3)) full count probe across q=.05..100 showed no negative Schur response in its finite stress list, while separate simplex matrix tests failed. The cubic weight structure is helpful, but high exponent/counted degree elevation is not established. Do not just expand additional widths with no insight.
+
+## Literature checkpoints
+Wang 2611.40994v1 Q6.2/6.3, Zhao 2612.13579v1 Cor 3.1, Genest/Ouimet/Richards 2409.14512v1 Thm 3.1 read and matched under the correct row/shape assumptions. Drton/Massam/Olkin 2008 Appendix A.3 Lemma A.1 (arXiv:math/0604488) compared to the heat recurrence. Their explicit mean square determinant formula at square Gaussian size is recovered by our p=1 case. Their 2012 correction is to off-diagonal variance Theorem 5.7, not this identity. Higher integer noncentral determinant moments are already known from hypergeometric functions, so the new utility is an elementary positive transition implementation plus its singular-shape central two-target application, not claiming first computation. No matching newly published adjacent full conditional nonunit theorem found in targeted literature searches; absolute novelty remains unverified.
+
+## Later calibration in the same block: swapped placement partly closed
+The p=3,q=2 quartic proxy above is no longer required in the proved interval. The Gamma-radius multiplier identity in swapped_power_transfer.md handles the changed scalar prefactor with a nonnegative Laplace convolution kernel. Together with coefficientwise positivity for the square-wider q∈[1,4], this gives wider p∈[2,4], smaller power 2 at each verified adjacent width, and arbitrary p>=2 at width-three under norm A>=B. Thus p>=3 with genuinely nonunit smaller q!=2 is the next unresolved direction, not p=3,q=2. The swapped raw-check script independently verified three exact p=3,q=2 raw polynomials.
+
+## Final low-width proof scope
+The complete small-q n>=4 width-four certificate passed after an exact FLINT backend and integer Bernstein conversion; width four has q∈(0,4]. Width five high-q certificate q∈[1,4] passed. Width five low-q certificate checked all n=1,2,3 and all but one leading minor at n>=4; both quadratic terms passed at all n. The last determinant of the all-distinct triple timed out twice (direct exact FLINT and exact Bareiss). No width-five q<1 theorem. Future certificate work should exploit spectator-variable recursion or the general exponent-order transfer, not merely allocate an unbounded expansion. The general positive convolution lemma now transfers any known exponent placement once (p-q)(A-B)>=0, and transfers both placements exactly when A=B. For width-three p>4 and larger p on the smaller normalized load, that hard direction remains unproved.

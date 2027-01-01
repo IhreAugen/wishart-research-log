@@ -242,3 +242,118 @@ python gap_tail_h.py
 ```
 
 前两项分别核对 225 个形状/原始复相位 Wick 恒等式、225 个精确上阈值差，及饱和两行第一行列式值条件矩在标量整数幂 0–6 的 Bernstein 符号证书。更强的单对角 C Bernstein 检查不通过，不是 PSD 证书失败；保留于 JSON 后续审查。准蒙特卡洛以不连续阈值首测试对照原始和 Gaussian 后验矩，六个固定协方差与最大误差原参数的重复均保存。数学证明不依赖浮点数值。
+
+## 2026-12-30：完整条件 Gram 的锐利临界值、条件行列式值及配对剥离
+
+从仓库根目录复制本次两个复算目录到临时位置后运行（保留原始冻结 JSON；所有脚本仅写其路径内的同名 JSON，源代码不改远端）。主要符号证书和逐项检验如下：
+
+```bash
+cd reproduce/2026-12-30-critical-rows/block1
+python centered_spectral_counterexample.py
+python real_wick_spectral_replay.py
+python verify_paired_peeling.py
+python verify_mode_and_radius.py
+python verify_star.py
+cd ../block2
+python verify_unit_targets_fullgram.py
+python verify_arbitrary_scalar_threshold.py
+python all_first_choices_exact.py
+python cofactor_derivative_replay.py
+python verify_unit_spectral_order.py
+python qr_diagonal_obstruction.py
+python spectral_h4_counterexample.py
+python verify_spectral_integer_powers.py
+python verify_detvalue_integer_powers.py
+python verify_detvalue_two_paths.py
+```
+
+全 Gram 的单位幂/任意实 h 解析阈值由两条 Schur 导数证明及标量 ODE 障碍解析导出；脚本中原始 Wick 恒等式、增量、有理反例和障碍多项式用于内部独立核验。Haar 谱与行列式值的有限整数指数证书为全连续参数域的精确代数正性（只覆盖文档指定的整数指数），并非浮点抽查。旧临界 j=1 系数的额外精确有限诊断运行 `python homogeneous_gap.py`，不单独证明全部 j 的正性。其余 `check_spectrum.py`（含精确部分及数值谱比较）、`search_affine_spectral.py`、`reduce_affine_counterexample.py`、`probe_m1_saturation.py`、`probe_gap_j1.py`、`probe_spectral_arbitrary_h.py`、`probe_detvalue_real_powers.py` 为发现、精确终点构造、或浮点探索；详见对应日志，不把采样当成解析证明。参见[第三轮内部审计](wishart/2026-12-30/publication_audit.md)。
+
+### 第三轮：配对 QR 的全维数条件行列式值扩展
+
+```bash
+cd reproduce/2026-12-30-critical-rows/block3
+python verify_even_width_detvalue.py
+python verify_pairQR_unit_wide.py
+python verify_odd_width_mgf_crosscheck.py
+python verify_fractional_shift_detvalue.py
+python verify_taylor_remainders.py --cross-check
+python verify_taylor_rational_points.py
+```
+
+第一项：13 个精确固定上三角余块实 Wick 检查，2 个完整原始 4×4 Gaussian 与分块 QR 检查，还包含 4/6 宽度的相位多项式与正实倾斜的精确整数目标矩。第二项：3 个活跃行子式分组的符号恒等式、9 个精确原始实 Wick/二维相位核对。第三项：奇数饱和的 32 个 MGF/直接平行行与双列相位多项式相等。另 `probe_odd_width_pair_condition.py` 与 `probe_odd_width_centered_residual.py` 是有限奇数宽参数诊断（分别记录 888 和 980 个测试），未出现负例不代表证明。
+
+平移实幂的精确主证书还核对有理障碍多项式及严格负的有界测试导数。Taylor 余项脚本对 m=1–8 各自给出 Bernstein 系数与无限 Taylor 尾部的可核验符号纪录（并独立核对前三阶的两种代数变换），证明 h∈(m,m+1) 的完整实区间，不是把整数测试当插值。因高阶输出包含大量精确系数，运行可能需几分钟；另用独立的 GIG 矩递推在 16 个有理代入点精确核对各阶整个代数式。旧的 n=0 Bernstein 余项只用于 top subset；此前完整目标反例与新负例并非分数幂失败。
+
+## 2026-12-31：单位指数曲面、非单位幂反例与高秩活跃块
+
+[当日研究目录](wishart/2026-12-31/README.md) · [出版前内部审计](wishart/2026-12-31/publication_audit.md)。Python 依赖沿用根目录 requirements.txt（NumPy/SciPy/SymPy/mpmath）。所有脚本在所属目录下运行，保持 block1/block2/block3 相对位置以支持跨块导入。冻结 JSON 对照当日输出；随机化准蒙特卡洛不作为严格证明。
+
+### 第 1 块：非单位宽端临界反例与指数平衡
+
+```bash
+cd reproduce/2026-12-31-critical-rows/block1
+python verify_projected_score.py
+python verify_nonunit_saturation.py
+python verify_exponent_balance.py
+python verify_scale_local_separation.py
+python verify_integer_rankone_scale.py
+python verify_scalar_first_unit_scalar.py
+python verify_isolated_singleton.py
+python verify_isotropic_detvalue.py
+python verify_angle_detvalue_unit_wide.py
+python verify_nonunit_negative_coefficient.py
+```
+
+前五个是第三块在独立目录复放的精确核心；后几项含固定整数指数范围的完整系数证书及数值核对。角平均证书整数 1–64 不自动推广至其间实数。其它 probe_*.py 是有界发现性搜索；保留精确负系数但不将之当全域导数负例。
+
+### 第 2 块：连续正测度导数及单位指数定理
+
+```bash
+cd ../block2
+python verify_scalar_first_beta_exact.py
+python verify_scalar_first_beta_real.py
+python verify_scalar_first_obstructions.py
+python verify_scalar_first_unit_smaller_wide.py
+python probe_two_wide_unit_scalar_certificate.py
+python verify_multiscalar_resolvent.py
+python verify_anisotropic_detvalue.py
+```
+
+精确同方差条件多项式、非中心矩及变换检查、全连续参数的整数 Bernstein 证书与分数幂 QMC 各司其职。任一个单位目标的两宽原始 Wick 和有理 Poisson 系数由第三块额外扩大。
+
+### 第 3 块：高秩正变换、闭路与发现性诊断
+
+```bash
+cd ../block3
+python verify_multiscalar_higher_rank.py
+python verify_two_scalar_determinant_transform.py
+python verify_determinant_quotient_loop.py
+# 以下两项是发现性探测，而非证明
+python probe_adjacent_fractional_reduction.py
+python probe_critical_three_wide_two_scalar.py
+```
+
+高秩变换的有理展开及 60 位精度恒等式，加上六组独立标量残差、三组相关标量残差的直接 Gaussian vs. Beta/Poisson 独立采样；保留采样误差。闭路判据复放严格正定 signed triangle、精确 log LT 混合导数、几何余项界及 P 正但非 ID 的例子。有限诊断未发现新的普适反例，不将其当作正性证明。
+
+补充余子式全矩阵变换复放：在同一 block3 目录运行 python verify_matrix_complement_cofactor.py。检查原始整数幂 Wick、分数幂余子式非中心矩、完整矩阵的非对角 Laplace 测试与两宽非单位目标的直接 Gaussian vs. Beta/Poisson 采样；并以精确有理有限和核对小幂等宽饱和符号积分，给出严格负上界。
+
+
+## 2027-01-01：邻宽一般非整数幂与指数开邻域
+
+- [当日总览](wishart/2027-01-01/README.md) · [第二块内部验证](wishart/2027-01-01/BLOCK2_VALIDATION.md) · [第三块验证、局限与失败](wishart/2027-01-01/BLOCK3_VALIDATION.md) · [复现目录说明](reproduce/2027-01-01-critical-rows/README.md)。
+- 第二块的 exact 几何、Gram 投影、角度、非中心矩与 ODE 交叉核验详见目录 block2；第一块大规模有限系数证书是独立重推而非行数新结论。固定 Sobol 脚本保留采样精度与原失败控制。
+- 第三块：
+
+```bash
+cd reproduce/2027-01-01-critical-rows/block3
+python verify_half_boundary_stability.py
+python verify_small_radius_increment.py
+python verify_unit_slice_margin.py
+python verify_flat_boundary_asymptotics.py
+python verify_flat_scaled_quadrature.py
+python verify_zero_power_cancellation.py
+python verify_joint_zero_score.py
+```
+
+各脚本核对有效的精确恒等式、非整数幂差值或有界的数值诊断。几个统一开区间的存在性证明靠解析微分、不等式与紧性；脚本没有估计其宽度或把有限采样当作证明。平坦边界求积的旧端点误差与独立改进均保留。

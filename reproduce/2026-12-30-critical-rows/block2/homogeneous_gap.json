@@ -1,0 +1,110 @@
+[
+  {
+    "h": 1,
+    "terms": 6,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 2,
+    "terms": 15,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 3,
+    "terms": 28,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 4,
+    "terms": 45,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 5,
+    "terms": 66,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 6,
+    "terms": 91,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 7,
+    "terms": 120,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 8,
+    "terms": 153,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 9,
+    "terms": 190,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 10,
+    "terms": 231,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 11,
+    "terms": 276,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 12,
+    "terms": 325,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 13,
+    "terms": 378,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 14,
+    "terms": 435,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 15,
+    "terms": 496,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 16,
+    "terms": 561,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 17,
+    "terms": 630,
+    "negative": 0,
+    "first_negative": []
+  },
+  {
+    "h": 18,
+    "terms": 703,
+    "negative": 0,
+    "first_negative": []
+  }
+]

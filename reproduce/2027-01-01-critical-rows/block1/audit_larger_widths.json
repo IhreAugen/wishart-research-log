@@ -1,0 +1,23 @@
+[
+  {
+    "N": 3,
+    "l": 2,
+    "direct_exact_scale_checks": 30,
+    "unit_power_formula": true,
+    "zero_power_formula": true
+  },
+  {
+    "N": 4,
+    "l": 3,
+    "direct_exact_scale_checks": 30,
+    "unit_power_formula": true,
+    "zero_power_formula": true
+  },
+  {
+    "N": 5,
+    "l": 4,
+    "direct_exact_scale_checks": 30,
+    "unit_power_formula": true,
+    "zero_power_formula": true
+  }
+]

@@ -1,0 +1,11 @@
+{'kind': 1, 'key': (0, 0, 0), 'minor': 1, 'degree': [2, 2, 2, 2, 12, 0], 'negative': 0, 'min': '4851/16', 'max': '168399/8', 'count': 1053, 'seconds': 0.015, 'monomial': [0, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 0, 0), 'minor': 2, 'degree': [3, 4, 4, 4, 22, 0], 'negative': 0, 'min': '10085229/64', 'max': '22056395823/50', 'count': 11500, 'seconds': 0.263, 'monomial': [1, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 0, 1), 'minor': 1, 'degree': [2, 2, 2, 2, 12, 0], 'negative': 0, 'min': '14553/16', 'max': '505197/8', 'count': 1053, 'seconds': 0.054, 'monomial': [0, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 0, 1), 'minor': 2, 'degree': [3, 4, 4, 4, 22, 0], 'negative': 0, 'min': '30255687/32', 'max': '494693449173/200', 'count': 11500, 'seconds': 0.386, 'monomial': [1, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 0, 1), 'minor': 3, 'degree': [5, 5, 6, 6, 32, 0], 'negative': 0, 'min': '62901573273/128', 'max': '11142825000592131/250', 'count': 58212, 'seconds': 1.353, 'monomial': [1, 1, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 1, 2), 'minor': 1, 'degree': [2, 2, 2, 2, 12, 0], 'negative': 0, 'min': '14553/8', 'max': '505197/4', 'count': 1053, 'seconds': 0.015, 'monomial': [0, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 1, 2), 'minor': 2, 'degree': [3, 4, 4, 4, 22, 0], 'negative': 0, 'min': '30255687/16', 'max': '230016699297/50', 'count': 11500, 'seconds': 0.178, 'monomial': [1, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 1, 2), 'minor': 3, 'degree': [5, 5, 6, 6, 32, 0], 'negative': 0, 'min': '62901573273/32', 'max': '83305882147284027/500', 'count': 58212, 'seconds': 1.174, 'monomial': [1, 1, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 1, 2), 'minor': 4, 'degree': [7, 7, 7, 8, 42, 0], 'negative': 0, 'min': '130772370834567/64', 'max': '3752881174549428536538/625', 'count': 198144, 'seconds': 12.378, 'monomial': [1, 1, 1, 0, 0, 0]}
+{'quad': [0, 0], 'degree': [2, 2, 2, 2, 11, 0], 'negative': 0, 'min': '2079/4', 'max': '56133/2', 'count': 972}
+{'quad': [0, 1], 'degree': [2, 2, 2, 2, 11, 0], 'negative': 0, 'min': '2079/4', 'max': '56133/2', 'count': 972}

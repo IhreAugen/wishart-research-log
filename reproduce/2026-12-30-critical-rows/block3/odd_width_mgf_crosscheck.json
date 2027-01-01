@@ -1,0 +1,10 @@
+{
+  "exact_zero_residual_polynomial_matches": 32,
+  "n_targets": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "scope": "MGF versus direct real Wick and pair phase; not a universal proof"
+}

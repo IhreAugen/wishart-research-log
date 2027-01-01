@@ -1,0 +1,7 @@
+{
+  "tested": 980,
+  "negative_R_coefficients_fixtures": 0,
+  "first_coefficient_failure": null,
+  "first_exact_negative_R_derivative": null,
+  "scope": "finite SPD fixture search, unit targets, no universal conclusion"
+}

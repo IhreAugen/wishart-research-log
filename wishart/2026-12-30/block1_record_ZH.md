@@ -1,0 +1,10 @@
+# 12 月 30 日第 1 轮：结构定理、反例与非单位宽块的可解子类
+
+本轮坚持区分三个不同的序：给定完整 Gram 的条件单调、给定谱的平均条件矩单调、只给定行列式值的条件单调。第三个比第一个弱，却比此前只用整体加权协方差更精细。
+
+1. [Wishart 给定行列式的 Loewner 随机序](conditional_determinant_order.md)。任意非退化实 Wishart、任意严格正定协方差，若行列式由 d 增加到 d'，两种条件 Gram 分布存在逐样本 Loewner 增加的耦合；同一耦合还控制所有压缩 Gram 行列式的相对变化，范围是 1 至 d'/d。证明不是直接套 MTP2，而是对 log 谱的固定和超平面引入同噪声 Langevin，证明差向量由 Metzler 矩阵演化，再用凸正则化、强凸平稳收敛和弱极限避开碰撞奇点。二维有独立初等校验：固定行列式 d 时 trace=2 sqrt(d)+独立均值2的指数变量。适合人类先读二维推导，此后再读一般证明。
+2. [谱单调的明确反例及秩约化](spectral_limits_and_rank_reduction.md)。在最少两行、宽度 (2,1,1,1)、三个目标幂都是 1 的严格 SPD 模型里，即使把 Gram 特征向量平均掉，条件矩对较小特征值的导数仍为 −94961/80000；但同一模型只给定行列式值时，条件矩是系数全正的三次多项式。这阻断用谱逐分量单调直接证明饱和情形的路线，不是否定已有的宽首拆分。还得到固定非中心偏置、宽度或加载秩受限时的行列式值比较与原问题的活动列精确降阶。
+3. [成对列剥离](paired_column_peeling.md)。两个任意正实宽行列式幂的有条件可解子类，即使 N=r=k 没有多余行。关键是选出一对待剥离的列，使它们在剩余列上的回归均值各自在自己块的余列张成空间里；投影后两块的行列式各少一列，只剩中心 Gaussian 投影范数的两变量比较。重复直到宽目标只剩标量，接上前一天的一宽多标量定理。可以推广到一个宽中心块与若干宽叶块的结构；模型不是奇异协方差，也不是只支持一个单位幂。对隔离的单个典型相关模，可证明产品矩随其绝对相关强度单调，并给出三列不能随意一起剥、非隔离交叉条目单调会失败的精确对照。固定非单位指数 (2,3,2) 的一个模型的全维 SPD 邻域也获得显式证书。
+4. 所有结论都标明具体假设、相应原始文献及失败边界。Wang Q6.2/Q6.3 和 Zhao 相关论文仍为此前版本；未检出直接覆盖这些新子类的工作，但不宣称绝对优先性。普适饱和行数下全部非单位宽块和任意协方差仍开放。
+
+复算：[`check_spectrum.py`](../../reproduce/2026-12-30-critical-rows/block1/check_spectrum.py)（168 个精确投影漂移系数检查、324 个仅数值条件谱比较、二维解析独立核对）；search_affine_spectral.py/reduce_affine_counterexample.py（固定偏置搜索与简化，最终精确符号）；[`centered_spectral_counterexample.py`](../../reproduce/2026-12-30-critical-rows/block1/centered_spectral_counterexample.py) 及 [`real_wick_spectral_replay.py`](../../reproduce/2026-12-30-critical-rows/block1/real_wick_spectral_replay.py)（两个独立表示确认四个完整谱多项式和严格 SPD 例的行列式值多项式）；[`verify_paired_peeling.py`](../../reproduce/2026-12-30-critical-rows/block1/verify_paired_peeling.py)、[`verify_mode_and_radius.py`](../../reproduce/2026-12-30-critical-rows/block1/verify_mode_and_radius.py)、[`verify_star.py`](../../reproduce/2026-12-30-critical-rows/block1/verify_star.py)（原始多项式 Wick 到条件投影分解、单模单调和失败对照、三宽全非单位模型）。每个脚本输出放在[复算目录](../../reproduce/2026-12-30-critical-rows/block1/)。普通 Python 分数、SymPy、NumPy、SciPy；无需外部数据。

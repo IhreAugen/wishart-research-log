@@ -1,0 +1,1 @@
+PASS [{'N': 3, 'l': 2, 'direct_exact_scale_checks': 30, 'unit_power_formula': True, 'zero_power_formula': True}, {'N': 4, 'l': 3, 'direct_exact_scale_checks': 30, 'unit_power_formula': True, 'zero_power_formula': True}, {'N': 5, 'l': 4, 'direct_exact_scale_checks': 30, 'unit_power_formula': True, 'zero_power_formula': True}]

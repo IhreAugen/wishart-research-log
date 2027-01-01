@@ -1,0 +1,17 @@
+{'N': 2, 'h': 1, 'power_coefficients': 3, 'sturm_checks': [{'x_power': 0, 'poly': '(3*x1**2 - 12*x1 + 32)/8', 'positive_roots': 0, 'value_at_one': '23/8', 'leading_positive': True}], 'proved': True}
+{'N': 2, 'h': 2, 'power_coefficients': 5, 'sturm_checks': [{'x_power': 0, 'poly': '3*(x1 + 8)*(7*x1**3 + 120*x1**2 - 448*x1 + 512)/128', 'positive_roots': 0, 'value_at_one': '5157/128', 'leading_positive': True}], 'proved': True}
+{'N': 2, 'h': 3, 'power_coefficients': 7, 'sturm_checks': [{'x_power': 1, 'poly': '3*(47*x1**5 + 2604*x1**4 + 19392*x1**3 - 40704*x1**2 + 294912*x1 + 1474560)/512', 'positive_roots': 0, 'value_at_one': '5252433/512', 'leading_positive': True}, {'x_power': 0, 'poly': '(55*x1**6 + 2196*x1**5 + 41472*x1**4 + 314112*x1**3 + 221184*x1**2 - 2654208*x1 + 2359296)/512', 'positive_roots': 0, 'value_at_one': '284107/512', 'leading_positive': True}], 'proved': True}
+{'N': 2, 'h': 4, 'power_coefficients': 9, 'sturm_checks': [{'x_power': 1, 'poly': '5*(311*x1**7 + 22480*x1**6 + 799488*x1**5 + 11175936*x1**4 + 31309824*x1**3 - 148635648*x1**2 + 188743680*x1 + 1509949440)/8192', 'positive_roots': 0, 'value_at_one': '7966827555/8192', 'leading_positive': True}, {'x_power': 0, 'poly': '5*(525*x1**8 + 35136*x1**7 + 993280*x1**6 + 15998976*x1**5 + 154238976*x1**4 + 663748608*x1**3 - 3623878656*x1 + 2415919104)/32768', 'positive_roots': 2, 'value_at_one': '-1864720255/32768', 'leading_positive': True}], 'proved': False}
+{'N': 3, 'h': 1, 'shifted_coefficients': 16, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 3, 'h': 2, 'shifted_coefficients': 50, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 3, 'h': 3, 'shifted_coefficients': 112, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 3, 'h': 4, 'shifted_coefficients': 210, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 3, 'h': 5, 'shifted_coefficients': 352, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 3, 'h': 6, 'shifted_coefficients': 546, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 3, 'h': 7, 'shifted_coefficients': 800, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 3, 'h': 8, 'shifted_coefficients': 1122, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 3, 'h': 9, 'shifted_coefficients': 1520, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 3, 'h': 10, 'shifted_coefficients': 2002, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 4, 'h': 4, 'shifted_coefficients': 915, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 4, 'h': 5, 'shifted_coefficients': 1705, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}
+{'N': 4, 'h': 6, 'shifted_coefficients': 2912, 'negative_coefficients': 0, 'example_negatives': [], 'proved': True}

@@ -1,0 +1,1372 @@
+{
+  "matrix_replays": 1500,
+  "positive_classified": 555,
+  "negative_sharp_direct": [
+    {
+      "m": 3,
+      "widths": [
+        6,
+        7,
+        6
+      ],
+      "powers": [
+        "1/4",
+        "5",
+        "3/2"
+      ],
+      "alpha": [
+        "-2",
+        "-1/10",
+        "-1/3"
+      ],
+      "gradients": [
+        "1",
+        "-1",
+        "0"
+      ],
+      "laplacian_over_value": "-21/10"
+    },
+    {
+      "m": 5,
+      "widths": [
+        7,
+        3
+      ],
+      "powers": [
+        "1/2",
+        "3/4"
+      ],
+      "alpha": [
+        "-1",
+        "2/3"
+      ],
+      "gradients": [
+        "1",
+        "-3/5"
+      ],
+      "laplacian_over_value": "-3/5"
+    },
+    {
+      "m": 1,
+      "widths": [
+        2,
+        2,
+        7,
+        5
+      ],
+      "powers": [
+        "1/4",
+        "3",
+        "3/4",
+        "1"
+      ],
+      "alpha": [
+        "-2",
+        "-1/6",
+        "-2/3",
+        "-1/2"
+      ],
+      "gradients": [
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "laplacian_over_value": "-13/6"
+    },
+    {
+      "m": 3,
+      "widths": [
+        3,
+        1,
+        5
+      ],
+      "powers": [
+        "3/2",
+        "1",
+        "1"
+      ],
+      "alpha": [
+        "-1/3",
+        "1/2",
+        "-1/2"
+      ],
+      "gradients": [
+        "1",
+        "0",
+        "-1"
+      ],
+      "laplacian_over_value": "-5/6"
+    },
+    {
+      "m": 3,
+      "widths": [
+        2,
+        7,
+        6
+      ],
+      "powers": [
+        "1/4",
+        "3/2",
+        "5"
+      ],
+      "alpha": [
+        "0",
+        "-1/3",
+        "-1/10"
+      ],
+      "gradients": [
+        "-1",
+        "1",
+        "0"
+      ],
+      "laplacian_over_value": "-1/3"
+    },
+    {
+      "m": 2,
+      "widths": [
+        2,
+        1,
+        1,
+        4
+      ],
+      "powers": [
+        "1/2",
+        "3/4",
+        "5",
+        "2"
+      ],
+      "alpha": [
+        "-1",
+        "0",
+        "0",
+        "-1/4"
+      ],
+      "gradients": [
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "laplacian_over_value": "-1"
+    },
+    {
+      "m": 1,
+      "widths": [
+        6,
+        2,
+        5
+      ],
+      "powers": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "alpha": [
+        "-1/3",
+        "-1/3",
+        "-1/3"
+      ],
+      "gradients": [
+        "1",
+        "-1",
+        "0"
+      ],
+      "laplacian_over_value": "-2/3"
+    },
+    {
+      "m": 2,
+      "widths": [
+        1,
+        4,
+        6
+      ],
+      "powers": [
+        "3/4",
+        "5",
+        "1/4"
+      ],
+      "alpha": [
+        "0",
+        "-1/10",
+        "-2"
+      ],
+      "gradients": [
+        "-1",
+        "1",
+        "0"
+      ],
+      "laplacian_over_value": "-1/10"
+    },
+    {
+      "m": 4,
+      "widths": [
+        4,
+        2,
+        7,
+        7
+      ],
+      "powers": [
+        "3",
+        "1/4",
+        "3/2",
+        "3/4"
+      ],
+      "alpha": [
+        "-1/6",
+        "2",
+        "-1/3",
+        "-2/3"
+      ],
+      "gradients": [
+        "1",
+        "0",
+        "-1",
+        "0"
+      ],
+      "laplacian_over_value": "-1/2"
+    },
+    {
+      "m": 1,
+      "widths": [
+        7,
+        6
+      ],
+      "powers": [
+        "3",
+        "5"
+      ],
+      "alpha": [
+        "-1/6",
+        "-1/10"
+      ],
+      "gradients": [
+        "1",
+        "-1"
+      ],
+      "laplacian_over_value": "-4/15"
+    },
+    {
+      "m": 5,
+      "widths": [
+        1,
+        6
+      ],
+      "powers": [
+        "5",
+        "3/4"
+      ],
+      "alpha": [
+        "3/10",
+        "-2/3"
+      ],
+      "gradients": [
+        "-10/13",
+        "1"
+      ],
+      "laplacian_over_value": "-17/39"
+    },
+    {
+      "m": 3,
+      "widths": [
+        2,
+        1,
+        3
+      ],
+      "powers": [
+        "3",
+        "2",
+        "3/4"
+      ],
+      "alpha": [
+        "0",
+        "1/4",
+        "-2/3"
+      ],
+      "gradients": [
+        "-1",
+        "0",
+        "1"
+      ],
+      "laplacian_over_value": "-2/3"
+    },
+    {
+      "m": 1,
+      "widths": [
+        4,
+        2,
+        6
+      ],
+      "powers": [
+        "1/4",
+        "1",
+        "1/2"
+      ],
+      "alpha": [
+        "-2",
+        "-1/2",
+        "-1"
+      ],
+      "gradients": [
+        "1",
+        "-1",
+        "0"
+      ],
+      "laplacian_over_value": "-5/2"
+    },
+    {
+      "m": 6,
+      "widths": [
+        5,
+        2,
+        7
+      ],
+      "powers": [
+        "3",
+        "5",
+        "1/4"
+      ],
+      "alpha": [
+        "0",
+        "3/10",
+        "-2"
+      ],
+      "gradients": [
+        "-1",
+        "0",
+        "1"
+      ],
+      "laplacian_over_value": "-2"
+    },
+    {
+      "m": 4,
+      "widths": [
+        4,
+        6
+      ],
+      "powers": [
+        "1/2",
+        "3/2"
+      ],
+      "alpha": [
+        "-1",
+        "-1/3"
+      ],
+      "gradients": [
+        "1",
+        "-1"
+      ],
+      "laplacian_over_value": "-4/3"
+    },
+    {
+      "m": 1,
+      "widths": [
+        5,
+        1,
+        5
+      ],
+      "powers": [
+        "3/2",
+        "3",
+        "3/4"
+      ],
+      "alpha": [
+        "-1/3",
+        "-1/6",
+        "-2/3"
+      ],
+      "gradients": [
+        "1",
+        "-1",
+        "0"
+      ],
+      "laplacian_over_value": "-1/2"
+    },
+    {
+      "m": 1,
+      "widths": [
+        3,
+        3
+      ],
+      "powers": [
+        "1/2",
+        "3/4"
+      ],
+      "alpha": [
+        "-1",
+        "-2/3"
+      ],
+      "gradients": [
+        "1",
+        "-1"
+      ],
+      "laplacian_over_value": "-5/3"
+    },
+    {
+      "m": 3,
+      "widths": [
+        6,
+        3,
+        4,
+        6
+      ],
+      "powers": [
+        "3/4",
+        "1",
+        "1",
+        "3/4"
+      ],
+      "alpha": [
+        "-2/3",
+        "-1/2",
+        "-1/2",
+        "-2/3"
+      ],
+      "gradients": [
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "laplacian_over_value": "-7/6"
+    },
+    {
+      "m": 2,
+      "widths": [
+        3,
+        6,
+        3
+      ],
+      "powers": [
+        "1/4",
+        "3/2",
+        "1/2"
+      ],
+      "alpha": [
+        "-2",
+        "-1/3",
+        "-1"
+      ],
+      "gradients": [
+        "1",
+        "-1",
+        "0"
+      ],
+      "laplacian_over_value": "-7/3"
+    },
+    {
+      "m": 3,
+      "widths": [
+        5,
+        2,
+        2
+      ],
+      "powers": [
+        "3/2",
+        "1/2",
+        "5"
+      ],
+      "alpha": [
+        "-1/3",
+        "0",
+        "0"
+      ],
+      "gradients": [
+        "1",
+        "-1",
+        "0"
+      ],
+      "laplacian_over_value": "-1/3"
+    },
+    {
+      "m": 3,
+      "widths": [
+        1,
+        7
+      ],
+      "powers": [
+        "1/2",
+        "1/4"
+      ],
+      "alpha": [
+        "1",
+        "-2"
+      ],
+      "gradients": [
+        "-1/2",
+        "1"
+      ],
+      "laplacian_over_value": "-3/2"
+    },
+    {
+      "m": 2,
+      "widths": [
+        1,
+        5,
+        2
+      ],
+      "powers": [
+        "1/4",
+        "5",
+        "3"
+      ],
+      "alpha": [
+        "0",
+        "-1/10",
+        "-1/6"
+      ],
+      "gradients": [
+        "-1",
+        "1",
+        "0"
+      ],
+      "laplacian_over_value": "-1/10"
+    },
+    {
+      "m": 6,
+      "widths": [
+        3,
+        5,
+        6,
+        1
+      ],
+      "powers": [
+        "3/2",
+        "3/4",
+        "5",
+        "1/4"
+      ],
+      "alpha": [
+        "2/3",
+        "0",
+        "-1/10",
+        "8"
+      ],
+      "gradients": [
+        "0",
+        "-1",
+        "1",
+        "0"
+      ],
+      "laplacian_over_value": "-1/10"
+    },
+    {
+      "m": 5,
+      "widths": [
+        7
+      ],
+      "powers": [
+        "1/4"
+      ],
+      "alpha": [
+        "-2"
+      ],
+      "gradients": [
+        "1"
+      ],
+      "laplacian_over_value": "-1"
+    },
+    {
+      "m": 3,
+      "widths": [
+        4,
+        1
+      ],
+      "powers": [
+        "5/4",
+        "1"
+      ],
+      "alpha": [
+        "-2/5",
+        "1/2"
+      ],
+      "gradients": [
+        "1",
+        "-2/3"
+      ],
+      "laplacian_over_value": "-1/15"
+    },
+    {
+      "m": 3,
+      "widths": [
+        3,
+        2
+      ],
+      "powers": [
+        "100",
+        "1"
+      ],
+      "alpha": [
+        "-1/200",
+        "0"
+      ],
+      "gradients": [
+        "1",
+        "-1"
+      ],
+      "laplacian_over_value": "-1/200"
+    },
+    {
+      "m": 3,
+      "widths": [
+        3,
+        4
+      ],
+      "powers": [
+        "100",
+        "100"
+      ],
+      "alpha": [
+        "-1/200",
+        "-1/200"
+      ],
+      "gradients": [
+        "1",
+        "-1"
+      ],
+      "laplacian_over_value": "-1/100"
+    },
+    {
+      "m": 1,
+      "widths": [
+        1
+      ],
+      "powers": [
+        "1/4"
+      ],
+      "alpha": [
+        "-2"
+      ],
+      "gradients": [
+        "1"
+      ],
+      "laplacian_over_value": "-1"
+    }
+  ],
+  "raw_projection_replays": [
+    {
+      "m": 1,
+      "N": 2,
+      "widths": [
+        2,
+        1,
+        2
+      ],
+      "powers": [
+        "1/2",
+        "1/4",
+        "3/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "92592/24025",
+      "bound": "9221/6975"
+    },
+    {
+      "m": 3,
+      "N": 4,
+      "widths": [
+        4
+      ],
+      "powers": [
+        "1/4"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "70941399/104489284",
+      "bound": "-7131309/104489284"
+    },
+    {
+      "m": 1,
+      "N": 5,
+      "widths": [
+        4,
+        1,
+        2
+      ],
+      "powers": [
+        "3/2",
+        "1",
+        "1/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "275194037478/77851602361",
+      "bound": "823608267/1226009486"
+    },
+    {
+      "m": 1,
+      "N": 5,
+      "widths": [
+        4,
+        2
+      ],
+      "powers": [
+        "3/2",
+        "5"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "48901237801/3827037780",
+      "bound": "1341446431/212613210"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        1
+      ],
+      "powers": [
+        "1/4"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "5/27",
+      "bound": "5/81"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        3,
+        2
+      ],
+      "powers": [
+        "5",
+        "5"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "4087205585/28751044",
+      "bound": "13602365745/115004176"
+    },
+    {
+      "m": 2,
+      "N": 4,
+      "widths": [
+        3,
+        3,
+        4
+      ],
+      "powers": [
+        "3/2",
+        "5",
+        "3/4"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "3367674657239/112383175696",
+      "bound": "2068765726923/112383175696"
+    },
+    {
+      "m": 2,
+      "N": 5,
+      "widths": [
+        2,
+        5
+      ],
+      "powers": [
+        "1/4",
+        "3/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "48436257883/19018815606",
+      "bound": "5785588150/9509407803"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        2
+      ],
+      "powers": [
+        "1/2"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "13041/5408",
+      "bound": "583/2704"
+    },
+    {
+      "m": 1,
+      "N": 1,
+      "widths": [
+        1,
+        1,
+        1
+      ],
+      "powers": [
+        "1/4",
+        "1",
+        "1"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "133/60",
+      "bound": "1607/900"
+    },
+    {
+      "m": 1,
+      "N": 2,
+      "widths": [
+        2,
+        1
+      ],
+      "powers": [
+        "5",
+        "5"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "234575/16562",
+      "bound": "177845/16562"
+    },
+    {
+      "m": 4,
+      "N": 4,
+      "widths": [
+        3
+      ],
+      "powers": [
+        "5"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "4597420/69169",
+      "bound": "2452700/69169"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        3
+      ],
+      "powers": [
+        "3/2"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "1630102/213867",
+      "bound": "251581/71289"
+    },
+    {
+      "m": 1,
+      "N": 3,
+      "widths": [
+        1,
+        1
+      ],
+      "powers": [
+        "5",
+        "2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "1682/2025",
+      "bound": "-56/75"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        3,
+        1,
+        4
+      ],
+      "powers": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "29290116693601/6440604060800",
+      "bound": "2261160253/2732156700"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        3,
+        5,
+        2
+      ],
+      "powers": [
+        "2",
+        "1/2",
+        "3/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "33223304890202371939/1532524777966615104",
+      "bound": "4269918963917/287558529264"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        2,
+        3,
+        3
+      ],
+      "powers": [
+        "2",
+        "1/4",
+        "2"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "1888300645534213/62159978905600",
+      "bound": "2485725308493307/186479936716800"
+    },
+    {
+      "m": 4,
+      "N": 4,
+      "widths": [
+        3,
+        2
+      ],
+      "powers": [
+        "3",
+        "2"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "75694999127/4116510848",
+      "bound": "135999042621/8233021696"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        1,
+        1,
+        1
+      ],
+      "powers": [
+        "3",
+        "3/2",
+        "1"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "816/325",
+      "bound": "8056/4225"
+    },
+    {
+      "m": 2,
+      "N": 4,
+      "widths": [
+        1
+      ],
+      "powers": [
+        "3/2"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "18/25",
+      "bound": "9/25"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        5,
+        1,
+        5
+      ],
+      "powers": [
+        "1/2",
+        "3/2",
+        "5"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "1125348733756973070949/27366142997923349880",
+      "bound": "14932462684374691/746749883972040"
+    },
+    {
+      "m": 4,
+      "N": 4,
+      "widths": [
+        2,
+        2,
+        3
+      ],
+      "powers": [
+        "1",
+        "3/4",
+        "2"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "484875211/58467240",
+      "bound": "5721259949/1169344800"
+    },
+    {
+      "m": 4,
+      "N": 4,
+      "widths": [
+        4
+      ],
+      "powers": [
+        "2"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "2873763/707281",
+      "bound": "1254030/707281"
+    },
+    {
+      "m": 3,
+      "N": 3,
+      "widths": [
+        2,
+        2
+      ],
+      "powers": [
+        "1/2",
+        "3"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "4431/200",
+      "bound": "4133/400"
+    },
+    {
+      "m": 1,
+      "N": 4,
+      "widths": [
+        4,
+        1
+      ],
+      "powers": [
+        "3",
+        "3/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "3009243296/116920969",
+      "bound": "1564069416/116920969"
+    },
+    {
+      "m": 4,
+      "N": 4,
+      "widths": [
+        1
+      ],
+      "powers": [
+        "3"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "544/27",
+      "bound": "512/27"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        4,
+        5,
+        1
+      ],
+      "powers": [
+        "1",
+        "3/2",
+        "3/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "20916002262065104/648279841690107",
+      "bound": "81948496914977404544/5290611788032963227"
+    },
+    {
+      "m": 1,
+      "N": 1,
+      "widths": [
+        1,
+        1
+      ],
+      "powers": [
+        "3/4",
+        "3/4"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "7/6",
+      "bound": "-2/3"
+    },
+    {
+      "m": 2,
+      "N": 3,
+      "widths": [
+        2,
+        2
+      ],
+      "powers": [
+        "5",
+        "3/4"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "80401/2880",
+      "bound": "6187/320"
+    },
+    {
+      "m": 1,
+      "N": 2,
+      "widths": [
+        2
+      ],
+      "powers": [
+        "1/4"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "247/2116",
+      "bound": "-25/2116"
+    },
+    {
+      "m": 4,
+      "N": 4,
+      "widths": [
+        4
+      ],
+      "powers": [
+        "5"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "40546/1239",
+      "bound": "162/7"
+    },
+    {
+      "m": 4,
+      "N": 4,
+      "widths": [
+        1,
+        3,
+        4
+      ],
+      "powers": [
+        "3/4",
+        "2",
+        "1/4"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "22644459193/3206945412",
+      "bound": "7405527665/3206945412"
+    },
+    {
+      "m": 3,
+      "N": 4,
+      "widths": [
+        4
+      ],
+      "powers": [
+        "1"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "11318/3163",
+      "bound": "1437210/10004569"
+    },
+    {
+      "m": 3,
+      "N": 5,
+      "widths": [
+        4,
+        5,
+        4
+      ],
+      "powers": [
+        "3/2",
+        "5",
+        "3"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "138637372635926638341517/4064124093332533655328",
+      "bound": "76483025675669956669/225784671851807425296"
+    },
+    {
+      "m": 2,
+      "N": 4,
+      "widths": [
+        4
+      ],
+      "powers": [
+        "5"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "10032204/1244485",
+      "bound": "206676/73205"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        3,
+        1
+      ],
+      "powers": [
+        "1/2",
+        "3"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "11004800/2283121",
+      "bound": "3561240/2283121"
+    },
+    {
+      "m": 3,
+      "N": 4,
+      "widths": [
+        2,
+        1,
+        3
+      ],
+      "powers": [
+        "5",
+        "1",
+        "3/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "78971661728/2766222487",
+      "bound": "345379158034/19363557409"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        3,
+        2
+      ],
+      "powers": [
+        "1",
+        "2"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "13714573/887487",
+      "bound": "7207613/1183316"
+    },
+    {
+      "m": 2,
+      "N": 5,
+      "widths": [
+        3,
+        3,
+        5
+      ],
+      "powers": [
+        "5",
+        "5",
+        "3"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "4486943968146249/101041196205625",
+      "bound": "223618557673543/161665913929000"
+    },
+    {
+      "m": 1,
+      "N": 3,
+      "widths": [
+        1
+      ],
+      "powers": [
+        "3/4"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "5/12",
+      "bound": "1/12"
+    },
+    {
+      "m": 1,
+      "N": 1,
+      "widths": [
+        1,
+        1
+      ],
+      "powers": [
+        "1",
+        "1/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "41/25",
+      "bound": "-8/45"
+    },
+    {
+      "m": 2,
+      "N": 5,
+      "widths": [
+        4,
+        4,
+        3
+      ],
+      "powers": [
+        "5",
+        "3",
+        "1/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "7355444491807681270427/211347950451834992450",
+      "bound": "6651009693980317937/395042898040813070"
+    },
+    {
+      "m": 2,
+      "N": 2,
+      "widths": [
+        1,
+        2
+      ],
+      "powers": [
+        "3/4",
+        "3/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "1321/150",
+      "bound": "239/150"
+    },
+    {
+      "m": 2,
+      "N": 4,
+      "widths": [
+        2,
+        4,
+        2
+      ],
+      "powers": [
+        "1",
+        "1",
+        "5"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "148948165/5357183",
+      "bound": "244121273779/16692982228"
+    },
+    {
+      "m": 3,
+      "N": 3,
+      "widths": [
+        1
+      ],
+      "powers": [
+        "3/2"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "21/2",
+      "bound": "6"
+    },
+    {
+      "m": 3,
+      "N": 3,
+      "widths": [
+        3,
+        3
+      ],
+      "powers": [
+        "3/4",
+        "1/2"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "149705868867/19016410000",
+      "bound": "11338983/12066250"
+    },
+    {
+      "m": 2,
+      "N": 3,
+      "widths": [
+        3,
+        3
+      ],
+      "powers": [
+        "3/2",
+        "3/4"
+      ],
+      "criterion": false,
+      "laplacian_over_value": "7430886901/1277533488",
+      "bound": "1767000677/1277533488"
+    },
+    {
+      "m": 4,
+      "N": 5,
+      "widths": [
+        2
+      ],
+      "powers": [
+        "3/4"
+      ],
+      "criterion": true,
+      "laplacian_over_value": "40675/12288",
+      "bound": "23185/12288"
+    }
+  ]
+}

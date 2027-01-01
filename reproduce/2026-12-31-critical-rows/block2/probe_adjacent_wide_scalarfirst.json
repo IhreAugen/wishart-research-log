@@ -1,0 +1,77 @@
+{
+  "results": [
+    {
+      "p": 1,
+      "q": 1,
+      "n": 200,
+      "negative_coeff": 0,
+      "score": 1,
+      "fixture": null
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "n": 500,
+      "negative_coeff": 0,
+      "score": 1,
+      "fixture": null
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "n": 500,
+      "negative_coeff": 0,
+      "score": 1,
+      "fixture": null
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "n": 800,
+      "negative_coeff": 0,
+      "score": 1,
+      "fixture": null
+    },
+    {
+      "p": 3,
+      "q": 1,
+      "n": 300,
+      "negative_coeff": 0,
+      "score": 1,
+      "fixture": null
+    },
+    {
+      "p": 1,
+      "q": 3,
+      "n": 300,
+      "negative_coeff": 0,
+      "score": 1,
+      "fixture": null
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "n": 600,
+      "negative_coeff": 0,
+      "score": 1,
+      "fixture": null
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "n": 600,
+      "negative_coeff": 0,
+      "score": 1,
+      "fixture": null
+    },
+    {
+      "p": 3,
+      "q": 3,
+      "n": 350,
+      "negative_coeff": 0,
+      "score": 1,
+      "fixture": null
+    }
+  ],
+  "negative": []
+}

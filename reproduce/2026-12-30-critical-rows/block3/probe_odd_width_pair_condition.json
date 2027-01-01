@@ -1,0 +1,6 @@
+{
+  "test_count": 888,
+  "first_exact_negative": null,
+  "negative_count_before_stop": 0,
+  "warning": "bounded search; no universal conclusion from absence of failure"
+}

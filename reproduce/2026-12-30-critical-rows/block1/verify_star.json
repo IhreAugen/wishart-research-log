@@ -1,0 +1,50 @@
+[
+  {
+    "powers": [
+      1,
+      1,
+      1
+    ],
+    "term_counts": [
+      21,
+      9,
+      9
+    ],
+    "raw": "84504384",
+    "paired_lower": "66686976",
+    "first_separated": "61585920",
+    "remaining_pair": "47520"
+  },
+  {
+    "powers": [
+      2,
+      1,
+      2
+    ],
+    "term_counts": [
+      120,
+      9,
+      42
+    ],
+    "raw": "1239957267333120",
+    "paired_lower": "695822179368960",
+    "first_separated": "585119091916800",
+    "remaining_pair": "34836480"
+  },
+  {
+    "powers": [
+      2,
+      2,
+      2
+    ],
+    "term_counts": [
+      120,
+      42,
+      42
+    ],
+    "raw": "1324962864327720960",
+    "paired_lower": "571408110783037440",
+    "first_separated": "436498842569932800",
+    "remaining_pair": "25988014080"
+  }
+]

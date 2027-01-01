@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "verify_initial_and_singular.py", line 7, in <module>
+    assert s.factor(cH)==q*(2*p*q-p+q)/(2*(p+1)*(p+q))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

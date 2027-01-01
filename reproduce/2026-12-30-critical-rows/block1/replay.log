@@ -1,0 +1,18 @@
+=== check_spectrum
+{'exact_offdiagonal_identities': 168, 'comparisons': 324, 'minimum_difference': 5.345748601194513e-07, 'max_two_row_exact_error': np.float64(1.6775469902086115e-13), 'max_refine_relative': 8.180605883512209e-05}
+=== search_affine_spectral
+{'found': True, 'checks': 6649, 'loadings': [(0, -3), (2, 3), (1, -1), (2, 1), (-3, -2)], 'offsets': [(-5, -10), (15, 0), (5, 5), (-5, 15), (5, 5)], 's': '1/10', 't': '2', 'value': '26649346563996157954549/1280000000000', 'slope': '-296342053089408291/12800000000', 'coeff': {'(5, 0)': 15210, '(4, 1)': 43650, '(4, 0)': 1054250, '(3, 2)': 22536, '(3, 1)': 792200, '(3, 0)': 31356250, '(2, 3)': 22536, '(2, 2)': 3464000, '(2, 1)': 190906250, '(2, 0)': 163906250, '(1, 4)': 43650, '(1, 3)': 7963400, '(1, 2)': 117956250, '(1, 1)': 1898000000, '(1, 0)': 312500000, '(0, 5)': 15210, '(0, 4)': 978650, '(0, 3)': 28906250, '(0, 2)': 172406250, '(0, 1)': 312500000, '(0, 0)': 17578125000}}
+=== reduce_affine_counterexample
+original exact (True, Fraction(-296342053089408291, 12800000000))
+{'loadings': [[0, -1], [1, 0], [-1, -1]], 'offsets': [[0, -2], [0, 2], [0, 2]], 's': '1/2', 't': '1', 'value': '34781/512', 'partial_s': '-181/128', 'partial_t': '1103/64', 'along_fixed_gap': '2025/128', 'changes': 28, 'coeff': {'(3, 0)': 2, '(2, 1)': 2, '(2, 0)': 4, '(1, 2)': 2, '(1, 1)': 64, '(1, 0)': 0, '(0, 3)': 2, '(0, 2)': 4, '(0, 1)': 0, '(0, 0)': 64}}
+=== centered_spectral_counterexample
+[{'delta': '0', 'cov': [['2', '-2', '-2'], ['-2', '2', '2'], ['-2', '2', '2']], 'poly': 'x**3/8 + 7*x**2*y/8 + 9*x**2/2 + 7*x*y**2/8 - 5*x*y + y**3/8 + 9*y**2/2 + 384', 'eigenvalue_slope': '-181/128', 'singular_slope': '-181/128'}, {'delta': '1/100', 'cov': [['201/100', '-2', '-2'], ['-2', '201/100', '2'], ['-2', '2', '201/100']], 'poly': 'x**3/8 + 7*x**2*y/8 + 1809*x**2/400 + 7*x*y**2/8 - 989*x*y/200 + 201*x/1250 + y**3/8 + 1809*y**2/400 + 201*y/1250 + 48240601/125000', 'eigenvalue_slope': '-94961/80000', 'singular_slope': '-94961/80000'}, {'delta': '1/10', 'cov': [['21/10', '-2', '-2'], ['-2', '21/10', '2'], ['-2', '2', '21/10']], 'poly': 'x**3/8 + 7*x**2*y/8 + 189*x**2/40 + 7*x*y**2/8 - 89*x*y/20 + 42*x/25 + y**3/8 + 189*y**2/40 + 42*y/25 + 50461/125', 'eigenvalue_slope': '2971/3200', 'singular_slope': '2971/3200'}, {'delta': '1', 'cov': [['3', '-2', '-2'], ['-2', '3', '2'], ['-2', '2', '3']], 'poly': 'x**3/8 + 7*x**2*y/8 + 27*x**2/4 + 7*x*y**2/8 + x*y/2 + 24*x + y**3/8 + 27*y**2/4 + 24*y + 632', 'eigenvalue_slope': '3739/128', 'singular_slope': '3739/128'}]
+=== real_wick_spectral_replay
+4 exact full spectral polynomials and conditional determinant-value polynomial match independent real Gaussian circle/Wick calculation.
+=== verify_paired_peeling
+27 exact raw-vs-conditional Wick identities and two-stage separations passed
+{'p': 2, 'q': 3, 'h': 2, 'raw': '418343241/500', 'peeled_lower': '33885036/125', 'separated': '21510144/125'}
+=== verify_mode_and_radius
+{'ratio0': '139447747/28680192', 'epsilon': '1/32', 'lower_ratio_float': 1.2287966949554603, 'approx_max_eps_bound': 0.03592733108223749, 'nonisolated_drop': '-16/625', 'star_residual_det': '2711/3600'}
+=== verify_star
+[{'powers': [1, 1, 1], 'term_counts': [21, 9, 9], 'raw': '84504384', 'paired_lower': '66686976', 'first_separated': '61585920', 'remaining_pair': '47520'}, {'powers': [2, 1, 2], 'term_counts': [120, 9, 42], 'raw': '1239957267333120', 'paired_lower': '695822179368960', 'first_separated': '585119091916800', 'remaining_pair': '34836480'}, {'powers': [2, 2, 2], 'term_counts': [120, 42, 42], 'raw': '1324962864327720960', 'paired_lower': '571408110783037440', 'first_separated': '436498842569932800', 'remaining_pair': '25988014080'}]

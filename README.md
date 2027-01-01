@@ -3,6 +3,9 @@
 公开整理版：记录由窄参数例、失败的推广、精确证书逐步走向整数行下的逐块拆分。其中由 Dot 完成的推导和复算标为独立探索；引用的外部证明及审计分别注明来源。独立研究记录不构成优先权或同行评议声明。
 
 - **[研究计划与当前结果（Research Plan）](RESEARCH_PLAN.md)**：从这里了解研究动机、数学问题、证明路线、已取得的结果与下一步目标。
+- **[2027-01-01：相邻宽度非整数幂的解析证明和半幂以下统一开区域](wishart/2027-01-01/README.md)** · [中文导读](wishart/2027-01-01/EXPONENT_NEIGHBORHOODS_ZH.md) · [半幂证明](wishart/2027-01-01/half_power_general.md) · [半幂下方统一邻域](wishart/2027-01-01/half_boundary_global_neighborhood.md) · [零宽幂邻域](wishart/2027-01-01/zero_wider_power_neighborhood.md) · [双零幂统一角邻域](wishart/2027-01-01/joint_zero_corner.md) · [审计](wishart/2027-01-01/BLOCK3_VALIDATION.md)。
+- **[2026-12-31：单位指数新顺序定理、不等宽锐阈值与多标量正变换](wishart/2026-12-31/README.md)** · [中文导读](wishart/2026-12-31/READING_GUIDE_ZH.md) · [两宽一标量新顺序](wishart/2026-12-31/any_wide_first_unit_scalar_power.md) · [不等宽单位目标](wishart/2026-12-31/scalar_first_unit_smaller_wide.md) · [审计](wishart/2026-12-31/publication_audit.md)。
+- **[2026-12-30：单位宽目标的精确条件单调临界行数](wishart/2026-12-30/README.md)** · [任意正实标量幂的证明与反例](wishart/2026-12-30/unit_wide_arbitrary_scalar_q62.md) · [中文导读](wishart/2026-12-30/READING_GUIDE_ZH.md) · [行列式条件随机序](wishart/2026-12-30/conditional_determinant_order.md) · [配对列剥离](wishart/2026-12-30/paired_column_peeling.md)。
 - **[2026-12-29：最少非退化行数的顺序定理与条件单调反例](wishart/2026-12-29/README.md)** · [单宽与任意标量](wishart/2026-12-29/one_wide_separation.md) · [两宽一标量](wishart/2026-12-29/full_unit_wide_target.md) · [函数型加强](wishart/2026-12-29/increasing_first_test.md) · [中文阅读与审查路线](wishart/2026-12-29/ARTICLE_READING_ORDER_ZH.md)。
 - **[2026-12-28：条件单调与逐步分离的分界](wishart/2026-12-28/README.md)** · [两行宽首的精确反例](wishart/2026-12-28/three_scalar_targets_counterexample.md) · [直接分离证明](wishart/2026-12-28/three_target_separation_tilt.md)。
 - **[2026-12-27：最少非退化行数的标量首拆定理](wishart/2026-12-27/elementary_theorem.md)** · [从高斯向量读懂证明](wishart/2026-12-27/READING_GUIDE_ZH.md) · [内部审计](wishart/2026-12-27/independent_audit.md)。
@@ -28,7 +31,7 @@
 - [2026-12-24：不等宽临界行数的尺度梯度与 Bernstein 首拆](wishart/2026-12-24-scale-gradient.md) · [复算](reproduce/2026-12-24-check-scale-gradient.py)。
 - [2026-12-25：宽端整数幂的精确门槛与 Gram 倾斜升维](wishart/2026-12-25-gram-tilt-lift.md) · [整数复算](reproduce/2026-12-25-check-gram-tilt.py) · [分数幂核对](reproduce/2026-12-25-check-gram-tilt-fractional.py)。
 - [2026-12-26：非整数幂的 Markov 与正交加载子类](wishart/2026-12-26-markov-angular-loading.md) · [Markov 复算](reproduce/2026-12-26-check-markov-loading.py) · [角向复算](reproduce/2026-12-26-check-angular-loading.py)。
-- [复现代码](reproduce/)：只保留可独立执行且通过复跑的现存脚本。历史轮次编号不是日期，不同轮采用的参数域可能不同。早期脚本主要核对局部推导，不自动证明文档中的完整命题。
+- [复现代码](reproduce/)：保留独立复跑脚本、明确标注的可选发现性探测和失败记录。历史轮次编号不是日期，不同轮采用的参数域可能不同。早期脚本主要核对局部推导，不自动证明文档中的完整命题。
 - [复跑清单](REPLAY.md)：验证的脚本名和方法说明。
 
 ## 复跑

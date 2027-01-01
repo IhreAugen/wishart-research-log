@@ -1,0 +1,11 @@
+{
+  "top_lower_polynomial": "4*x**3*y*(1 - y) + x**2*(-y**3 + 9*y**2 - 12*y + 6) + x*(3*y**3 - y**2 + 2*y) + 2*y**2*(2 - y)",
+  "bounded_readout_negative": {
+    "constant": "63/5000",
+    "exp_coefficient": "-281432/12478125",
+    "x": "1/1000",
+    "exact_rational_upper_bound": "-41308731/4159375000",
+    "quadrature_replay": "-0.00993148679542071961378758578615229329447578241",
+    "analytic_value": "-0.00993148679542049712237408707465326371329293674"
+  }
+}

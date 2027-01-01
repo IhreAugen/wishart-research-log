@@ -1,0 +1,76 @@
+{
+  "nine_exact_replays": [
+    {
+      "script": "block1/verify_projected_score.py",
+      "output_sha256": "f4287462d91ba2d68aa08129867fabd9b16217aa65c95b3764e86fef0399537a",
+      "json_exact_equal": true
+    },
+    {
+      "script": "block1/verify_nonunit_saturation.py",
+      "output_sha256": "ead8036f9a409a9359cd64578a156999700e9684a44bcc1f7f60e9f6370451b7",
+      "json_exact_equal": true
+    },
+    {
+      "script": "block1/verify_exponent_balance.py",
+      "output_sha256": "9c40a7fb9f6f492cc8bbf1db9e2cf4cd3203e7af0ca2e4e5cd981704444f019c",
+      "json_exact_equal": true
+    },
+    {
+      "script": "block1/verify_scale_local_separation.py",
+      "output_sha256": "874029626bcf1fca9fe1293adb3e694c016f8595297aa22f5e38904fe0f2fc36",
+      "json_exact_equal": true
+    },
+    {
+      "script": "block1/verify_integer_rankone_scale.py",
+      "output_sha256": "b1e91f1eecd9d89153c2dff35b3d773e6bdec658fee0afa5deb0950990aa4e7e",
+      "json_exact_equal": true
+    },
+    {
+      "script": "block2/verify_scalar_first_beta_exact.py",
+      "output_sha256": "d4b84104845e5df62c0cd5cdbc7e3789712a764cb129dcf0209edf35b85f264c",
+      "json_exact_equal": true
+    },
+    {
+      "script": "block2/verify_scalar_first_obstructions.py",
+      "output_sha256": "7a07ea3b3b6fe0e591542e08604932a2e3db152fb4035c35b23fcba10ee3c3ca",
+      "json_exact_equal": true
+    },
+    {
+      "script": "block2/verify_scalar_first_unit_smaller_wide.py",
+      "output_sha256": "d5a50ef274f687952b671de613956a18fa7f53fc65eba5cb6ddf69e0e0f8e881",
+      "json_exact_equal": true
+    },
+    {
+      "script": "block2/probe_two_wide_unit_scalar_certificate.py",
+      "output_sha256": "7c93786f89751966dbbc6492f5b26ce99d28bdb67a6efab8b94a11a9edf48071",
+      "json_exact_equal": true
+    }
+  ],
+  "unit_target_raw_complete_count": 9,
+  "unit_target_ratio_identities": 270,
+  "unit_target_rational_poisson_checks": 210,
+  "higher_rank_independent_qmc": {
+    "count": 6,
+    "max_relative_error": 0.01794563838297502,
+    "max_standardized_difference": 1.5262738487627443
+  },
+  "higher_rank_correlated_qmc": {
+    "count": 3,
+    "max_relative_error": 0.0156246977135213,
+    "max_standardized_difference": 1.8975735457091494
+  },
+  "cofactor_qmc": {
+    "count": 5,
+    "max_relative_error": 0.006852005974559631,
+    "max_standardized_difference": 1.558055496425998
+  },
+  "full_matrix_direct_vs_mixture": {
+    "count": 6,
+    "max_relative_error": 0.012002812420025278,
+    "max_standardized_difference": 1.2601406556781816
+  },
+  "cofactor_exact_raw": 7,
+  "fractional_tail_obstruction_controls": 5,
+  "scope": "Exact JSON replays independently rerun; randomized QMC checks are numerical only. Internal analytic proofs pending human review.",
+  "explicit_finite_SPD_gap_upper": "-2717/5000000000"
+}

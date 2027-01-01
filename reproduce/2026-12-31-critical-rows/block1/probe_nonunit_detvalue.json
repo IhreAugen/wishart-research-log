@@ -1,0 +1,28 @@
+{
+  "controls": [
+    [
+      1,
+      1,
+      "4"
+    ],
+    [
+      2,
+      1,
+      "48"
+    ],
+    [
+      2,
+      2,
+      "192"
+    ],
+    [
+      3,
+      1,
+      "1440"
+    ]
+  ],
+  "fixtures": 430,
+  "negative_coefficients": 0,
+  "negative_derivative_grid": 0,
+  "specific": []
+}

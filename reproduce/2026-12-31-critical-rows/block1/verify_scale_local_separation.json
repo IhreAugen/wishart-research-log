@@ -1,0 +1,197 @@
+{
+  "exact_raw_vs_formula": [
+    {
+      "p": 1,
+      "q": 2,
+      "h": 1,
+      "lam": "4/15",
+      "raw_second_coefficient": "447744",
+      "scale_derivative": "223872"
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "h": 1,
+      "lam": "102/215",
+      "raw_second_coefficient": "36748800",
+      "scale_derivative": "18374400"
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "h": 1,
+      "lam": "4/33",
+      "raw_second_coefficient": "392832",
+      "scale_derivative": "196416"
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "h": 1,
+      "lam": "144/215",
+      "raw_second_coefficient": "23481216",
+      "scale_derivative": "11740608"
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "h": 1,
+      "lam": "56/99",
+      "raw_second_coefficient": "3468384",
+      "scale_derivative": "1734192"
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "h": 1,
+      "lam": "36/49",
+      "raw_second_coefficient": "17229888",
+      "scale_derivative": "8614944"
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "h": 1,
+      "lam": "19/30",
+      "raw_second_coefficient": "191692800",
+      "scale_derivative": "3993600"
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "h": 1,
+      "lam": "9/40",
+      "raw_second_coefficient": "25790976",
+      "scale_derivative": "537312"
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "h": 1,
+      "lam": "64/85",
+      "raw_second_coefficient": "486819072",
+      "scale_derivative": "10142064"
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "h": 1,
+      "lam": "24/35",
+      "raw_second_coefficient": "238991616",
+      "scale_derivative": "4978992"
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "h": 1,
+      "lam": "38/75",
+      "raw_second_coefficient": "63092736",
+      "scale_derivative": "1314432"
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "h": 1,
+      "lam": "92/165",
+      "raw_second_coefficient": "112094208",
+      "scale_derivative": "2335296"
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "h": 2,
+      "lam": "50/91",
+      "raw_second_coefficient": "5356583239680",
+      "scale_derivative": "111595484160"
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "h": 2,
+      "lam": "98/171",
+      "raw_second_coefficient": "14112705945600",
+      "scale_derivative": "294014707200"
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "h": 2,
+      "lam": "16/27",
+      "raw_second_coefficient": "26739652608000",
+      "scale_derivative": "557076096000"
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "h": 2,
+      "lam": "19/48",
+      "raw_second_coefficient": "1519553986560",
+      "scale_derivative": "31657374720"
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "h": 2,
+      "lam": "28/65",
+      "raw_second_coefficient": "4487757004800",
+      "scale_derivative": "93494937600"
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "h": 2,
+      "lam": "64/75",
+      "raw_second_coefficient": "933348329072640",
+      "scale_derivative": "19444756855680"
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "h": 3,
+      "lam": "4/27",
+      "raw_second_coefficient": "3125668331520",
+      "scale_derivative": "1447068672"
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "h": 3,
+      "lam": "4/21",
+      "raw_second_coefficient": "1429577164800",
+      "scale_derivative": "661841280"
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "h": 3,
+      "lam": "157/217",
+      "raw_second_coefficient": "38326727024640",
+      "scale_derivative": "17743855104"
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "h": 3,
+      "lam": "122/221",
+      "raw_second_coefficient": "122526519091200",
+      "scale_derivative": "56725240320"
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "h": 3,
+      "lam": "120/221",
+      "raw_second_coefficient": "161467092264960",
+      "scale_derivative": "74753283456"
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "h": 3,
+      "lam": "13/21",
+      "raw_second_coefficient": "7594775654400",
+      "scale_derivative": "3516099840"
+    }
+  ],
+  "one_row_scale_derivative": "-8/5"
+}

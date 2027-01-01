@@ -1,0 +1,4 @@
+Geometry and normal expansion: 30 cases, 120 moment identities
+Exact weighted angular moments: 1600
+Independent hypergeometric differential replay: 252 cases, worst error 1.1823e-44
+Fractional differential criterion failures: [['.2', '20', '-0.1604026299921073'], ['.5', '20', '-0.2506281557267652'], ['.9', '20', '-0.09022568034247467']]

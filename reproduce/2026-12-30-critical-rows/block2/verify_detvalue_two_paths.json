@@ -1,0 +1,12 @@
+{
+  "exact_complete_polynomial_matches": 12,
+  "powers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "covariance_loading_fixtures": 2
+}

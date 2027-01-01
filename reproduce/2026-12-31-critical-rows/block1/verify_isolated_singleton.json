@@ -1,0 +1,118 @@
+{
+  "exact_raw_vs_bartlett": [
+    {
+      "kind": "shifted-wide",
+      "fixture": 0,
+      "h": 0,
+      "tilt": 0,
+      "value": 6006
+    },
+    {
+      "kind": "shifted-wide",
+      "fixture": 0,
+      "h": 1,
+      "tilt": 0,
+      "value": 183054
+    },
+    {
+      "kind": "shifted-wide",
+      "fixture": 0,
+      "h": 1,
+      "tilt": 1,
+      "value": 506458
+    },
+    {
+      "kind": "shifted-wide",
+      "fixture": 0,
+      "h": 2,
+      "tilt": 1,
+      "value": 31099082
+    },
+    {
+      "kind": "shifted-wide",
+      "fixture": 0,
+      "h": 2,
+      "tilt": 2,
+      "value": 83620794
+    },
+    {
+      "kind": "shifted-wide",
+      "fixture": 1,
+      "h": 0,
+      "tilt": 0,
+      "value": 1137
+    },
+    {
+      "kind": "shifted-wide",
+      "fixture": 1,
+      "h": 1,
+      "tilt": 0,
+      "value": 37416
+    },
+    {
+      "kind": "shifted-wide",
+      "fixture": 1,
+      "h": 1,
+      "tilt": 1,
+      "value": 102458
+    },
+    {
+      "kind": "shifted-wide",
+      "fixture": 1,
+      "h": 2,
+      "tilt": 1,
+      "value": 6606424
+    },
+    {
+      "kind": "shifted-wide",
+      "fixture": 1,
+      "h": 2,
+      "tilt": 2,
+      "value": 16588128
+    },
+    {
+      "kind": "essential-scalar",
+      "powers": [
+        1,
+        1,
+        1
+      ],
+      "tilt": 0,
+      "value": 61734
+    },
+    {
+      "kind": "essential-scalar",
+      "powers": [
+        1,
+        2,
+        1
+      ],
+      "tilt": 1,
+      "value": 10178800
+    },
+    {
+      "kind": "essential-scalar",
+      "powers": [
+        2,
+        1,
+        2
+      ],
+      "tilt": 1,
+      "value": 1686659560
+    },
+    {
+      "kind": "essential-scalar",
+      "powers": [
+        1,
+        1,
+        2
+      ],
+      "tilt": 2,
+      "value": 39723464
+    }
+  ],
+  "shifted_minor_sign_replays": 60,
+  "positive_slope_count": 58,
+  "fractional_counterexample_squared": "9/10",
+  "multi_affected_counterexample": "256/625"
+}

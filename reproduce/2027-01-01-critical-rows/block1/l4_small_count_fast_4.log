@@ -1,0 +1,8 @@
+{'kind': 1, 'key': (0, 0, 0), 'minor': 1, 'degree': [2, 2, 2, 2, 12, 3], 'negative': 0, 'min': '7/2', 'max': '1432431/40', 'count': 4212, 'seconds': 0.026, 'monomial': [0, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 0, 0), 'minor': 2, 'degree': [3, 4, 4, 4, 22, 7], 'negative': 0, 'min': '7', 'max': '930343907493/400', 'count': 92000, 'seconds': 0.931, 'monomial': [1, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 0, 1), 'minor': 1, 'degree': [2, 2, 2, 2, 12, 3], 'negative': 0, 'min': '21/2', 'max': '4297293/40', 'count': 4212, 'seconds': 0.026, 'monomial': [0, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 0, 1), 'minor': 2, 'degree': [3, 4, 4, 4, 22, 7], 'negative': 0, 'min': '42', 'max': '5038576610067/400', 'count': 92000, 'seconds': 1.511, 'monomial': [1, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 0, 1), 'minor': 3, 'degree': [5, 5, 6, 6, 32, 11], 'negative': 0, 'min': '84', 'max': '3315431645240715/4', 'count': 698544, 'seconds': 17.98, 'monomial': [1, 1, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 1, 2), 'minor': 1, 'degree': [2, 2, 2, 2, 12, 3], 'negative': 0, 'min': '21', 'max': '4297293/20', 'count': 4212, 'seconds': 0.074, 'monomial': [0, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 1, 2), 'minor': 2, 'degree': [3, 4, 4, 4, 22, 7], 'negative': 0, 'min': '84', 'max': '561886221897/25', 'count': 92000, 'seconds': 1.34, 'monomial': [1, 0, 0, 0, 0, 0]}
+{'kind': 1, 'key': (0, 1, 2), 'minor': 3, 'degree': [5, 5, 6, 6, 32, 11], 'negative': 0, 'min': '336', 'max': '751874872434997311/250', 'count': 698544, 'seconds': 15.512, 'monomial': [1, 1, 0, 0, 0, 0]}

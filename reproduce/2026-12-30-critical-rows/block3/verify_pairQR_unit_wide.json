@@ -1,0 +1,130 @@
+[
+  {
+    "row_minor_identity": {
+      "k": 3,
+      "rest_rows": 3,
+      "polynomial_terms": 34
+    },
+    "scalar_power": 1,
+    "conditional_polynomial": [
+      [
+        0,
+        "35123/25"
+      ],
+      [
+        1,
+        "29047/25"
+      ],
+      [
+        2,
+        "2467/5"
+      ],
+      [
+        3,
+        "105"
+      ]
+    ],
+    "raw_matches": [
+      {
+        "alpha": 0,
+        "exact_conditional_polynomial_and_raw_Wick": "20918/5"
+      },
+      {
+        "alpha": 1,
+        "exact_conditional_polynomial_and_raw_Wick": "427784/25"
+      },
+      {
+        "alpha": 2,
+        "exact_conditional_polynomial_and_raw_Wick": "1101658/25"
+      }
+    ]
+  },
+  {
+    "row_minor_identity": {
+      "k": 3,
+      "rest_rows": 2,
+      "polynomial_terms": 12
+    },
+    "scalar_power": 2,
+    "conditional_polynomial": [
+      [
+        0,
+        "108298/25"
+      ],
+      [
+        1,
+        "100358/25"
+      ],
+      [
+        2,
+        "57146/25"
+      ],
+      [
+        3,
+        "888"
+      ],
+      [
+        4,
+        "104"
+      ]
+    ],
+    "raw_matches": [
+      {
+        "alpha": 0,
+        "exact_conditional_polynomial_and_raw_Wick": "518548/25"
+      },
+      {
+        "alpha": 1,
+        "exact_conditional_polynomial_and_raw_Wick": "3363124/25"
+      },
+      {
+        "alpha": 2,
+        "exact_conditional_polynomial_and_raw_Wick": "11354468/25"
+      }
+    ]
+  },
+  {
+    "row_minor_identity": {
+      "k": 2,
+      "rest_rows": 3,
+      "polynomial_terms": 8
+    },
+    "scalar_power": 2,
+    "conditional_polynomial": [
+      [
+        0,
+        "750516/25"
+      ],
+      [
+        1,
+        "707838/25"
+      ],
+      [
+        2,
+        "295332/25"
+      ],
+      [
+        3,
+        "2693"
+      ],
+      [
+        4,
+        "225"
+      ]
+    ],
+    "raw_matches": [
+      {
+        "alpha": 0,
+        "exact_conditional_polynomial_and_raw_Wick": "2587968/25"
+      },
+      {
+        "alpha": 1,
+        "exact_conditional_polynomial_and_raw_Wick": "12482514/25"
+      },
+      {
+        "alpha": 2,
+        "exact_conditional_polynomial_and_raw_Wick": "36737916/25"
+      }
+    ]
+  }
+]

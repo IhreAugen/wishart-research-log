@@ -1,0 +1,82 @@
+[
+  {
+    "h": 1,
+    "nonzero_coefficients": 6,
+    "minimum_coefficient": "2"
+  },
+  {
+    "h": 2,
+    "nonzero_coefficients": 15,
+    "minimum_coefficient": "12"
+  },
+  {
+    "h": 3,
+    "nonzero_coefficients": 28,
+    "minimum_coefficient": "20"
+  },
+  {
+    "h": 4,
+    "nonzero_coefficients": 45,
+    "minimum_coefficient": "30"
+  },
+  {
+    "h": 5,
+    "nonzero_coefficients": 66,
+    "minimum_coefficient": "42"
+  },
+  {
+    "h": 6,
+    "nonzero_coefficients": 91,
+    "minimum_coefficient": "56"
+  },
+  {
+    "h": 7,
+    "nonzero_coefficients": 120,
+    "minimum_coefficient": "72"
+  },
+  {
+    "h": 8,
+    "nonzero_coefficients": 153,
+    "minimum_coefficient": "90"
+  },
+  {
+    "h": 9,
+    "nonzero_coefficients": 190,
+    "minimum_coefficient": "110"
+  },
+  {
+    "h": 10,
+    "nonzero_coefficients": 231,
+    "minimum_coefficient": "132"
+  },
+  {
+    "h": 11,
+    "nonzero_coefficients": 276,
+    "minimum_coefficient": "156"
+  },
+  {
+    "h": 12,
+    "nonzero_coefficients": 325,
+    "minimum_coefficient": "182"
+  },
+  {
+    "h": 13,
+    "nonzero_coefficients": 378,
+    "minimum_coefficient": "210"
+  },
+  {
+    "h": 14,
+    "nonzero_coefficients": 435,
+    "minimum_coefficient": "240"
+  },
+  {
+    "h": 15,
+    "nonzero_coefficients": 496,
+    "minimum_coefficient": "272"
+  },
+  {
+    "h": 16,
+    "nonzero_coefficients": 561,
+    "minimum_coefficient": "306"
+  }
+]

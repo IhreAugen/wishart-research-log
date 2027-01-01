@@ -1,0 +1,25 @@
+Exact angular and tilted Gaussian identity/monotonic count: 300 identities, 240 increments
+matrix transform 2 1 2 0.25 0 relative error 1.5187648379459759e-05
+matrix transform 2 1 2 0.25 1 relative error 1.753406552795178e-06
+matrix transform 2 1 2 0.25 4 relative error 2.7142072739526694e-07
+matrix transform 2 1 2 0.25 9 relative error 4.075313596645818e-06
+matrix transform 3 2 2 0.12 0 relative error 8.294582530854748e-05
+matrix transform 3 2 2 0.12 1 relative error 2.9757258326788278e-05
+matrix transform 3 2 2 0.12 4 relative error 8.274450299944428e-05
+matrix transform 3 2 2 0.12 9 relative error 0.00014987777154244533
+matrix transform 3 2 3 0.75 0 relative error 0.0008713155386113092
+matrix transform 3 2 3 0.75 1 relative error 0.000991764888030116
+matrix transform 3 2 3 0.75 4 relative error 0.0009568759051486281
+matrix transform 3 2 3 0.75 9 relative error 0.0009432253188472782
+matrix transform 4 2 3 0.3 0 relative error 0.00026733569238041694
+matrix transform 4 2 3 0.3 1 relative error 0.0002732822895450529
+matrix transform 4 2 3 0.3 4 relative error 0.00026738797664386583
+matrix transform 4 2 3 0.3 9 relative error 0.0002447193526347581
+matrix transform 4 3 2 1.2 0 relative error 0.003919331072200721
+matrix transform 4 3 2 1.2 1 relative error 0.002754783945719299
+matrix transform 4 3 2 1.2 4 relative error 0.0010471950579805614
+matrix transform 4 3 2 1.2 9 relative error 0.00023612956635837937
+matrix transform 5 4 4 0.31 0 relative error 0.001554185472323436
+matrix transform 5 4 4 0.31 1 relative error 0.0011114417103034711
+matrix transform 5 4 4 0.31 4 relative error 0.000621436088608309
+matrix transform 5 4 4 0.31 9 relative error 0.0006996211232242533

@@ -1,0 +1,19 @@
+q= 1 raw monomials 1080
+exact raw 1 0
+exact raw 1 1
+exact raw 1 2
+q= 2 raw monomials 5040
+exact raw 2 0
+exact raw 2 1
+exact raw 2 2
+exact raw 2 3
+exact raw 2 4
+exact raw 2 5
+exact raw 2 6
+exact raw 2 7
+q= 3 raw monomials 15600
+exact raw 3 0
+exact raw 3 1
+exact raw 3 2
+exact raw 3 3
+PASS 15 raw conditional polynomials

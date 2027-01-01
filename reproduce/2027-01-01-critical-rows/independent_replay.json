@@ -1,0 +1,110 @@
+[
+  {
+    "block": "block2",
+    "script": "verify_half_power_general.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 8.212803,
+    "orig_sha": "ec5e094449de11e6d39d45d681c625c7db160debd2c7ab965f481eda0784d3db",
+    "replay_sha": "ec5e094449de11e6d39d45d681c625c7db160debd2c7ab965f481eda0784d3db"
+  },
+  {
+    "block": "block2",
+    "script": "verify_rank_slack.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 5.617539,
+    "orig_sha": "9381865dee530b46ec35b58bdbd05f5099dda70aef0e75bbaaf5305be0b5d7c2",
+    "replay_sha": "9381865dee530b46ec35b58bdbd05f5099dda70aef0e75bbaaf5305be0b5d7c2"
+  },
+  {
+    "block": "block2",
+    "script": "verify_wide_first_projection.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 1.805351,
+    "orig_sha": "68dd1e800323fc3d38086693944c23360228aa2895e868baab331207e9418f05",
+    "replay_sha": "68dd1e800323fc3d38086693944c23360228aa2895e868baab331207e9418f05"
+  },
+  {
+    "block": "block2",
+    "script": "verify_initial_and_singular.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 1.682281,
+    "orig_sha": "fb05c73bf03656aacf29ba73fa7adf77855f54863d1083ed340e2ea1d6e952b7",
+    "replay_sha": "fb05c73bf03656aacf29ba73fa7adf77855f54863d1083ed340e2ea1d6e952b7"
+  },
+  {
+    "block": "block2",
+    "script": "verify_poisson_beta_radius.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 1.713128,
+    "orig_sha": "8fb919defdb69ab9dfebc50285d96752dc1301767642da7fc16b2319a0a70ea7",
+    "replay_sha": "8fb919defdb69ab9dfebc50285d96752dc1301767642da7fc16b2319a0a70ea7"
+  },
+  {
+    "block": "block2",
+    "script": "audit_vertical_flux_failure.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 2.62764,
+    "orig_sha": "a83bc3919dd34b6443abdcbe142dfeb19f284a0a47d5a902d5b390de7a5aa032",
+    "replay_sha": "a83bc3919dd34b6443abdcbe142dfeb19f284a0a47d5a902d5b390de7a5aa032"
+  },
+  {
+    "block": "block3",
+    "script": "verify_half_boundary_stability.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 15.413828,
+    "orig_sha": "525ae41d81a398fc81b241d64a7db893153cb061c056acdfdbaf2de8cee62722",
+    "replay_sha": "525ae41d81a398fc81b241d64a7db893153cb061c056acdfdbaf2de8cee62722"
+  },
+  {
+    "block": "block3",
+    "script": "verify_small_radius_increment.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 40.270153,
+    "orig_sha": "dc5d4f3ff8e5b05e63d460a8d20524e5696d15b8c8df909c40b6a2d904cb6763",
+    "replay_sha": "dc5d4f3ff8e5b05e63d460a8d20524e5696d15b8c8df909c40b6a2d904cb6763"
+  },
+  {
+    "block": "block3",
+    "script": "verify_unit_slice_margin.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 0.766269,
+    "orig_sha": "b2f35d428c4f27bb2ce0b98517730bba81e97bac1fc22bbcd1acb813fefb8ab7",
+    "replay_sha": "b2f35d428c4f27bb2ce0b98517730bba81e97bac1fc22bbcd1acb813fefb8ab7"
+  },
+  {
+    "block": "block3",
+    "script": "verify_flat_scaled_quadrature.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 1.423575,
+    "orig_sha": "d7e802f0112fc043b0f5de6aac11c8a69371d807998920c9315eb24e9f906d22",
+    "replay_sha": "d7e802f0112fc043b0f5de6aac11c8a69371d807998920c9315eb24e9f906d22"
+  },
+  {
+    "block": "block3",
+    "script": "verify_zero_power_cancellation.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 143.088611,
+    "orig_sha": "10d6c061dfd90aa6734310a14ca2f841c6b5da8064dd8a4e6a5e8abf1abcbbc9",
+    "replay_sha": "10d6c061dfd90aa6734310a14ca2f841c6b5da8064dd8a4e6a5e8abf1abcbbc9"
+  },
+  {
+    "block": "block3",
+    "script": "verify_joint_zero_score.py",
+    "exit": 0,
+    "json_exact_equal": true,
+    "seconds": 25.745786,
+    "orig_sha": "a14452bf8b11da295f130224fcdaf804f93a8e2b029fa9d440e7dc085c7aedf0",
+    "replay_sha": "a14452bf8b11da295f130224fcdaf804f93a8e2b029fa9d440e7dc085c7aedf0"
+  }
+]

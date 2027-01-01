@@ -1,0 +1,12 @@
+2026-12-30 Beijing, second block. Fresh temporary copy of block1+block2, exact replay of ten scripts and JSON byte-for-byte comparison against saved results: PASS all.
+verify_unit_targets_fullgram.py
+verify_arbitrary_scalar_threshold.py
+all_first_choices_exact.py
+cofactor_derivative_replay.py
+verify_unit_spectral_order.py
+qr_diagonal_obstruction.py
+spectral_h4_counterexample.py
+verify_spectral_integer_powers.py
+verify_detvalue_integer_powers.py
+verify_detvalue_two_paths.py
+Exploratory probes and critical j=1 homogeneous diagnostic are separately labelled; not relied on as proof of the real-power result.
